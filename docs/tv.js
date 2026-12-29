@@ -1,4 +1,5 @@
 import { box, ROLL } from './shape.js';
+import { hush, vivid } from './glow.js';
 import { sound } from './sound.js';
 const BIG = 375;                                  // the card being placed
 const SIZE = [BIG, 335, 205, 135, 92];            // then its neighbours, shrinking outwards
@@ -6,16 +7,6 @@ const COL = [330, 330, 170, 112, 84];             // room each one needs for its
 const SPACE = [44, 36, 26, 20, 16];
 const SHELF = 712, MID_Y = 1080;
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-
-// Calm a colour down so it tints the room and never competes with the cards.
-function hush(hex, alpha) {
-  const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
-  const k = Math.min(1, 165 / Math.max(...v, 1));
-  return `rgb(${v.map(c => Math.round(c * k)).join(' ')} / ${alpha})`;
-}
-// Of a card's three main colours, tint the room with the most colourful one.
-const vivid = card => card?.colors && [...card.colors].sort((a, b) => spread(b) - spread(a))[0];
-const spread = hex => { const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16)); return Math.max(...v) - Math.min(...v); };
 
 export function mountTV(root, { base = '' } = {}) {
   root.classList.add('tv');
@@ -93,7 +84,7 @@ export function mountTV(root, { base = '' } = {}) {
     if (key !== glowKey) {
       glowKey = key; lit ^= 1;
       const [a, b, c] = near.map(c => vivid(c) || vivid(near.find(Boolean)) || '#33343c');
-      glows[lit].style.background = `radial-gradient(48% 70% at 18% 42%,${hush(a, .38)},transparent),radial-gradient(44% 62% at 52% 30%,${hush(b, .32)},transparent),radial-gradient(48% 70% at 84% 46%,${hush(c, .38)},transparent)`;
+      glows[lit].style.background = `radial-gradient(48% 70% at 18% 42%,${hush(a, .38, .3)},transparent),radial-gradient(44% 62% at 52% 30%,${hush(b, .32, .3)},transparent),radial-gradient(48% 70% at 84% 46%,${hush(c, .38, .3)},transparent)`;
       glows[lit].classList.add('on'); glows[lit ^ 1].classList.remove('on');
     }
 

@@ -188,7 +188,8 @@ test('every category button has a look, its pictures exist, and white words are 
     assert.equal(pics.length, 3); for (const c of [a, b]) assert.ok(1.05 / (light(c) + .05) >= 4.5, `${cat} ${c}`);
     for (const id of pics) { assert.ok(fs.existsSync(new URL(`docs/thumbs/${id}.webp`, root)), id); assert.ok(DECK[cat].includes(`${id} | `), `${id} is not in ${cat}`); }
   }
-  for (const [, a] of css.matchAll(/--a:(#\w{6})/g)) assert.ok(1.05 / (light(a) + .05) >= 4.5, a);
+  for (const c of css.match(/--glow:linear-gradient\((.*?)\);/)[1].match(/#\w{6}/g)) assert.ok((light(c) + .05) / (light('#1a141d') + .05) >= 7, `dark words on ${c}`);
+  assert.ok(!/[\u{1F000}-\u{1FAFF}\u2600-\u27BF]/u.test(fs.readFileSync(new URL('docs/phone.js', root), 'utf8')), 'no emojis');
   assert.ok(!css.includes('light-dark('), 'older phones cannot read light-dark()');
 });
 test('the site has a fresh version stamp (npm run stamp)', () => assert.equal(fs.readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8'), stamped()));

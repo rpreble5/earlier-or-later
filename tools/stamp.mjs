@@ -2,7 +2,7 @@
 //   npm run stamp   (npm test fails if you forget)
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
-const FILES = ['app.js', 'link.js', 'game.js', 'tv.js', 'phone.js', 'shape.js', 'sound.js', 'looks.js', 'vendor/peerjs.js', 'vendor/qrcode.js'], root = new URL('../docs/', import.meta.url);
+const FILES = ['app.js', 'link.js', 'game.js', 'tv.js', 'phone.js', 'shape.js', 'sound.js', 'looks.js', 'glow.js', 'vendor/peerjs.js', 'vendor/qrcode.js'], root = new URL('../docs/', import.meta.url);
 export function stamped() {
   const h = createHash('sha256'); for (const f of [...FILES, 'style.css', 'cards.json']) h.update(fs.readFileSync(new URL(f, root)));
   const v = h.digest('hex').slice(0, 8), html = fs.readFileSync(new URL('index.html', root), 'utf8');
