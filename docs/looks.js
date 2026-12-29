@@ -11,6 +11,7 @@ export const LOOKS = {
   films: ['#7f5dc8', '#321f61', ['jaws', 'bttf', 'jurassic']],
   tv: ['#26807c', '#1a3350', ['friends', 'startrek', 'cheers']],
   albums: ['#706887', '#2c2645', ['abbeyroad', 'thriller', 'darkside']],
+  songs: ['#b04e70', '#45204c', ['dancingqueen', 'hounddog', 'jolene']],
   games: ['#5b63cc', '#25245c', ['mario', 'invaders', 'sims']],
   events: ['#4474b6', '#23295a', ['moon', 'titanic', 'sthelens']],
   landmarks: ['#30806a', '#1b3549', ['eiffel', 'sydney', 'goldengate']],

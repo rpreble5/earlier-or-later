@@ -85,7 +85,7 @@ async function commons(list) {
 async function tvmaze(list) {
   await pool(list, 3, async c => {
     try {
-      const s = await get('https://api.tvmaze.com/singlesearch/shows?q=' + encodeURIComponent(c.from.slice(3)));
+      const s = await get(c.from[3] === '#' ? 'https://api.tvmaze.com/shows/' + c.from.slice(4) : 'https://api.tvmaze.com/singlesearch/shows?q=' + encodeURIComponent(c.from.slice(3)));
       if (+s.premiered.slice(0, 4) !== c.year) problems.push(`${c.id}: TVmaze says ${s.premiered}, card says ${c.year}`);
       found(c, s.image.original, s.url);
     } catch (e) { problems.push(`${c.id}: ${e.message}`); }
@@ -126,7 +126,7 @@ await fs.writeFile(srcFile, JSON.stringify(sources, null, 1));
 await pool(cards.filter(c => sources[c.id]), 5, async c => {
   const f = path.join(CACHE, c.id);
   if (await exists(f)) return;
-  try { await fs.writeFile(f, await get(sources[c.id].url, 'buffer')); }
+  try { const got = await get(sources[c.id].url, 'buffer'); if (got.length < 1000) throw new Error('empty download'); await fs.writeFile(f, got); }
   catch (e) { problems.push(`${c.id}: ${e.message}`); }
 });
 
