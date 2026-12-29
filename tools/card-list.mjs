@@ -3,7 +3,7 @@
 //   file:Name.jpg      -> that exact file on Wikimedia Commons
 //   food:barcode       -> front of the pack from Open Food Facts (food cards show packaging, not food)
 //   tv:Show name        -> poster from TVmaze (or tv:#431 for one exact show)
-//   album:Title/Artist  -> front cover from MusicBrainz + Cover Art Archive
+//   album:Title/Artist  -> front cover from MusicBrainz + Cover Art Archive (or album:#id for one exact MusicBrainz release group)
 // After a change here, run:  npm run cards
 export const BUCKETS = [
   { id: 'stuff', name: 'Stuff we bought', cats: ['cars', 'toys', 'gadgets', 'candy', 'snacks', 'drinks'] },
@@ -39,24 +39,206 @@ export const OBJECTS = ['toys', 'gadgets', 'candy', 'snacks', 'drinks'];
 export const DECK = {
   cars: `
 model-t | 1908 | Ford Model T | Ford Model T
+modela | 1927 | Ford Model A | Ford Model A (1927–1931)
+airflow | 1934 | Chrysler Airflow | Chrysler Airflow
+suburban | 1935 | Chevrolet Suburban | file:1936 Chevrolet Suburban (15019443381).jpg
 beetle | 1938 | Volkswagen Beetle | Volkswagen Beetle
+willys | 1941 | The Jeep | file:1942Jeep.jpg
+twocv | 1948 | Citroën 2CV | Citroën 2CV
+porsche356 | 1948 | Porsche 356 | Porsche 356
+landrover | 1948 | Land Rover | file:Land Rover Series I 1948 (HUE 166).jpg
+fseries | 1948 | Ford F-Series truck | file:1951 Ford F1 or F2 in Greenwich.jpg
+belair | 1950 | Chevrolet Bel Air | file:1951 Chevrolet Deluxe Bel Air Hardtop Coupé.jpg
+vwbus | 1950 | Volkswagen Bus | Volkswagen Type 2
+landcruiser | 1951 | Toyota Land Cruiser | file:Toyota jeep-bj 1951 pictures 1 b.jpg
 corvette | 1953 | Chevrolet Corvette | Chevrolet Corvette (C1)
+eldorado | 1953 | Cadillac Eldorado | file:1953 Eldorado (14245524610).jpg
+gullwing | 1954 | Mercedes-Benz 300 SL | Mercedes-Benz 300 SL
+thunderbird | 1955 | Ford Thunderbird | Ford Thunderbird
+citroends | 1955 | Citroën DS | Citroën DS
+karmannghia | 1955 | Karmann Ghia | Volkswagen Karmann Ghia
+fiat500 | 1957 | Fiat 500 | Fiat 500
+trabant | 1957 | Trabant | file:Trabant601.jpg
+edsel | 1958 | The Edsel | file:58 Edsel Corsair (9130191315).jpg
+impala | 1958 | Chevrolet Impala | file:1958 Chevrolet Bel Air Impala Sport Coupe, front left, 06-15-2024.jpg
 mini | 1959 | The Mini | Mini
+elcamino | 1959 | Chevrolet El Camino | file:59 El Camino.jpg
+corvair | 1960 | Chevrolet Corvair | Chevrolet Corvair
+etype | 1961 | Jaguar E-Type | Jaguar E-Type
+ferrarigto | 1962 | Ferrari 250 GTO | Ferrari 250 GTO
+cobra | 1962 | Shelby Cobra | file:Shelby_AC_Cobra,_CSX2000.JPG
+stingray | 1963 | Corvette Sting Ray | Chevrolet Corvette (C2)
+db5 | 1963 | Aston Martin DB5 | Aston Martin DB5
+riviera | 1963 | Buick Riviera | file:Buick Riviera silver (cropped).jpg
 mustang | 1964 | Ford Mustang | Ford Mustang (first generation)
+gto | 1964 | Pontiac GTO | file:1966 Pontiac GTO (14229809133) (cropped).jpg
+barracuda | 1964 | Plymouth Barracuda | file:1964 Plymouth Barracuda, front left (Cruisin' the River Lowellville Car Cruise, July 17, 2023).jpg
+porsche911 | 1964 | Porsche 911 | Porsche 911 (classic)
+fordgt40 | 1964 | Ford GT40 | Ford GT40
+chevelle | 1964 | Chevrolet Chevelle | file:1964 Chevrolet Chevelle 300 4-door sedan, front left (Wings-n-Wheels 2023).jpg
+bronco | 1966 | Ford Bronco | file:Ford Bronco.jpg
+corolla | 1966 | Toyota Corolla | file:1966 Toyota Corolla 03.jpg
+miura | 1966 | Lamborghini Miura | Lamborghini Miura
+charger | 1966 | Dodge Charger | file:Atlantic Nationals Antique Cars (34552361283).jpg
+camaro | 1967 | Chevrolet Camaro | file:1967 Chevrolet Camaro Sport Coupe.JPG
+cougar | 1967 | Mercury Cougar | file:1967 Mercury Cougar, front right, 06-15-2024.jpg
+firebird | 1967 | Pontiac Firebird | file:1967 Pontiac Firebird 400 (30250531103) (cropped).jpg
+toyota2000 | 1967 | Toyota 2000GT | Toyota 2000GT
+roadrunner | 1968 | Plymouth Road Runner | Plymouth Road Runner
+z240 | 1969 | Datsun 240Z | file:Mondial de l'Automobile 2010, Paris - France (5058929956).jpg
+blazer | 1969 | Chevrolet Blazer | file:1972 K5 Blazer.jpg
+challenger-car | 1970 | Dodge Challenger | file:1970 Dodge Challenger RT 440 Magnum (13440447413) (cropped).jpg
+gremlin | 1970 | AMC Gremlin | AMC Gremlin
+pinto | 1970 | Ford Pinto | Ford Pinto
+rangerover | 1970 | Range Rover | file:1973 Land Rover Range Rover 3.5.jpg
+civic | 1972 | Honda Civic | file:1976 Honda Civic Hondamatic (38099844461).jpg
+vwgolf | 1974 | Volkswagen Golf | file:VW Golf I Facelift front 20081209.jpg
+countach | 1974 | Lamborghini Countach | file:Countach Autostadt.jpg
+pacer | 1975 | AMC Pacer | AMC Pacer
+bmw3 | 1975 | BMW 3 Series | file:1981 BMW 320 2.0 Front.jpg
+accord | 1976 | Honda Accord | file:Honda Accord Mk1 (18794188379) (cropped).jpg
+fiesta | 1976 | Ford Fiesta | file:Ford Fiesta MK1 front 20071023.jpg
+mazdarx7 | 1978 | Mazda RX-7 | file:1980 Mazda RX-7 SE Limited (17888386539) (cropped).jpg
+bmwm1 | 1978 | BMW M1 | BMW M1
+gwagen | 1979 | Mercedes G-Wagen | file:1986_280GE.jpg
+quattro | 1980 | Audi Quattro | Audi Quattro
+yugo | 1980 | Yugo | Yugo
 delorean | 1981 | DeLorean | DMC DeLorean
+camry | 1982 | Toyota Camry | file:1st Toyota Camry.jpg
+caravan | 1984 | Dodge Caravan minivan | file:87-90 Dodge Grand Caravan.jpg
+fiero | 1984 | Pontiac Fiero | Pontiac Fiero
+cherokee | 1984 | Jeep Cherokee | Jeep Cherokee (XJ)
+testarossa | 1984 | Ferrari Testarossa | Ferrari Testarossa
+taurus | 1986 | Ford Taurus | file:1st Ford Taurus GL sedan.jpg
+wrangler | 1986 | Jeep Wrangler | file:94 JEEP Wrangler (8235592322).jpg
+f40 | 1987 | Ferrari F40 | Ferrari F40
 miata | 1989 | Mazda Miata | Mazda MX-5 (NA)
+lexusls | 1989 | Lexus LS | file:Lexus LS 400 UCF10 I.jpg
+explorer | 1990 | Ford Explorer | file:1991-1994 Ford Explorer, Front right.png
+nsx | 1990 | Acura NSX | Honda NSX (first generation)
+lamdiablo | 1990 | Lamborghini Diablo | Lamborghini Diablo
+viper | 1992 | Dodge Viper | file:1992 Dodge Viper Petersen Automotive Museum.jpg
+hummer | 1992 | Hummer H1 | Hummer H1
+mclarenf1 | 1992 | McLaren F1 | McLaren F1
+grandcherokee | 1992 | Jeep Grand Cherokee | file:1993-1995 Jeep Grand Cherokee -- 03-30-2012.JPG
+outback | 1994 | Subaru Outback | file:1998 Subaru Outback (BG9 MY98) Special Edition station wagon (2010-09-23) 01.jpg
+rav4 | 1994 | Toyota RAV4 | file:1996 Toyota RAV4 in Purple Storm Metallic, front right, 07-06-2026.jpg
+odyssey-car | 1994 | Honda Odyssey | file:1996 Honda Odyssey van (2015-08-07) 01.jpg
+crv | 1995 | Honda CR-V | file:1996 Honda CR-V (RD1), front right.jpg
+z3 | 1995 | BMW Z3 | BMW Z3
+tacoma | 1995 | Toyota Tacoma | file:01-04 Toyota Tacoma.jpg
+boxster | 1996 | Porsche Boxster | file:1999 Porsche Boxster 2.5 Front.jpg
+gmev1 | 1996 | GM EV1 | file:EV1A014 (1) cropped.jpg
 prius | 1997 | Toyota Prius | Toyota Prius (XW10)
-model-s | 2012 | Tesla Model S | Tesla Model S`,
+navigator | 1997 | Lincoln Navigator | file:2001–02 Lincoln Navigator in College Park, Maryland (December 15, 2007).jpg
+prowler | 1997 | Plymouth Prowler | Plymouth Prowler
+newbeetle | 1998 | Volkswagen New Beetle | Volkswagen New Beetle
+smartcar | 1998 | Smart car | file:Smart City-Coupé passion front.jpg
+auditt | 1998 | Audi TT | file:2000 Audi TT Quattro 1.8 Front.jpg
+focus | 1998 | Ford Focus | file:1999 Ford Focus Zetec 1.8 Front.jpg
+escalade | 1999 | Cadillac Escalade | file:1st-Cadillac-Escalade.jpg
+insight | 1999 | Honda Insight | file:HondaInsight.jpg
+ptcruiser | 2000 | Chrysler PT Cruiser | Chrysler PT Cruiser
+aztek | 2000 | Pontiac Aztek | Pontiac Aztek
+hummerh2 | 2002 | Hummer H2 | Hummer H2
+cayenne | 2002 | Porsche Cayenne | file:Porsche Cayenne Turbo front 20080527.jpg
+enzo | 2002 | Ferrari Enzo | Ferrari Enzo Ferrari
+gallardo | 2003 | Lamborghini Gallardo | Lamborghini Gallardo
+fordgt | 2004 | Ford GT | file:Ford_GT_Carmel.jpg
+veyron | 2005 | Bugatti Veyron | Bugatti Veyron
+audir8 | 2006 | Audi R8 | file:Audi R8 - Flickr - Alexandre Prévot (160) (cropped).jpg
+nissangtr | 2007 | Nissan GT-R | Nissan GT-R
+kiasoul | 2008 | Kia Soul | file:Kia Soul AM Cocktail Orange (3) (cropped).jpg
+roadster | 2008 | Tesla Roadster | Tesla Roadster (first generation)
+leaf | 2010 | Nissan Leaf | file:2017 Nissan LEAF (ZE0 MY17) hatchback (2018-11-02) 01.jpg
+volt | 2010 | Chevrolet Volt | Chevrolet Volt
+model-s | 2012 | Tesla Model S | Tesla Model S
+modelx | 2015 | Tesla Model X | Tesla Model X
+bolt-car | 2016 | Chevrolet Bolt | file:Gray 2020 Chevrolet Bolt EV 01.jpg
+model3 | 2017 | Tesla Model 3 | file:2019 Tesla Model 3 Performance AWD Front.jpg
+modely | 2020 | Tesla Model Y | file:2022 Tesla Model Y Performance AWD.jpg
+mache | 2020 | Mustang Mach-E | Ford Mustang Mach-E
+rivian | 2021 | Rivian R1T truck | Rivian R1T
+cybertruck | 2023 | Tesla Cybertruck | Tesla Cybertruck`,
   toys: `
+teddybear | 1902 | Teddy bear | Teddy bear
+erector | 1913 | Erector Set | file:Early Erector set.jpg
+tinkertoy | 1914 | Tinkertoy | file:Tinkertoy 120137669430.JPG
+lincolnlogs | 1918 | Lincoln Logs go on sale | Lincoln Logs
 monopoly | 1935 | Monopoly | Monopoly (game)
+viewmaster | 1939 | View-Master | View-Master
+chutes | 1943 | Chutes and Ladders | file:Cnl03.jpg
 slinky | 1945 | Slinky | Slinky
+scrabble | 1948 | Scrabble | Scrabble
+candyland | 1949 | Candy Land | Candy Land
+clue | 1949 | Clue | file:Cluesuspectstokens.jpg
+cootie | 1949 | Cootie | The Game of Cootie
+sillyputty | 1950 | Silly Putty | Silly Putty
+magic8 | 1950 | Magic 8 Ball | Magic 8 Ball
 potato-head | 1952 | Mr. Potato Head | Mr. Potato Head
+matchbox | 1953 | Matchbox cars | file:Esso Wreck Truck Matchbox.jpg
+playdoh | 1956 | Play-Doh | file:Orange Play-Doh (2025).jpg
+yahtzee | 1956 | Yahtzee | Yahtzee
+frisbee | 1957 | Frisbee | Frisbee
+risk | 1957 | Risk | Risk (game)
 lego | 1958 | The Lego brick | file:Lego bricks.jpg
+hulahoop | 1958 | Hula hoop craze | Hula hoop
 barbie | 1959 | Barbie | Barbie
+trolls | 1959 | Troll dolls | Troll doll
 etch | 1960 | Etch A Sketch | Etch A Sketch
+gameoflife | 1960 | The Game of Life | The Game of Life
+seamonkeys | 1962 | Sea-Monkeys | Sea-Monkeys
+easybake | 1963 | Easy-Bake Oven | file:The first three versions of the famous Easy-Bake oven.jpg
+mousetrap | 1963 | Mouse Trap | file:Mouse Trap Board and Box.jpg
+gijoe | 1964 | G.I. Joe | file:GIJoe OriginalLineup.jpg
+operation | 1965 | Operation | file:Operation (game) logo.png
+spirograph | 1965 | Spirograph | Spirograph
+twister | 1966 | Twister | Twister (game)
+litebrite | 1967 | Lite-Brite | Lite-Brite
+hotwheels | 1968 | Hot Wheels | file:HOT WHEELS MAINLINE 2013 - CHEVY CAMARO.jpg
+bigwheel | 1969 | Big Wheel tricycle | Big Wheel (tricycle)
+nerf | 1970 | Nerf ball | file:Nerflogo-original.png
+uno | 1971 | Uno | file:Baraja de UNO.JPG
+weebles | 1971 | Weebles | Weeble
+shrinkydinks | 1973 | Shrinky Dinks | Shrinky Dinks
+connectfour | 1974 | Connect Four | Connect Four
+dnd | 1974 | Dungeons & Dragons | Dungeons & Dragons
+magnadoodle | 1974 | Magna Doodle | Magna Doodle
+petrock | 1975 | Pet Rock | Pet Rock
+stretcharm | 1976 | Stretch Armstrong | Stretch Armstrong
+simon | 1978 | Simon | Simon (game)
+speakspell | 1978 | Speak & Spell | Speak & Spell (toy)
+hippos | 1978 | Hungry Hungry Hippos | Hungry Hungry Hippos
+guesswho | 1979 | Guess Who? | file:Guess who game logo.png
 rubik | 1980 | Rubik's Cube goes worldwide | Rubik's Cube
+trivial | 1981 | Trivial Pursuit | Trivial Pursuit
+glowworm | 1982 | Glo Worm | Glo Worm
+cabbagepatch | 1983 | Cabbage Patch Kids craze | Cabbage Patch Kids
+carebears | 1983 | Care Bears toys | Care Bears
+jenga | 1983 | Jenga | file:Jenga distorted.jpg
+transformers | 1984 | Transformers | file:Transformers 2014 logo.png
+pictionary | 1985 | Pictionary | Pictionary
+teddyruxpin | 1985 | Teddy Ruxpin | Teddy Ruxpin
+americangirl | 1986 | American Girl dolls | file:American Girl Molly McIntire.jpg
+supersoaker | 1990 | Super Soaker | Super Soaker
+beanie | 1993 | Beanie Babies | file:Mom's Beanies (9120344523).jpg
+catan | 1995 | Catan | Catan
 tamagotchi | 1996 | Tamagotchi | Tamagotchi
-furby | 1998 | Furby | file:1998 Furby yayyyy.jpg`,
+tickleelmo | 1996 | Tickle Me Elmo | Tickle Me Elmo
+bopit | 1996 | Bop It | file:Bop it.jpg
+furby | 1998 | Furby | file:1998 Furby yayyyy.jpg
+cranium | 1998 | Cranium | Cranium (board game)
+apples | 1999 | Apples to Apples | Apples to Apples
+beyblade | 1999 | Beyblade | Beyblade (toy)
+razor | 2000 | Razor scooter | Razor (scooter)
+bratz | 2001 | Bratz dolls | file:Bratz dolls.jpg
+webkinz | 2005 | Webkinz | Webkinz
+zhuzhu | 2009 | Zhu Zhu Pets | file:Pipsqueak Go Go Hamster.png
+cah | 2011 | Cards Against Humanity | Cards Against Humanity
+explodingkittens | 2015 | Exploding Kittens | Exploding Kittens
+hatchimals | 2016 | Hatchimals | file:Hatchimals logo.png
+squishmallows | 2017 | Squishmallows | file:Flip-A-Mallows Animated.gif
+fidget | 2017 | Fidget spinner craze | Fidget spinner`,
   gadgets: `
 brownie | 1900 | Kodak Brownie camera | Brownie (camera)
 sx70 | 1972 | Polaroid SX-70 | Polaroid SX-70
@@ -194,23 +376,79 @@ takis | 1999 | Takis | food:0608866242482
 kindbar | 2004 | Kind bars | food:0602652431142
 chobani | 2007 | Chobani yogurt | food:0000103783001`,
   drinks: `
+hires | 1876 | Hires Root Beer | Hires Root Beer
+budweiser | 1876 | Budweiser | food:0062067335341
 drpepper | 1885 | Dr Pepper | file:Dr Pepper Dose 2024.jpg
 coke | 1886 | Coca-Cola | Coca-Cola
 pepsi | 1898 | Pepsi-Cola gets its name | file:Pepsi 355 ml, 591 ml, and 710 ml, Canada (obverse), 2026-03-05.jpg
+millerhigh | 1903 | Miller High Life | food:0034100015091
+canadadry | 1904 | Canada Dry ginger ale | food:3124480000347
+ovaltine | 1904 | Ovaltine | food:7612100062326
+rccola | 1905 | RC Cola | food:4860103352316
+crush | 1911 | Orange Crush | food:0078000013283
+cheerwine | 1917 | Cheerwine | food:0070925000690
 awroot | 1919 | A&W Root Beer | file:A&W Root Beer (14152516125).jpg
+ibc | 1919 | IBC Root Beer | food:0072796000038
+nehi | 1924 | Nehi | food:0029500267621
+corona | 1925 | Corona beer | food:5014379014457
 koolaid | 1927 | Kool-Aid | food:0043000082201
+yoohoo | 1928 | Yoo-hoo | food:0072350000542
+v8 | 1933 | V8 juice | food:0051000185600
+hawaiianpunch | 1934 | Hawaiian Punch | food:0014800007411
+bigred | 1937 | Big Red | file:Big Red bottle.jpg
+squirt | 1938 | Squirt | food:07820809
+nescafe | 1938 | Nescafé | food:0028000919603
 fanta | 1940 | Fanta | food:8847100560094
+nesquik | 1948 | Nesquik | food:7613031513031
 tang | 1959 | Tang goes on sale | food:0043000059050
 sprite | 1961 | Sprite arrives in America | food:0049000050158
+swissmiss | 1961 | Swiss Miss cocoa | food:0070920476513
 tab | 1963 | Tab | file:Tab can.png
+sunnyd | 1963 | SunnyD | food:0050200008801
+dietpepsi | 1964 | Diet Pepsi | food:0001200017197
 gatorade | 1965 | Gatorade | file:GSeries.jpg
+fresca | 1966 | Fresca | food:04924805
+slurpee | 1966 | Slurpee | food:00529301
 caprisun | 1969 | Capri Sun | food:4000177012529
 snapple | 1972 | Snapple | food:0076183323748
+millerlite | 1975 | Miller Lite | food:06065418
+countrytime | 1975 | Country Time lemonade | food:0043000951149
+juicyjuice | 1977 | Juicy Juice | food:0850010301440
+coorslight | 1978 | Coors Light | food:0071990300944
+melloyello | 1979 | Mello Yello | food:0049000028935
+sunkist | 1979 | Sunkist orange soda | food:07827404
+lacroix | 1980 | LaCroix | file:La Croix can.png
 dietcoke | 1982 | Diet Coke | file:Diet Coke Products.JPG
+budlight | 1982 | Bud Light | food:0018200531682
+crystallight | 1984 | Crystal Light | food:0043000011201
+samadams | 1984 | Samuel Adams beer | food:0087692000051
+cherrycoke | 1985 | Cherry Coke | Coca-Cola Cherry
+newcoke | 1985 | New Coke | New Coke
+jolt | 1985 | Jolt Cola | food:9318340710031
 redbull | 1987 | Red Bull | file:Red Bull energy drinks.jpg
+powerade | 1988 | Powerade | food:0049000045758
 crystalpepsi | 1992 | Crystal Pepsi | food:01266805
+arizona | 1992 | AriZona iced tea | food:0613008776435
+zima | 1993 | Zima | Zima (drink)
+aquafina | 1994 | Aquafina water | food:01215704
+fruitopia | 1994 | Fruitopia | Fruitopia
 frappuccino | 1995 | Starbucks Frappuccino | food:01218002
-monster | 2002 | Monster Energy | food:4265178570816`,
+fijiwater | 1996 | Fiji Water | food:0632565000197
+kcup | 1998 | Keurig K-Cups | food:0762111236036
+dasani | 1999 | Dasani water | food:9781338569056
+vitaminwater | 2000 | Vitaminwater | food:0786162650030
+rockstar | 2001 | Rockstar energy drink | food:0818094000482
+codered | 2001 | Mountain Dew Code Red | food:0012000002243
+monster | 2002 | Monster Energy | food:4265178570816
+vanillacoke | 2002 | Vanilla Coke | food:06756905
+fivehour | 2004 | 5-hour Energy | food:0719410175016
+bajablast | 2004 | Baja Blast | food:0012000183386
+celsius | 2004 | Celsius | food:0889392607215
+cokezero | 2005 | Coke Zero | food:0480198101664
+whiteclaw | 2016 | White Claw | food:0635985025986
+bubly | 2018 | Bubly | food:0012000181139
+liquiddeath | 2019 | Liquid Death | food:0860000023900
+prime | 2022 | Prime Hydration | food:0850003560502`,
   films: `
 snowwhite | 1937 | Snow White | Snow White and the Seven Dwarfs (1937 film)
 oz | 1939 | The Wizard of Oz | The Wizard of Oz
@@ -469,17 +707,147 @@ mandalorian | 2019 | The Mandalorian, season one | tv:#38963
 tedlasso | 2020 | Ted Lasso, season one | tv:#44458
 squidgame | 2021 | Squid Game, season one | tv:#43687`,
   albums: `
-petsounds | 1966 | Pet Sounds | album:Pet Sounds/The Beach Boys
-abbeyroad | 1969 | Abbey Road | album:Abbey Road/The Beatles
-darkside | 1973 | The Dark Side of the Moon | album:The Dark Side of the Moon/Pink Floyd
-hotelcal | 1976 | Hotel California | album:Hotel California/Eagles
-rumours | 1977 | Rumours | album:Rumours/Fleetwood Mac
-thriller | 1982 | Thriller | album:Thriller/Michael Jackson
-bornusa | 1984 | Born in the U.S.A. | album:Born in the U.S.A./Bruce Springsteen
-nevermind | 1991 | Nevermind | album:Nevermind/Nirvana
-jagged | 1995 | Jagged Little Pill | album:Jagged Little Pill/Alanis Morissette
-backtoblack | 2006 | Back to Black | album:Back to Black/Amy Winehouse
-adele21 | 2011 | 21 by Adele | album:21/Adele`,
+elvis56 | 1956 | Elvis Presley's first album | album:#2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc
+kindofblue | 1959 | Kind of Blue by Miles Davis | album:#8e8a594f-2175-38c7-a871-abb68ec363e7
+freewheelin | 1963 | The Freewheelin' Bob Dylan by Bob Dylan | album:#169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad
+meetbeatles | 1964 | Meet the Beatles! by The Beatles | album:#c2c696fc-6beb-3dfb-bb15-7bb021ebeb5d
+harddays | 1964 | A Hard Day's Night by The Beatles | album:#06281c4d-112d-33b0-a25b-df63b420eae7
+highway61 | 1965 | Highway 61 Revisited by Bob Dylan | album:#fb48b1dc-412f-36aa-8820-1023c08c46c6
+rubbersoul | 1965 | Rubber Soul by The Beatles | album:#dca03435-8adb-30a5-ba82-5a162267ff38
+petsounds | 1966 | Pet Sounds by The Beach Boys | album:Pet Sounds/The Beach Boys
+revolver | 1966 | Revolver by The Beatles | album:#72d15666-99a7-321e-b1f3-a3f8c09dff9f
+sgtpepper | 1967 | Sgt. Pepper's Lonely Hearts Club Band by The Beatles | album:#9f7a4c28-8fa2-3113-929c-c47a9f7982c3
+thedoors | 1967 | The Doors' first album | album:#8ebffd15-06c3-3b88-a761-ec18c5513287
+experienced | 1967 | Are You Experienced by The Jimi Hendrix Experience | album:#da40e720-2097-3730-8a7f-0c2ddbff4a96
+folsom | 1968 | At Folsom Prison by Johnny Cash | album:#6b4ea595-3378-3019-be5f-058412670791
+whitealbum | 1968 | The Beatles' White Album | album:#055be730-dcad-31bf-b550-45ba9c202aa3
+cheapthrills | 1968 | Cheap Thrills by Big Brother and the Holding Company | album:#02de8887-e93b-3ea6-8b6d-de072a159bba
+abbeyroad | 1969 | Abbey Road by The Beatles | album:Abbey Road/The Beatles
+ledzep1 | 1969 | Led Zeppelin's first album | album:#0f18ec88-aa87-38a9-8a65-f03d81763560
+tommy | 1969 | Tommy by The Who | album:#0e587339-406a-3d21-8678-73e46e250379
+letitbleed | 1969 | Let It Bleed by The Rolling Stones | album:#784c0edd-0f37-33a2-9ca5-dff87b4f999c
+letitbe | 1970 | Let It Be by The Beatles | album:#bff544a7-56e0-3ed6-9e0f-3b676cca9111
+dejavu | 1970 | Déjà Vu by Crosby, Stills, Nash & Young | album:#3412fd44-c6e6-3a3b-b91a-964a055192ec
+paranoid | 1970 | Paranoid by Black Sabbath | album:#cc053745-c447-3566-8f27-bed5438c9133
+abraxas | 1970 | Abraxas by Santana | album:#43424c73-fc58-36b0-b9cf-f8b057ac0603
+tapestry | 1971 | Tapestry by Carole King | album:#6e4f39e6-3403-39d7-81c6-8e61a990d509
+whatsgoingon | 1971 | What's Going On by Marvin Gaye | album:#c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90
+stickyfingers | 1971 | Sticky Fingers by The Rolling Stones | album:#4a4213d0-f224-3d51-bcca-476f61162681
+ledzep4 | 1971 | Led Zeppelin IV by Led Zeppelin | album:#2e61da88-39e9-3473-81d2-c964cb394952
+bluejoni | 1971 | Blue by Joni Mitchell | album:#42d725fb-a8b7-388c-8866-3b02789af326
+harvest | 1972 | Harvest by Neil Young | album:#b25419cf-71bf-3a54-8cd4-2161c61056a0
+exile | 1972 | Exile on Main St. by The Rolling Stones | album:#4838a3c9-fd2b-30a5-83eb-e32545b5d7fc
+ziggy | 1972 | Ziggy Stardust by David Bowie | album:#6c9ae3dd-32ad-472c-96be-69d0a3536261
+darkside | 1973 | The Dark Side of the Moon by Pink Floyd | album:The Dark Side of the Moon/Pink Floyd
+yellowbrick | 1973 | Goodbye Yellow Brick Road by Elton John | album:#80df0f1b-4ce7-348a-aa1b-0d31ebff111a
+innervisions | 1973 | Innervisions by Stevie Wonder | album:#e626b377-74c5-3b97-8f16-8cef5e1c04ea
+bandonrun | 1973 | Band on the Run by Paul McCartney and Wings | album:#2b678170-1c4e-3e61-b18c-f889fc1537b3
+bloodtracks | 1975 | Blood on the Tracks by Bob Dylan | album:#9c1b8072-eb1d-33d2-af8c-984d46e40902
+wishyouwere | 1975 | Wish You Were Here by Pink Floyd | album:#1a272023-10d3-38ee-bab3-317b55fcc21d
+horses | 1975 | Horses by Patti Smith | album:#ff8f533c-3cb3-3877-9209-11f433edaad2
+kissalive | 1975 | Alive! by Kiss | album:#aa876c87-138c-339b-8176-abacb4e45259
+hotelcal | 1976 | Hotel California by Eagles | album:Hotel California/Eagles
+frampton | 1976 | Frampton Comes Alive! by Peter Frampton | album:#cbf9819e-4a0b-35f1-9b1c-ab34764cf10c
+songskeylife | 1976 | Songs in the Key of Life by Stevie Wonder | album:#ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f
+bostonlp | 1976 | Boston's first album | album:#f0371fc4-3e22-3d8d-8ce3-4af873ea6f1c
+ramones | 1976 | The Ramones' first album | album:#7de1e321-4a53-3feb-b83e-f1dab88bf952
+rumours | 1977 | Rumours by Fleetwood Mac | album:Rumours/Fleetwood Mac
+batouthell | 1977 | Bat Out of Hell by Meat Loaf | album:#47616c4c-5d4b-30f6-83bc-60e1c696b099
+feverlp | 1977 | Saturday Night Fever soundtrack | album:#6e9a06a8-c8bb-3ea9-877a-417e74bb1c2e
+bollocks | 1977 | Never Mind the Bollocks by Sex Pistols | album:#e959a4b3-6306-3c45-9df6-e7241dae9ea3
+stranger-albums | 1977 | The Stranger by Billy Joel | album:#735bcee6-6be6-3957-af15-d21ba2bd355b
+aja | 1977 | Aja by Steely Dan | album:#8588c5a5-b491-37a4-8d51-2227346a072e
+thecars | 1978 | The Cars' first album | album:#36172f3d-9b55-37f1-9fd4-0cbd2f3af0ce
+parallellines | 1978 | Parallel Lines by Blondie | album:#0c1a4d70-5926-3ae8-aa25-466fe65639fe
+vanhalen | 1978 | Van Halen's first album | album:#43a0e8b5-6059-397f-81e6-b8df5a648496
+greaselp | 1978 | Grease soundtrack | album:#61cb81de-fc03-3437-8ba0-216730ff9c03
+londoncalling | 1979 | London Calling by The Clash | album:#8d73e45e-7ca1-3cb4-ae28-6da76196c17c
+offthewall | 1979 | Off the Wall by Michael Jackson | album:#ee749c63-5699-38e0-b565-7e84414648d9
+thewall | 1979 | The Wall by Pink Floyd | album:#f2026101-945b-3d05-9ef4-aa718fc3feef
+breakfastus | 1979 | Breakfast in America by Supertramp | album:#d584f7e7-55b4-39a1-87e9-af3b86773132
+backinblack | 1980 | Back in Black by AC/DC | album:#d3bc1a64-7561-3787-b680-0003aa50f8f1
+doublefantasy | 1980 | Double Fantasy by John Lennon and Yoko Ono | album:#790ec782-7344-366c-af67-4a427bcaf991
+escapelp | 1981 | Escape by Journey | album:#89ed7ed6-4292-3892-b0de-c9c27005c08d
+tattooyou | 1981 | Tattoo You by The Rolling Stones | album:#fdbc4f51-817d-33ab-af9f-4bcc22286932
+thriller | 1982 | Thriller by Michael Jackson | album:Thriller/Michael Jackson
+rio | 1982 | Rio by Duran Duran | album:#3c638420-8208-3c01-b723-f061b10e3f3a
+synchronicity | 1983 | Synchronicity by The Police | album:#f6df6292-fd40-37c3-bd61-22c53abfe773
+sounusual | 1983 | She's So Unusual by Cyndi Lauper | album:#46d415e9-39b7-3978-9e3d-d9d8a32c6751
+bornusa | 1984 | Born in the U.S.A. by Bruce Springsteen | album:Born in the U.S.A./Bruce Springsteen
+purplerain | 1984 | Purple Rain by Prince | album:#b93a7c47-a6d4-33f2-9034-53fdd991f4ba
+brothersarms | 1985 | Brothers in Arms by Dire Straits | album:#b02f651e-32a1-30ae-bc23-070b59170278
+graceland | 1986 | Graceland by Paul Simon | album:#19847822-1430-3380-9cf1-bc45545b34ac
+slippery | 1986 | Slippery When Wet by Bon Jovi | album:#f07346e6-c889-33b8-83c8-ad987d7b14f6
+licensedill | 1986 | Licensed to Ill by Beastie Boys | album:#57f5e7c8-2a6e-34a0-b4cd-0e77695bc36f
+raisinghell | 1986 | Raising Hell by Run-DMC | album:#a209c0a5-e9b2-37ff-a76d-df5bc405a0e8
+joshuatree | 1987 | The Joshua Tree by U2 | album:#6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d
+appetite | 1987 | Appetite for Destruction by Guns N' Roses | album:#a0b94d0a-210b-4b15-bd1d-93be2196c14a
+badlp | 1987 | Bad by Michael Jackson | album:#a5711a77-42d1-3f4c-830c-e27a96f0800f
+hysteria | 1987 | Hysteria by Def Leppard | album:#12fa3845-7c62-36e5-a8da-8be137155a72
+compton | 1988 | Straight Outta Compton by N.W.A | album:#fed1608d-80b7-38d2-aeb8-c6357f0d4c23
+likeaprayer | 1989 | Like a Prayer by Madonna | album:#1f75a8df-176c-3d23-8f1f-b0c8935682ec
+fullmoon | 1989 | Full Moon Fever by Tom Petty | album:#ffbef03e-3651-39db-8a2f-e140dc5aa219
+nevermind | 1991 | Nevermind by Nirvana | album:Nevermind/Nirvana
+tenlp | 1991 | Ten by Pearl Jam | album:#cea5d18a-1924-3cda-bebc-38933834b25d
+blackalbum | 1991 | Metallica's Black Album | album:#e8f70201-8899-3f0c-9e07-5d6495bc8046
+achtung | 1991 | Achtung Baby by U2 | album:#744c7a1b-ac79-35c4-bd92-7e2c6a24c8d8
+bloodsugar | 1991 | Blood Sugar Sex Magik by Red Hot Chili Peppers | album:#68bee70d-b425-3813-aca7-dd7b912c3d11
+ropinwind | 1991 | Ropin' the Wind by Garth Brooks | album:#0532c91d-e099-3d5c-8fac-4711035f7297
+bodyguard | 1992 | The Bodyguard soundtrack | album:#9577b974-cce5-35b2-82d0-0969e5484a73
+siamese | 1993 | Siamese Dream by The Smashing Pumpkins | album:#a159e102-18bb-42ca-a59e-5f96a7eff241
+dookie | 1994 | Dookie by Green Day | album:#314cffd4-daa5-3337-85e5-e54165a96113
+illmatic | 1994 | Illmatic by Nas | album:#28298e2c-4d70-3eed-a0f5-a3280c662b3d
+readytodie | 1994 | Ready to Die by The Notorious B.I.G. | album:#5afcfeac-118a-35e6-af0d-35ec9003354d
+crazysexy | 1994 | CrazySexyCool by TLC | album:#3d886c06-a4c7-3431-be87-2b2940f07acd
+bluealbum | 1994 | Weezer's Blue Album | album:#c7b245c9-8099-32ea-af95-893acedde2cf
+jagged | 1995 | Jagged Little Pill by Alanis Morissette | album:Jagged Little Pill/Alanis Morissette
+morningglory | 1995 | (What's the Story) Morning Glory? by Oasis | album:#cc7e6348-cc55-31fa-aeb2-748a46a81cb3
+tragic | 1995 | Tragic Kingdom by No Doubt | album:#04b0b075-bed7-388b-b44b-cf34077ad96c
+thescore | 1996 | The Score by Fugees | album:#dd2203dd-a149-316b-ad7f-a303dc4fc459
+spicelp | 1996 | Spice by Spice Girls | album:#4180845c-8700-3fda-af8f-0b9f3a932009
+comeonover | 1997 | Come On Over by Shania Twain | album:#45bcf3e0-a274-3bdd-9130-299a5ef780ea
+okcomputer | 1997 | OK Computer by Radiohead | album:#b1392450-e666-3926-a536-22c65f834433
+laurynhill | 1998 | The Miseducation of Lauryn Hill by Lauryn Hill | album:#8691d12c-abd8-385c-b1eb-d841190124f7
+californication | 1999 | Californication by Red Hot Chili Peppers | album:#ca5dfcc3-83fb-3eee-9061-c27296b77b2c
+supernatural | 1999 | Supernatural by Santana | album:#70e23797-9da2-33bb-be6f-a85e7b581b69
+enemastate | 1999 | Enema of the State by Blink-182 | album:#cd367c59-eb86-384b-bbc7-62f6d2d677b9
+mmlp | 2000 | The Marshall Mathers LP by Eminem | album:#b0fa91c8-0996-38f1-ab84-797f58d7c4eb
+stankonia | 2000 | Stankonia by Outkast | album:#00d2cd53-21c9-3738-b683-56847b7b0040
+nostrings | 2000 | No Strings Attached by NSYNC | album:#a648d0c2-1438-33d0-87d2-5fbab3c0990a
+parachutes | 2000 | Parachutes by Coldplay | album:#1dc4c347-a1db-32aa-b14f-bc9cc507b843
+hybridtheory | 2000 | Hybrid Theory by Linkin Park | album:#b5b4bb4b-8ba5-3acf-88cb-4cae2699d8da
+songsaminor | 2001 | Songs in A Minor by Alicia Keys | album:#5701e04b-efc2-3429-b8af-c6596f1d08cf
+comeaway | 2002 | Come Away with Me by Norah Jones | album:#6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8
+getrich | 2003 | Get Rich or Die Tryin' by 50 Cent | album:#f624ead2-e4ba-4e52-bea5-4362b1c67b14
+elephantlp | 2003 | Elephant by The White Stripes | album:#d85b9684-4277-3565-b89b-115c8b4b7fd3
+collegedrop | 2004 | The College Dropout by Kanye West | album:#8a01217e-6947-3927-a39b-6691104694f1
+americanidiot | 2004 | American Idiot by Green Day | album:#de9bf827-a9b0-348b-a7c9-556c03c3fb07
+usherconf | 2004 | Confessions by Usher | album:#0ee013ee-5f59-35d5-b6b8-26a0cb3e4372
+hotfuss | 2004 | Hot Fuss by The Killers | album:#e8c09b4e-33ae-368b-8f70-24b4e14fb9ad
+backtoblack | 2006 | Back to Black by Amy Winehouse | album:Back to Black/Amy Winehouse
+blackparade | 2006 | The Black Parade by My Chemical Romance | album:#bcba43e7-2f72-3b60-b234-577e77fd2d9e
+goodgirl | 2007 | Good Girl Gone Bad by Rihanna | album:#7e48f018-b774-32e6-a68b-b42db04535c0
+fearless | 2008 | Fearless by Taylor Swift | album:#63eba062-847c-3b73-8b0f-6baf27bba6fa
+thefame | 2008 | The Fame by Lady Gaga | album:#e5495719-b3ad-3eea-a533-fb70af43c23d
+vivalavida | 2008 | Viva la Vida by Coldplay | album:#a1084754-8bb5-3ebc-bbd2-6a27d48e798a
+teenagedream | 2010 | Teenage Dream by Katy Perry | album:#e6f683c9-fc85-412c-a352-d6e411fc2603
+adele21 | 2011 | 21 by Adele | album:21/Adele
+borntodie | 2012 | Born to Die by Lana Del Rey | album:#4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc
+randomaccess | 2013 | Random Access Memories by Daft Punk | album:#aa997ea0-2936-40bd-884d-3af8a0e064dc
+ts1989 | 2014 | 1989 by Taylor Swift | album:#4d9ec1c2-58ec-48a4-aa0a-916718adead0
+adele25 | 2015 | 25 by Adele | album:#5537624c-3d2f-4f5c-8099-df916082c85c
+hamilton | 2015 | Hamilton cast recording | album:#4c615b1c-5af9-432b-9342-e39137ade143
+topimp | 2015 | To Pimp a Butterfly by Kendrick Lamar | album:#d9103c72-3807-4378-9ce7-b6f3e8fdd547
+lemonadelp | 2016 | Lemonade by Beyoncé | album:#c1f22e07-7bdf-4a4f-8b50-7747c1091ef6
+dividelp | 2017 | Divide by Ed Sheeran | album:#e05f9927-e24b-41c5-928d-d0e008a12444
+goldenhour | 2018 | Golden Hour by Kacey Musgraves | album:#56713bde-f9de-4097-bbe3-41d9d7af32c4
+fallasleep | 2019 | When We All Fall Asleep, Where Do We Go? by Billie Eilish | album:#72375978-a9a1-4254-b957-85565c716b7e
+folklore | 2020 | Folklore by Taylor Swift | album:#f1d08326-c23b-4b43-be3b-20b33ab10bf6
+sourlp | 2021 | Sour by Olivia Rodrigo | album:#2ae2e504-7116-4b4f-b632-9748bb18ccd2
+harryshouse | 2022 | Harry's House by Harry Styles | album:#d712ba0e-25fa-4c03-aecd-ec0c100deba5
+midnights | 2022 | Midnights by Taylor Swift | album:#0dcc84fb-c592-46e9-ba92-a52bb44dd553
+cowboycarter | 2024 | Cowboy Carter by Beyoncé | album:#fa566e7b-254a-4fab-8aa5-ebcb7592d7f2
+shortsweet | 2024 | Short n' Sweet by Sabrina Carpenter | album:#c8bea388-c195-4177-bf9b-7469f6e695a1`,
   songs: `
 whitechristmas | 1942 | White Christmas by Bing Crosby | Bing Crosby
 clock | 1954 | Rock Around the Clock by Bill Haley | Bill Haley
@@ -598,14 +966,127 @@ espresso | 2024 | Espresso by Sabrina Carpenter | Sabrina Carpenter`,
   games: `
 pong | 1972 | Pong | Pong
 invaders | 1978 | Space Invaders | Space Invaders
+asteroids | 1979 | Asteroids | Asteroids (video game)
 pacman | 1980 | Pac-Man | Pac-Man
+galaga | 1981 | Galaga | Galaga
+donkeykong | 1981 | Donkey Kong | Donkey Kong (1981 video game)
+frogger | 1981 | Frogger | Frogger
+defender | 1981 | Defender | Defender (1981 video game)
+qbert | 1982 | Q*bert | Q*bert
+digdug | 1982 | Dig Dug | Dig Dug
+pitfall | 1982 | Pitfall! | Pitfall!
+joust | 1982 | Joust | Joust (video game)
+poleposition | 1982 | Pole Position | Pole Position (video game)
+dragonslair | 1983 | Dragon's Lair | Dragon's Lair (1983 video game)
+duckhunt | 1984 | Duck Hunt | Duck Hunt
+excitebike | 1984 | Excitebike | Excitebike
 mario | 1985 | Super Mario Bros. | Super Mario Bros.
+gauntlet | 1985 | Gauntlet | Gauntlet (1985 video game)
+carmen | 1985 | Where in the World Is Carmen Sandiego? | Where in the World Is Carmen Sandiego? (1985 video game)
+paperboy | 1985 | Paperboy | Paperboy (video game)
+zelda | 1986 | The Legend of Zelda | The Legend of Zelda (video game)
+metroid | 1986 | Metroid | Metroid (video game)
+castlevania | 1986 | Castlevania | Castlevania (1986 video game)
+bubblebobble | 1986 | Bubble Bobble | Bubble Bobble (video game)
+contra | 1987 | Contra | Contra (video game)
+megaman | 1987 | Mega Man | Mega Man (1987 video game)
+doubledragon | 1987 | Double Dragon | Double Dragon (video game)
+finalfantasy | 1987 | Final Fantasy | Final Fantasy (video game)
+mario3 | 1988 | Super Mario Bros. 3 | Super Mario Bros. 3
+princeofpersia | 1989 | Prince of Persia | Prince of Persia (1989 video game)
+simcity | 1989 | SimCity | SimCity (1989 video game)
+gbtetris | 1989 | Tetris on the Game Boy | Tetris (Game Boy video game)
+marioworld | 1990 | Super Mario World | Super Mario World
+solitaire | 1990 | Solitaire on Windows | Microsoft Solitaire
 sonic | 1991 | Sonic the Hedgehog | Sonic the Hedgehog (1991 video game)
+lemmings | 1991 | Lemmings | Lemmings (video game)
+streetfighter2 | 1991 | Street Fighter II | Street Fighter II
+civilization | 1991 | Civilization | Civilization (video game)
+mortalkombat | 1992 | Mortal Kombat | Mortal Kombat (1992 video game)
+mariokart | 1992 | Super Mario Kart | Super Mario Kart
+kirby | 1992 | Kirby's Dream Land | Kirby's Dream Land
 doom | 1993 | Doom | Doom (1993 video game)
+nbajam | 1993 | NBA Jam | NBA Jam (1993 video game)
+starfox | 1993 | Star Fox | Star Fox (1993 video game)
+myst | 1993 | Myst | Myst
+dkcountry | 1994 | Donkey Kong Country | Donkey Kong Country
+warcraft | 1994 | Warcraft | Warcraft: Orcs & Humans
+earthwormjim | 1994 | Earthworm Jim | Earthworm Jim (video game)
+chronotrigger | 1995 | Chrono Trigger | Chrono Trigger
+twistedmetal | 1995 | Twisted Metal | Twisted Metal (1995 video game)
+mario64 | 1996 | Super Mario 64 | Super Mario 64
+tombraider | 1996 | Tomb Raider | Tomb Raider (1996 video game)
+crash | 1996 | Crash Bandicoot | Crash Bandicoot (video game)
+quake | 1996 | Quake | Quake (video game)
+residentevil | 1996 | Resident Evil | Resident Evil (1996 video game)
+pokemonred | 1996 | The first Pokémon games | Pokémon Red, Blue, and Yellow
+mariokart64 | 1996 | Mario Kart 64 | Mario Kart 64
 goldeneye | 1997 | GoldenEye 007 | GoldenEye 007 (1997 video game)
+ff7 | 1997 | Final Fantasy VII | Final Fantasy VII
+granturismo | 1997 | Gran Turismo | Gran Turismo (1997 video game)
+ageofempires | 1997 | Age of Empires | Age of Empires (video game)
+gta1 | 1997 | The first Grand Theft Auto | Grand Theft Auto (video game)
+ocarina | 1998 | Zelda: Ocarina of Time | The Legend of Zelda: Ocarina of Time
+halflife | 1998 | Half-Life | Half-Life (video game)
+starcraft | 1998 | StarCraft | StarCraft (video game)
+metalgear | 1998 | Metal Gear Solid | Metal Gear Solid (1998 video game)
+banjo | 1998 | Banjo-Kazooie | Banjo-Kazooie (video game)
+spyro | 1998 | Spyro the Dragon | Spyro the Dragon
+ddr | 1998 | Dance Dance Revolution | Dance Dance Revolution (1998 video game)
+smashbros | 1999 | Super Smash Bros. | Super Smash Bros. (video game)
+tonyhawk | 1999 | Tony Hawk's Pro Skater | Tony Hawk's Pro Skater (video game)
+rct | 1999 | RollerCoaster Tycoon | RollerCoaster Tycoon (video game)
+silenthill | 1999 | Silent Hill | Silent Hill (video game)
 sims | 2000 | The Sims | The Sims (video game)
+diablo2 | 2000 | Diablo II | Diablo II
+halo | 2001 | Halo | Halo: Combat Evolved
+gta3 | 2001 | Grand Theft Auto III | Grand Theft Auto III
+luigi | 2001 | Luigi's Mansion | Luigi's Mansion
+kingdomhearts | 2002 | Kingdom Hearts | Kingdom Hearts (video game)
+vicecity | 2002 | Grand Theft Auto: Vice City | Grand Theft Auto: Vice City
+callofduty | 2003 | Call of Duty | Call of Duty (video game)
+wow | 2004 | World of Warcraft | World of Warcraft
+halo2 | 2004 | Halo 2 | Halo 2
+sanandreas | 2004 | Grand Theft Auto: San Andreas | Grand Theft Auto: San Andreas
+guitarhero | 2005 | Guitar Hero | Guitar Hero (video game)
+godofwar | 2005 | God of War | God of War (2005 video game)
+nintendogs | 2005 | Nintendogs | Nintendogs
+brainage | 2005 | Brain Age | Brain Age: Train Your Brain in Minutes a Day!
 wiisports | 2006 | Wii Sports | Wii Sports
-angrybirds | 2009 | Angry Birds | Angry Birds (video game)`,
+gearsofwar | 2006 | Gears of War | Gears of War (video game)
+roblox | 2006 | Roblox | file:ROBLOX 2010 Logo.svg
+halo3 | 2007 | Halo 3 | Halo 3
+portal | 2007 | Portal | Portal (video game)
+bioshock | 2007 | BioShock | BioShock
+assassins | 2007 | Assassin's Creed | Assassin's Creed (video game)
+rockband | 2007 | Rock Band | Rock Band (video game)
+mariogalaxy | 2007 | Super Mario Galaxy | Super Mario Galaxy
+wiifit | 2007 | Wii Fit | Wii Fit
+gta4 | 2008 | Grand Theft Auto IV | Grand Theft Auto IV
+mariokartwii | 2008 | Mario Kart Wii | Mario Kart Wii
+angrybirds | 2009 | Angry Birds | Angry Birds (video game)
+pvz | 2009 | Plants vs. Zombies | Plants vs. Zombies (video game)
+farmville | 2009 | FarmVille | FarmVille
+justdance | 2009 | Just Dance | Just Dance (video game)
+wordsfriends | 2009 | Words with Friends | Words with Friends
+reddead | 2010 | Red Dead Redemption | Red Dead Redemption
+fruitninja | 2010 | Fruit Ninja | Fruit Ninja
+minecraft | 2011 | Minecraft's full release | file:Minecraft Creeper (Crop).png
+skyrim | 2011 | Skyrim | The Elder Scrolls V: Skyrim
+templerun | 2011 | Temple Run | Temple Run
+candycrush | 2012 | Candy Crush Saga | Candy Crush Saga
+gta5 | 2013 | Grand Theft Auto V | Grand Theft Auto V
+lastofus | 2013 | The Last of Us | The Last of Us (video game)
+flappybird | 2013 | Flappy Bird | Flappy Bird
+splatoon | 2015 | Splatoon | Splatoon (video game)
+rocketleague | 2015 | Rocket League | Rocket League
+pokemongo | 2016 | Pokémon Go | Pokémon Go
+botw | 2017 | Zelda: Breath of the Wild | The Legend of Zelda: Breath of the Wild
+fortnite | 2017 | Fortnite | file:Battling in fortnite.jpg
+amongus | 2018 | Among Us | Among Us
+newhorizons-game | 2020 | Animal Crossing: New Horizons | Animal Crossing: New Horizons
+wordle | 2021 | Wordle | file:Wordle 196 example.svg
+eldenring | 2022 | Elden Ring | Elden Ring`,
   events: `
 wright | 1903 | The Wright brothers fly | Wright Flyer
 titanic | 1912 | The Titanic sinks | Sinking of the Titanic

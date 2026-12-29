@@ -75,7 +75,7 @@ async function commons(list) {
     const part = list.slice(i, i + 50), key = t => t.replace(/^File:/, '').replaceAll('_', ' ').normalize('NFC');
     const q = new URLSearchParams({ action: 'query', format: 'json', formatversion: 2, prop: 'imageinfo', iiprop: 'url', iiurlwidth: 960,
       titles: part.map(c => 'File:' + c.from.slice(5)).join('|') });
-    const { query } = await get('https://commons.wikimedia.org/w/api.php?' + q);
+    const { query } = await get('https://en.wikipedia.org/w/api.php?' + q);   // knows Commons files as well as its own
     for (const c of part) {
       const info = query.pages.find(p => key(p.title) === key(c.from.slice(5)))?.imageinfo?.[0];
       if (info) found(c, info.thumburl, info.descriptionurl); else problems.push(`${c.id}: no file called ${c.from.slice(5)}`);
@@ -101,8 +101,9 @@ async function packs(list) {
 }
 async function albums(list) { // MusicBrainz asks for one request a second
   for (const c of list) {
+    if (c.from[6] === '#') { const id = c.from.slice(7); found(c, `https://coverartarchive.org/release-group/${id}/front-1200`, `https://musicbrainz.org/release-group/${id}`); continue; }   // an exact one
     try {
-      const [title, artist] = c.from.slice(6).split('/');
+      const [title, ...rest] = c.from.slice(6).split('/'), artist = rest.join('/');   // AC/DC
       const q = `releasegroup:"${title}" AND artist:"${artist}" AND primarytype:album`;
       const r = await get('https://musicbrainz.org/ws/2/release-group?fmt=json&limit=5&query=' + encodeURIComponent(q));
       const g = r['release-groups'].find(g => g.title.toLowerCase() === title.toLowerCase() && !g['secondary-types']?.length) || r['release-groups'][0];
