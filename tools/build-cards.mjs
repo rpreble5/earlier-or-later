@@ -7,7 +7,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { AS_IS, DECK, HIDE, NEVER_CROP, OBJECTS } from './card-list.mjs';
+import { AS_IS, CROP, DECK, HIDE, NEVER_CROP, OBJECTS, PLAIN } from './card-list.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = path.join(ROOT, '.cache');
@@ -114,8 +114,10 @@ async function albums(list) { // MusicBrainz asks for one request a second
     await sleep(1100);
   }
 }
+// An official product photo, straight from its address.
+for (const c of need.filter(c => c.from.startsWith('pic:'))) found(c, c.from.slice(4), new URL(c.from.slice(4)).origin + '/');
 await Promise.all([
-  wikipedia(need.filter(c => !/^(tv|album|file|food):/.test(c.from))),
+  wikipedia(need.filter(c => !/^(tv|album|file|food|pic):/.test(c.from))),
   commons(need.filter(c => c.from.startsWith('file:'))),
   packs(need.filter(c => c.from.startsWith('food:'))),
   tvmaze(need.filter(c => c.from.startsWith('tv:'))),
@@ -169,6 +171,18 @@ async function onWhite(buf, alpha, object) {
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (x < 2 || y < 2 || x >= n - 2 || y >= n - 2) { total++; if (data[y * n + x] > 236) white++; }
   return white / total > (object ? 0.45 : 0.8);   // a tall bag can touch the top and bottom edges
 }
+// Paint over a box using only the colours at its edge: 'corners' for plain areas, 'down' for upright grain like wood.
+async function blend(whole, box, how) {
+  const { data, info } = await sharp(whole).extract(box).removeAlpha().raw().toBuffer({ resolveWithObject: true }), w = info.width, h = info.height, n = info.channels;
+  const at = (x, y, k) => { let v = 0, c = 0; for (let i = -1; i <= 1; i++) { const X = Math.min(w - 1, Math.max(0, x + i)); v += data[(y * w + X) * n + k]; c++; } return v / c; };
+  const out = Buffer.alloc(w * h * 3);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) for (let k = 0; k < 3; k++) {
+    const u = x / (w - 1), v = y / (h - 1);
+    out[(y * w + x) * 3 + k] = Math.round(how === 'down' ? at(x, 0, k) * (1 - v) + at(x, h - 1, k) * v
+      : (at(0, 0, k) * (1 - u) + at(w - 1, 0, k) * u) * (1 - v) + (at(0, h - 1, k) * (1 - u) + at(w - 1, h - 1, k) * u) * v);
+  }
+  return sharp(out, { raw: { width: w, height: h, channels: 3 } });
+}
 const mix = (hex, t) => { // a pale tint of the card's own colour
   const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
   return v.map((c, i) => Math.round(c * t + [226, 224, 220][i] * (1 - t)));
@@ -182,7 +196,11 @@ await pool(cards, 6, async c => {
   const f = path.join(CACHE, c.id);
   if (!sources[c.id] || !await exists(f)) return;
   try {
-    const raw = await sharp(f, { density: 200 }).rotate().toColourspace('srgb').png().toBuffer();
+    let raw = await sharp(f, { density: 200 }).rotate().toColourspace('srgb').png().toBuffer();
+    if (CROP[c.id]) { // keep only this part: [left, top, right, bottom]
+      const { width: W, height: H } = await sharp(raw).metadata(), [l, t, r, b] = CROP[c.id];
+      raw = await sharp(raw).extract({ left: Math.round(l * W), top: Math.round(t * H), width: Math.round((r - l) * W), height: Math.round((b - t) * H) }).png().toBuffer();
+    }
     const meta = await sharp(raw).metadata();
     const art = NEVER_CROP.includes(c.cat);
     let img, handled = 'as is', colors;
@@ -196,7 +214,7 @@ await pool(cards, 6, async c => {
       const pad = Math.round(Math.max(m.width, m.height) * 0.09);
       let w = m.width + pad * 2, h = m.height + pad * 2;
       w = Math.max(w, Math.round(h * 0.72)); h = Math.max(h, Math.round(w * 0.62)); // long, thin candy bars get a wider tile
-      const tint = mix(colors[0], 0.16);
+      const tint = PLAIN.includes(c.id) ? [226, 224, 220] : mix(colors[0], 0.16);
       const tile = await sharp({ create: { width: w, height: h, channels: 3, background: '#fff' } })
         .composite([{ input: cut, gravity: 'centre' }]).png().toBuffer();
       img = sharp(tile).linear(tint.map(v => v / 255), [0, 0, 0]);
@@ -222,7 +240,8 @@ await pool(cards, 6, async c => {
       const { width: W, height: H } = await img.metadata(), whole = await img.toBuffer();
       img = sharp(whole).composite(await Promise.all(HIDE[c.id].map(async ([l, t, r, b, brush]) => {
         const box = { left: Math.round(l * W), top: Math.round(t * H), width: Math.round((r - l) * W), height: Math.round((b - t) * H) };
-        return { input: await sharp(whole).extract(box).median(brush).png().toBuffer(), left: box.left, top: box.top };
+        const patch = typeof brush === 'number' ? sharp(whole).extract(box).median(brush) : await blend(whole, box, brush);
+        return { input: await patch.png().toBuffer(), left: box.left, top: box.top };
       })));
     }
     const { data, info } = await img
