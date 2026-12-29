@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,viewport-fit=cover"><title>Earlier or later?</title>
+<link rel="stylesheet" href="style.css"><style>html,body{height:100%}#phone{min-height:100dvh;padding-top:calc(22px + env(safe-area-inset-top))}#off{position:fixed;inset:auto 0 0;padding:16px;text-align:center;background:#b3261e;color:#fff;font-size:20px}</style></head>
+<body><div id="phone"></div><div id="off" role="status" hidden>Reconnecting…</div><script type="module">
+import { mountPhone } from './phone.js'; import { connect } from './connect.js';
+// crypto.randomUUID is missing on plain http pages, so build the id by hand.
+let id; try { id = localStorage.getItem('player'); } catch {}
+if (!id) { id = [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join(''); try { localStorage.setItem('player', id); } catch {} }
+const phone = mountPhone(document.getElementById('phone'), m => send(m));
+const send = connect({ type: 'hello', id }, s => phone.render(s), ok => { document.getElementById('off').hidden = ok; });
+</script></body></html>

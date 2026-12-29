@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Earlier or later? (TV)</title>
+<link rel="stylesheet" href="style.css"><style>html,body{height:100%;background:#0a0a0c;overflow:hidden}#off{position:fixed;inset:auto 0 0;padding:1.2vh;text-align:center;background:#b3261e;color:#fff;font-size:3vh}#hint{position:fixed;right:2vw;bottom:2vh;padding:1.1vh 2vh;border-radius:99px;background:#fff2;color:#fff;font-size:2.6vh}</style></head>
+<body><div id="tv"></div><button id="hint">Turn on sound and full screen</button><div id="off" role="status" hidden>Lost the connection to the game. Trying again…</div><script type="module">
+import { mountTV } from './tv.js'; import { connect } from './connect.js'; import { MODES } from './shape.js';
+const tv = mountTV(document.getElementById('tv'));
+const off = document.getElementById('off'), hint = document.getElementById('hint');
+connect({ type: 'tv' }, s => tv.render(s), ok => { off.hidden = ok; });
+hint.onclick = () => { tv.noise.enable(); hint.remove(); document.documentElement.requestFullscreen?.().catch(() => {}); };
+const order = Object.keys(MODES);
+addEventListener('keydown', e => {           // P: compare picture treatments. F: full screen. M: sound on or off.
+  if (e.key === 'm') { tv.noise.enable(!tv.noise.on); hint.remove(); }
+  if (e.key === 'p') tv.setMode(order[(order.indexOf(tv.mode) + 1) % order.length]);
+  if (e.key === 'f') document.documentElement.requestFullscreen?.();
+});
+</script></body></html>

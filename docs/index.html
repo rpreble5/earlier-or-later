@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Earlier or later?</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="A family timeline game for the TV, with phones as the remotes.">
+<link rel="stylesheet" href="style.css"><style>
+html,body{height:100%}[hidden]{display:none!important}
+.is-tv{background:#0a0a0c;overflow:hidden}.is-tv #phone,.is-phone #tv,.is-phone .tv-only{display:none}
+#tv{height:100%}#phone{min-height:100dvh;padding-top:calc(22px + env(safe-area-inset-top))}
+#phone{transition:opacity .2s}#phone.lost{opacity:.4;pointer-events:none}
+#phone a.quiet{display:grid;place-items:center}
+#off{position:fixed;inset:auto 0 0;z-index:9;padding:14px;text-align:center;background:#b3261e;color:#fff;font-size:20px}
+.tv-only{position:fixed;z-index:8;border-radius:99px;background:#ffffff24;color:#fff;font-size:max(15px,2.3vh);padding:1.1vh 2.2vh;text-decoration:none}
+#hint{right:2vw;top:2.5vh}#credits{right:2vw;top:9vh;background:none;opacity:.7}#again{left:50%;bottom:.8vh;transform:translateX(-50%);white-space:nowrap}#again button{text-decoration:underline;text-underline-offset:3px;padding:0 0 0 .5em}
+#tv:has(.lobby)~#credits{display:block}#credits{display:none}
+</style></head>
+<body><div id="tv"></div><div id="phone"></div>
+<button id="hint" class="tv-only">Turn on sound and full screen</button><a id="credits" class="tv-only" href="credits.html">Picture credits</a>
+<div id="again" class="tv-only" role="status" hidden>Picked up where you left off.<button>Start a new game</button></div>
+<div id="off" role="status" hidden>Reconnecting…</div>
+<script type="module" src="app.js"></script>
+<noscript>This game needs JavaScript turned on.</noscript></body></html>
