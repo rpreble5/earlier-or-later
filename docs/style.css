@@ -87,7 +87,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 
 /* Cards */
 .phone .hand{display:grid;gap:10px}
-.phone .item{display:grid;grid-template-columns:112px 1fr;gap:8px;align-items:center;min-height:120px;padding:8px 14px 8px 4px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(100deg,var(--a),#ffffff0f 62%);text-align:start;width:100%}
+.phone .item{display:grid;grid-template-columns:112px 1fr;gap:8px;align-items:center;min-height:120px;padding:8px 14px 8px 4px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(100deg,var(--a),var(--b) 46%,#ffffff0f 96%);text-align:start;width:100%}
 .phone .item>span:first-child{display:grid;place-items:center}
 .phone .item b{display:block;font-size:22px;line-height:1.18;font-weight:600}.phone .item small{display:inline-block;margin-top:5px;font-size:17px;color:var(--soft)}
 .phone .item img,.phone .now img,.phone .claim img{display:block;border-radius:9px;object-fit:cover;box-shadow:0 5px 16px #0007;flex:none}
@@ -104,12 +104,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 
 /* Choices */
 .phone .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.phone .tile{position:relative;overflow:hidden;isolation:isolate;display:block;width:100%;height:102px;padding:0;text-align:start;color:#fff;border-radius:20px;border:1px solid var(--line);background:linear-gradient(150deg,var(--a),var(--b))}
-.phone .tile span{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:30px 14px 11px;font-size:19px;font-weight:600;line-height:1.05;background:linear-gradient(#0000,var(--b) 82%)}
+.phone .tile{position:relative;overflow:hidden;isolation:isolate;display:block;width:100%;height:102px;padding:0;text-align:start;color:#fff;border-radius:20px;border:1px solid #ffffff2e;background:radial-gradient(90% 120% at 0% 0%,#ffffff26,transparent 60%),linear-gradient(150deg,var(--a) 12%,var(--b))}
+.phone .tile span{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:30px 14px 11px;font-size:19px;font-weight:600;line-height:1.05;text-shadow:0 1px 6px #0006}
 .phone .tile img{position:absolute;z-index:1;right:10px;top:11px;width:58px;height:58px;object-fit:cover;border-radius:10px;box-shadow:0 5px 14px #0008}
 .phone .tile img:nth-of-type(2){right:52px;top:15px;width:50px;height:50px;opacity:.72;z-index:0}.phone .tile img:nth-of-type(3){display:none}
 .phone .tile.wide{height:116px;border-radius:24px}.phone .tile.wide span{font-size:27px;padding:40px 18px 15px;letter-spacing:-.01em}
-.phone .tile.wide img{width:82px;height:82px;right:14px;top:14px;border-radius:13px}.phone .tile.wide img:nth-of-type(2){width:70px;height:70px;right:74px;top:20px}.phone .tile.wide img:nth-of-type(3){display:block;width:58px;height:58px;right:126px;top:26px;opacity:.45;z-index:-1}
+.phone .tile.wide img{width:82px;height:82px;right:14px;top:14px;border-radius:13px}.phone .tile.wide img:nth-of-type(2){width:70px;height:70px;right:62px;top:20px}.phone .tile.wide img:nth-of-type(3){display:block;width:56px;height:56px;right:102px;top:27px;opacity:.5;z-index:-1}
 .phone .tile[aria-pressed=true]{border-color:transparent;box-shadow:0 0 0 2.5px var(--tint)}
 .phone .tile i{position:absolute;z-index:3;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--glow);color:var(--on);display:grid;place-items:center}.phone .tile i svg{width:18px;height:18px;stroke-width:2.6}
 .phone .act{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:3px 16px;width:100%;min-height:96px;padding:17px 18px;text-align:start;font-size:24px;font-weight:600;line-height:1.12;letter-spacing:-.01em;border-radius:24px;border:1px solid var(--line);background:linear-gradient(150deg,#ffffff24,#ffffff0d);color:var(--ink)}

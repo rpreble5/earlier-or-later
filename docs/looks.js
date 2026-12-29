@@ -1,19 +1,20 @@
-// How each category looks on the phones: a muted gradient, and cards to show off on it.
+// How each category looks on the phones: a gradient, and cards to show off on it.
+// Each starts in its own color and fades toward the same dusky plum and indigo, so they feel like a set.
 // White words sit on both colors; the tests check they stay readable.
 export const LOOKS = {
-  cars: ['#6b4650', '#2b1e26', ['mini', 'delorean', 'beetle']],
-  toys: ['#6e5145', '#2c2120', ['rubik', 'tamagotchi', 'etch']],
-  gadgets: ['#4d5162', '#20222b', ['gameboy', 'walkman', 'iphone']],
-  candy: ['#73465f', '#2e1d29', ['mms', 'kitkat', 'snickers']],
-  snacks: ['#67583f', '#2a241c', ['doritos', 'cheerios', 'cupnoodles']],
-  drinks: ['#42596b', '#1c262f', ['tab', 'crystalpepsi', 'snapple']],
-  films: ['#594a74', '#241f32', ['jaws', 'bttf', 'jurassic']],
-  tv: ['#3f5c5c', '#1b2728', ['friends', 'startrek', 'cheers']],
-  albums: ['#50505c', '#1f1f26', ['abbeyroad', 'thriller', 'darkside']],
-  games: ['#4b4f7a', '#1f2135', ['mario', 'invaders', 'sims']],
-  events: ['#47567a', '#1d2434', ['moon', 'titanic', 'sthelens']],
-  landmarks: ['#3f5f68', '#1a282d', ['eiffel', 'sydney', 'goldengate']],
-  art: ['#694a70', '#2a1f2f', ['starry', 'wave', 'kiss']],
-  sport: ['#4b6152', '#1f2a24', ['rumble', 'miracle', 'owens']],
-  faces: ['#63534c', '#292220', ['elvis', 'einstein', 'queen']],
+  cars: ['#b8485c', '#4d1d3d', ['mini', 'delorean', 'beetle']],
+  toys: ['#b55a37', '#512338', ['rubik', 'tamagotchi', 'etch']],
+  gadgets: ['#5f72ab', '#272a54', ['gameboy', 'walkman', 'iphone']],
+  candy: ['#bb4a8e', '#4d1c52', ['mms', 'kitkat', 'snickers']],
+  snacks: ['#936e25', '#472a2e', ['doritos', 'cheerios', 'cupnoodles']],
+  drinks: ['#2a7d9c', '#1b2f58', ['tab', 'crystalpepsi', 'snapple']],
+  films: ['#7f5dc8', '#321f61', ['jaws', 'bttf', 'jurassic']],
+  tv: ['#26807c', '#1a3350', ['friends', 'startrek', 'cheers']],
+  albums: ['#706887', '#2c2645', ['abbeyroad', 'thriller', 'darkside']],
+  games: ['#5b63cc', '#25245c', ['mario', 'invaders', 'sims']],
+  events: ['#4474b6', '#23295a', ['moon', 'titanic', 'sthelens']],
+  landmarks: ['#30806a', '#1b3549', ['eiffel', 'sydney', 'goldengate']],
+  art: ['#a24cb3', '#401d5b', ['starry', 'wave', 'kiss']],
+  sport: ['#667c31', '#2a3440', ['rumble', 'miracle', 'owens']],
+  faces: ['#a75f50', '#47243a', ['elvis', 'einstein', 'queen']],
 };
