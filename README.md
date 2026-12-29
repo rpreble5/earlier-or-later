@@ -19,8 +19,8 @@ Keys on the TV: **F** full screen, **M** sound.
 
 ## How it works
 
-- **Place a card.** A wide gap is worth 3, a narrow one (18 years or less) 5, a tight squeeze (6 or less) 8.
-- **Bank it, or push on.** A second card in a turn has a bonus of 2, a third has 4. Miss one and you
+- **Place a card.** A wide gap is worth 3, a narrow one (25 years or less) 5, a tight squeeze (12 or less) 8.
+- **Bank it, or push on.** A second card in a turn has a bonus of 1, a third has 2. Miss one and you
   lose what you haven't banked.
 - **Believe or doubt.** Everyone else secretly judges each card. Believing correctly earns 1, catching
   a mistake earns 2.
@@ -29,6 +29,7 @@ Keys on the TV: **F** full screen, **M** sound.
 - **Catching up.** Last place picks any category free. Ahead of second place by 10 or more, you get one
   dealt category, and choosing costs 4. Behind the leader by 10 or more (15 with four or more players),
   you get 2 extra points per right card and one clue a turn: the decade.
+- **Keeping it roomy.** The timeline holds 10 cards. When it fills up, one leaves from the busiest spot.
 - First to 25, 50 or 75 sets off the last round, and everyone gets the same number of turns.
 
 ## Change things
@@ -42,7 +43,8 @@ Run `npm install` once, then:
 | Cards and categories | `tools/card-list.mjs` | `npm run cards && npm run credits && npm run site` |
 | Button colors and pictures | `docs/looks.js` | `npm run thumbs` |
 
-`npm test` checks the rules. `docs/link.js` connects phones to the TV page, using the free
+After changing anything in `docs`, run `npm run stamp` so browsers pick up the new files together.
+`npm test` checks the rules and the stamp. `docs/link.js` connects phones to the TV page, using the free
 [PeerJS](https://peerjs.com) service to introduce them.
 
 ### Without internet

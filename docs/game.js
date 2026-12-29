@@ -6,8 +6,9 @@ export const NAME_MAX = 12;
 // The numbers that decide how it feels. tools/simulate.mjs plays thousands of games to test changes.
 export const RULES = {
   worth: [3, 5, 8],                       // wide gap, narrow gap, tight squeeze
-  narrow: 18, tight: 6,                   // in years
-  extra: [0, 2, 4],                       // bonus for the first, second and third card in one turn
+  narrow: 25, tight: 12,                  // in years
+  board: 10,                              // most cards on the timeline at the start of a turn, so it never gets crowded
+  extra: [0, 1, 2],                       // bonus for the first, second and third card in one turn
   believe: 1, doubt: 2,                   // for judging someone else's placement correctly
   offer: 3, price: 2,                     // new cards: choose from this many categories, or pay for any
   ahead: 10, dear: 4,                     // this far ahead of second place: no choice, and choosing costs more
@@ -19,7 +20,7 @@ export const MAX_RUN = RULES.extra.length;   // most cards you can place in one 
 export function createGame(allCards, { cats, buckets, rng = Math.random, saved = null } = {}) {
   const byId = new Map(allCards.map(c => [c.id, c])), year = id => byId.get(id).year;
   const g = { phase: 'lobby', players: [], length: 'medium', line: [], deck: [], turn: 0, first: 0, round: 0, count: 0 };
-  const clear = () => Object.assign(g, { card: null, gap: 0, result: null, pot: 0, run: 0, help: false, clue: null, calls: {}, note: null });
+  const clear = () => Object.assign(g, { card: null, gap: 0, result: null, pot: 0, run: 0, help: false, clue: null, calls: {}, note: null, retired: [] });
   clear();
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const active = () => g.players[g.turn];
@@ -41,7 +42,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     const id = take(wild ? id => !fav(id) : fav) ?? take(() => true);
     if (id) p.hand.push(id);
   }
-  const blank = p => Object.assign(p, { score: 0, hand: [], owed: [], fresh: [], stats: { doubts: 0, bank: 0, cats: {} } });
+  const blank = p => Object.assign(p, { score: 0, hand: [], owed: [], fresh: [], used: [], stats: { doubts: 0, bank: 0, cats: {} } });
   const deal = p => { for (let i = 0; i < HAND; i++) draw(p, i === HAND - 1); };
 
   // ---- choosing new cards ----
@@ -52,7 +53,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   const offer = n => shuffle([...new Set(g.deck.map(id => byId.get(id).cat))]).slice(0, n);
   // What someone may choose from is settled when their turn ends, so it can't shift while they think.
   function owe(p, missed) {
-    p.fresh = [];
+    p.fresh = []; p.used = [...g.recent];
     for (let k = HAND - p.hand.length - p.owed.length; k > 0; k--) {
       const last = isLast(p), judge = missed && !last && g.players.find(q => q !== p && q.online && isLast(q));
       missed = false;                                          // only the card you missed is chosen for you
@@ -67,8 +68,18 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   }
   // Nobody waits for a slow chooser: once it's your turn, anything still undecided is dealt.
   const settle = (p, all) => { for (const o of [...p.owed]) if (all || o.by !== p.id || !p.online) give(p, o, o.offer[Math.floor(rng() * o.offer.length)]); };
+  // Too many cards? Retire one from the busiest spot, never an end and never one that has only just been played.
+  function tidy() {
+    g.retired = [];
+    while (g.line.length > RULES.board) {
+      const room = i => year(g.line[i + 1]) - year(g.line[i - 1]), can = g.line.map((id, i) => i).filter(i => i && i < g.line.length - 1);
+      const older = can.filter(i => !g.recent.includes(g.line[i])), i = (older.length ? older : can).sort((a, b) => room(a) - room(b))[0];
+      g.retired.push(...g.line.splice(i, 1));
+    }
+    g.recent = [];
+  }
   function begin() {
-    const p = active(); settle(p);
+    const p = active(); settle(p); tidy();
     g.help = best() - p.score >= (g.players.length > 3 ? RULES.behindBig : RULES.behind);
     g.gap = Math.ceil(g.line.length / 2); g.phase = 'choose';
   }
@@ -83,7 +94,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
       j.score += won; if (won && !ok) j.stats.doubts++;
       return { id: who, says, won };
     });
-    g.line.splice(at, 0, id);
+    g.line.splice(at, 0, id); g.recent.push(id);
     p.hand.splice(p.hand.indexOf(id), 1);
     const r = g.result = { n: ++g.count, ok, card: id, by: p.id, at, off: ok ? 0 : at - gap, worth: pts, calls, lost: 0, bonus: 0, comeback: 0, banked: 0, done: true };
     if (ok) {
@@ -141,7 +152,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     start({ id }) {
       if (!player(id) || !['lobby', 'over'].includes(g.phase)) return;
       clear();
-      Object.assign(g, { deck: shuffle(allCards.map(c => c.id)), line: [], winners: null, awards: null, squeeze: null, last: false, round: 0, picks: 0 });
+      Object.assign(g, { deck: shuffle(allCards.map(c => c.id)), line: [], winners: null, awards: null, squeeze: null, last: false, round: 0, picks: 0, recent: [] });
       const years = new Set();
       while (g.line.length < START_CARDS) { const c = take(id => !years.has(year(id))); years.add(year(c)); g.line.push(c); }
       g.line.sort((a, b) => year(a) - year(b));
@@ -200,7 +211,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     },
   };
 
-  if (saved) { Object.assign(g, saved); for (const p of g.players) p.online = false; }   // pick up a saved game; phones say hello again
+  if (saved) { Object.assign(g, { recent: [] }, saved); for (const p of g.players) { p.online = false; p.used ??= []; } }   // pick up a saved game; phones say hello again
   const samples = shuffle(allCards.map(c => c.id)).slice(0, 9);
   const known = id => { const { id: i, year, title, cat, w, h, colors } = byId.get(id); return { id: i, year, title, cat, w, h, colors }; };
   const secret = id => { const { year, ...rest } = known(id); return rest; };   // the year never leaves the server early
@@ -208,7 +219,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   function shared() {
     return {
       phase: g.phase, gap: g.gap, line: g.line.map(known), card: g.card && secret(g.card), worth: g.card ? worth(g.gap) : 0,
-      result: g.result, turn: g.players[g.turn]?.id ?? null, pot: g.pot, run: g.run, help: g.help, clued: !!g.clue, note: g.note,
+      result: g.result, turn: g.players[g.turn]?.id ?? null, pot: g.pot, run: g.run, help: g.help, clued: !!g.clue, note: g.note, retired: g.retired.map(id => byId.get(id).title),
       length: g.length, target: RULES.lengths[g.length], bonus: RULES.extra[g.run] ?? 0, last: !!g.last, winners: g.winners, awards: g.awards,
       players: g.players.map(p => ({ id: p.id, name: p.name, score: p.score, faves: p.faves, online: p.online, called: !!g.calls[p.id] })),
       cats, buckets, ...(g.phase === 'lobby' && { samples: samples.map(secret) }),
@@ -218,7 +229,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     do(type, msg = {}) { if (Object.hasOwn(act, type)) act[type](msg); },
     setOnline(id, on) { const p = player(id); if (p) { p.online = on; if (on) p.away = false; } },
     tvView: shared,
-    phoneView(id) { const p = player(id); return { ...shared(), me: p ? { id, name: p.name, faves: p.faves, score: p.score, call: g.calls[id] || null, hand: p.hand.map(secret), fresh: p.fresh,
+    phoneView(id) { const p = player(id); return { ...shared(), me: p ? { id, name: p.name, faves: p.faves, score: p.score, call: g.calls[id] || null, hand: p.hand.map(secret), fresh: [...p.fresh], used: p.used.map(id => byId.get(id).title), owed: p.owed.map(o => o.by),
       clue: g.clue && active() === p && g.clue.card === g.card ? g.clue.text : null,
       picks: g.players.flatMap(q => q.owed.filter(o => o.by === id)).sort((a, b) => (b.to === id) - (a.to === id) || a.n - b.n) } : null }; },
     fits, rightGap, worth, state: g, save: () => JSON.stringify(g),

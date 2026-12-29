@@ -4,6 +4,7 @@ import { createGame, HAND, RULES, START_CARDS } from '../docs/game.js';
 import { box } from '../docs/shape.js';
 import { CATS, BUCKETS, DECK } from './card-list.mjs';
 import { LOOKS } from '../docs/looks.js';
+import { stamped } from './stamp.mjs';
 import fs from 'node:fs';
 
 let seed = 7; const rng = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -112,6 +113,19 @@ test('a comeback: extra points and one private clue a turn when far behind', () 
 test('bigger groups need a bigger gap before the extra help starts', () => {
   for (const [lead, help] of [[14, false], [15, true]]) { const g = fresh(['a', 'b', 'c', 'd']); endWith(g, true, [lead + 5, 5, 5, 5]); assert.equal(g.state.help, help); }
 });
+test('the timeline never gets crowded: busy spots are thinned out, ends and fresh cards stay', () => {
+  const g = fresh(); let most = 0;
+  for (let i = 0; i < 25 && g.state.phase !== 'over'; i++) {
+    const ends = [g.state.line[0], g.state.line.at(-1)].map(year), p = who(g), { c } = lay(g, i % 3 > 0); g.state.players.forEach(q => { q.score = 0; });
+    g.do('next', { id: p.id }); most = Math.max(most, g.state.line.length); assert.ok(inOrder(g)); assert.ok(g.state.line.includes(c), 'the card just played stays');
+    assert.ok(year(g.state.line[0]) <= ends[0] && year(g.state.line.at(-1)) >= ends[1], 'the ends stay'); assert.ok(g.tvView().retired.every(t => typeof t === 'string'));
+  }
+  assert.equal(most, RULES.board);
+});
+test('phones hear which cards were used, so they can say what the new one is for', () => {
+  const g = fresh(), p = endWith(g, true, [12, 9, 14]), v = g.phoneView(p.id).me; assert.equal(v.used.length, 1); assert.deepEqual(v.owed, [p.id]);
+  const [o] = v.picks; g.do('draft', { id: p.id, n: o.n, cat: o.offer[0] }); assert.equal(g.phoneView(p.id).me.fresh.length, 1); assert.equal(v.fresh.length, 0, 'a view is a snapshot');
+});
 test('nobody waits for a slow chooser: undecided gifts are dealt when the turn comes round', () => {
   const g = fresh(), p = who(g); endWith(g, false, [20, 4, 9]);
   for (let i = 0; i < 2; i++) { lay(g, true); g.do('next', { id: who(g).id }); }
@@ -177,3 +191,4 @@ test('every category button has a look, its pictures exist, and white words are 
   for (const [, a] of css.matchAll(/--a:(#\w{6})/g)) assert.ok(1.05 / (light(a) + .05) >= 4.5, a);
   assert.ok(!css.includes('light-dark('), 'older phones cannot read light-dark()');
 });
+test('the site has a fresh version stamp (npm run stamp)', () => assert.equal(fs.readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8'), stamped()));

@@ -12,7 +12,8 @@
     "demo": "node tools/build-demo.mjs",
     "package": "node tools/package.mjs",
     "credits": "node tools/build-credits.mjs",
-    "site": "node tools/build-vendor.mjs && node tools/build-site.mjs"
+    "site": "node tools/build-vendor.mjs && node tools/build-site.mjs && node tools/stamp.mjs",
+    "stamp": "node tools/stamp.mjs"
   },
   "dependencies": {
     "qrcode": "^1.5.4",

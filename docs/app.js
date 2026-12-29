@@ -11,7 +11,7 @@ document.addEventListener('visibilitychange', stayAwake); addEventListener('clic
 
 async function tvScreen() {
   document.body.className = 'is-tv'; stayAwake();
-  const [{ createGame }, { mountTV }, { default: QR }, data] = await Promise.all([import('./game.js'), import('./tv.js'), import('./vendor/qrcode.js'), fetch('cards.json').then(r => r.json())]);
+  const [{ createGame }, { mountTV }, { default: QR }, data] = await Promise.all([import('./game.js'), import('./tv.js'), import('./vendor/qrcode.js'), fetch('cards.json?v=' + (document.documentElement.dataset.v || '')).then(r => r.json())]);
   const tv = mountTV($('tv')), old = JSON.parse(store.get('game') || 'null'), fresh = old && Date.now() - old.at < 6 * 3600e3 && old.state.players.length && old.state.line.every(id => data.cards.some(c => c.id === id));
   let code, game, net, extra;
   const show = () => { tv.render({ ...game.tvView(), ...extra }); for (const l of net?.links || []) if (l.pid) l.send(game.phoneView(l.pid)); };
@@ -52,7 +52,7 @@ async function phoneScreen(code) {
   const go = c => {
     link?.stop(); phone = null; root.className = 'phone'; root.innerHTML = '<h1>Finding the TV…</h1><p>Keep the game open on the TV.</p>';
     let misses = 0;
-    link = join(c, { type: 'hello', id }, s => { if (!phone) { root.innerHTML = ''; phone = mountPhone(root, m => link.send(m)); } phone.render(s); }, (ok, missing) => {
+    link = join(c, { type: 'hello', id }, s => { if (!phone) { root.innerHTML = ''; phone = mountPhone(root, m => link.send(m), { memory: store }); } phone.render(s); }, (ok, missing) => {
       $('off').hidden = ok || !phone; root.classList.toggle('lost', !ok && !!phone);       // no tapping into thin air
       if (!ok && !phone && missing && ++misses > 2) { link.stop(); ask(`Couldn’t find a game called ${c}. Check the code on the TV.`); }
     });

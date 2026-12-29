@@ -101,11 +101,12 @@ export function mountTV(root, { base = '' } = {}) {
     const name = id => s.players.find(p => p.id === id)?.name ?? '', list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
     const now = name(s.turn), card = s.result && s.line[s.result.at], pts = n => n === 1 ? '1 point' : `${n} points`;
     const slow = s.players.filter(p => p.online && p.id !== s.turn && !p.called).map(p => p.name), risk = s.pot ? `${pts(s.pot)} at risk` : '', n = s.note;
-    const news = !n ? '' : n.cat ? `${name(n.by)} gave ${name(n.to)} a card from ${s.cats[n.cat]}` : `${name(n.by)} banked ${pts(n.banked)}`;
+    const gone = s.retired.length === 1 ? `${s.retired[0]} leaves the timeline` : s.retired.length ? `${s.retired.length} cards leave the timeline` : '';
+    const told = !n ? '' : n.cat ? `${name(n.by)} gave ${name(n.to)} a card from ${s.cats[n.cat]}` : `${name(n.by)} banked ${pts(n.banked)}`, news = [told, gone].filter(Boolean).join(' · ');
     const words = {
       choose: () => s.run ? [`${now} is pushing on!`, risk] : [s.help ? `${now} is on a comeback!` : `${now}, pick a card`, news || (s.help ? 'Extra points on every card' : s.last ? 'Last round' : 'Look at your phone')],
       place: () => [`Where does it go, ${now}?`, [s.cats[s.card.cat], risk, s.clued && `${now} took a clue`].filter(Boolean).join(' · ')],
-      call: () => rolling ? ['And the year is…', ''] : [`Do you believe ${now}?`, slow.length ? `Waiting for ${list(slow)}` : ''],
+      call: () => rolling ? ['And the year is…', ''] : [`Is ${now} right?`, slow.length ? `Vote on your phone. Waiting for ${list(slow)}` : ''],
       reveal: () => s.result.ok ? [s.run === 3 ? `Three in a row, ${now}!` : `${now} got it!`, s.result.banked ? `${pts(s.result.banked)} in the bank` : `${pts(s.pot)} so far. Bank it, or push on?`]
         : [`Not quite. It was ${card.year}`, s.result.lost ? `${now} loses ${pts(s.result.lost)}` : `It belongs ${s.result.off < 0 ? 'earlier' : 'later'}`],
       over: () => ['', ''], lobby: () => ['', ''],
