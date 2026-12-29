@@ -1,6 +1,6 @@
 import { box, ROLL } from './shape.js';
 import { LOOKS } from './looks.js';
-import { aurora } from './glow.js';
+import { footlight, hush as dim, vivid } from './glow.js';
 import { MAX_FAVES, MAX_RUN, NAME_MAX, RULES } from './game.js';
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const arrow = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d < 0 ? 'M19 12H5m6-7-7 7 7 7' : 'M5 12h14m-6-7 7 7-7 7'}"/></svg>`;
@@ -11,8 +11,6 @@ const ICONS = {
 };
 const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICONS[n]}"/></svg>`;
 
-export const GLOW = [.85, .8, .72];      // how strong each light behind the glass is
-
 // `memory` remembers what this phone has already been shown, so tips and the tour don't repeat forever.
 export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   root.classList.add('phone');
@@ -20,16 +18,17 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   let s, key = '', seen = '', peek = false, help = false, all = 0, changed = 0, hold, shown = null, hush = null, tour = -1, tipping = false, fresh = [], news = [];         // news: cards that have arrived but not been looked at
   const pic = (c, size) => { const b = box(c, size); return `<img alt="" src="${base}cards/${esc(c.id)}.jpg" style="width:${b.w | 0}px;height:${b.h | 0}px">`; };
   const name = id => s.players.find(p => p.id === id)?.name ?? '';
+  const look = c => LOOKS[c] || ['#5a5a66', '#26262c', []], tint = c => `--a:${look(c)[0]};--b:${look(c)[1]}`;
   // A glossy category button, showing off cards from that category.
-  const tile = (c, attrs, wide = '', on = false) => `<button class="tile ${wide}" ${attrs} data-cat="${c}">${(LOOKS[c] || []).slice(0, wide ? 3 : 2).map(id => `<img alt="" src="${base}thumbs/${id}.webp">`).join('')}<span>${esc(s.cats[c])}</span>${on ? `<i>${icon('yes')}</i>` : ''}</button>`;
+  const tile = (c, attrs, i = 0, wide = '', on = false) => `<button class="tile ${wide}" ${attrs} data-cat="${c}" style="${tint(c)};--w:${(i * .07 + .1).toFixed(2)}s">${look(c)[2].slice(0, wide ? 3 : 2).map(id => `<img alt="" src="${base}thumbs/${id}.webp">`).join('')}<span>${esc(s.cats[c])}</span>${on ? `<i>${icon('yes')}</i>` : ''}</button>`;
   const act = (kind, sign, words, small, attrs) => `<button class="act ${kind}${small ? '' : ' solo'}" ${attrs}><em>${icon(sign)}</em><b>${words}</b>${small ? `<small>${small}</small>` : ''}</button>`;
   const pts = n => n === 1 ? '1 point' : `${n} points`;
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
-  const hand = () => `<div class="hand">${s.me.hand.map(c => `<button data-do="pick" data-card="${esc(c.id)}" class="item"><span>${pic(c, 82)}</span><span><b>${esc(c.title)}</b><small>${esc(s.cats[c.cat])}${s.me.fresh.includes(c.id) ? ' <mark>New</mark>' : ''}</small></span></button>`).join('')}</div>`;
+  const hand = () => `<div class="hand">${s.me.hand.map(c => `<button data-do="pick" data-card="${esc(c.id)}" class="item" style="${tint(c.cat)}"><span>${pic(c, 82)}</span><span><b>${esc(c.title)}</b><small>${esc(s.cats[c.cat])}${s.me.fresh.includes(c.id) ? ' <mark>New</mark>' : ''}</small></span></button>`).join('')}</div>`;
   // Your hand at a glance: small, not tappable, with a gap for every card still to be drawn.
-  const minis = (gaps = s.me.owed.length) => `<div class="minis">${s.me.hand.map(c => `<span>${pic(c, 44)}</span>`).join('')}${'<span class="gap">?</span>'.repeat(gaps)}</div>`;
+  const minis = (gaps = s.me.owed.length) => `<div class="minis">${s.me.hand.map(c => `<span style="${tint(c.cat)}">${pic(c, 44)}</span>`).join('')}${'<span class="gap">?</span>'.repeat(gaps)}</div>`;
   // The same hand while you wait, with names, so you can plan your next move.
-  const plan = () => `<h2>Your hand, for your next turn</h2><div class="plan">${s.me.hand.map(c => `<div><span>${pic(c, 38)}</span><b>${esc(c.title)}</b></div>`).join('')}${s.me.owed.map(by => `<div class="gap"><span>?</span><b>${by === s.me.id ? 'New card' : `${esc(name(by))} is picking this one`}</b></div>`).join('')}</div>`;
+  const plan = () => `<h2>Your hand, for your next turn</h2><div class="plan">${s.me.hand.map(c => `<div><span style="${tint(c.cat)}">${pic(c, 38)}</span><b>${esc(c.title)}</b></div>`).join('')}${s.me.owed.map(by => `<div class="gap"><span>?</span><b>${by === s.me.id ? 'New card' : `${esc(name(by))} is picking this one`}</b></div>`).join('')}</div>`;
   // The strip along the top: whose moment is it, and how are you doing?
   const top = (kind, words) => `<div class="top ${kind}"><span>${words}</span><b>${s.me.score}<small>${s.last ? 'last round' : `of ${s.target}`}</small></b></div>`;
   const you = step => top('mine', 'Your turn') + `<ol class="steps3">${['Pick a card', 'Place it', 'Bank or push'].map((w, i) => `<li class="${i + 1 === step ? 'on' : i + 1 < step ? 'done' : ''}">${w}</li>`).join('')}</ol>`;
@@ -50,7 +49,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   const screens = {
     join: () => `<h1>What should we call you?</h1><form class="hand"><input id="player-name" maxlength="${NAME_MAX}" autocomplete="off" autocapitalize="words" enterkeyhint="go" aria-label="Your name"><button class="go">Join the game</button></form>`,
     lobby: () => `<h1>What do you know best, ${esc(s.me.name)}?</h1><p>Pick up to three. You’ll start with cards from these.</p>
-      ${s.buckets.map(b => `<h2>${esc(b.name)}</h2><div class="opts">${b.cats.map(c => tile(c, `data-do="fave" aria-pressed="${s.me.faves.includes(c)}"`, '', s.me.faves.includes(c))).join('')}</div>`).join('')}
+      ${s.buckets.map(b => `<h2>${esc(b.name)}</h2><div class="opts">${b.cats.map((c, i) => tile(c, `data-do="fave" aria-pressed="${s.me.faves.includes(c)}"`, i, '', s.me.faves.includes(c))).join('')}</div>`).join('')}
       <h2>How long a game?</h2><div class="three">${Object.entries(RULES.lengths).map(([k, n]) => `<button data-do="length" data-length="${k}" aria-pressed="${s.length === k}"><b>${k[0].toUpperCase() + k.slice(1)}</b>to ${n}</button>`).join('')}</div>
       <button class="quiet" data-do="start-tour">How to play</button>
       <div class="dock"><p>${s.me.faves.length ? `Here so far: ${s.players.filter(p => p.online).map(p => esc(p.name)).join(', ')}` : 'Pick at least one to get going'}</p><button class="go" data-do="start" ${s.me.faves.length ? '' : 'disabled'}>Everyone’s in, start</button></div>`,
@@ -74,14 +73,14 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
       <div class="end"><button class="go" data-do="close-help">Got it</button></div>`,
     pick: () => `${you(1)}<h1>${s.run ? 'Pick another card' : 'Pick a card to play'}</h1>${s.pot ? `<p>${pts(s.pot)} at risk. ${s.bonus ? `This one has a bonus of ${s.bonus}.` : ''}</p>` : s.help ? `<p>You’re on a comeback: ${RULES.comeback} extra points a card, and one clue.</p>` : ''}${tip('pick')}${hand()}`,
     draft: () => {
-      const o = s.me.picks[0], mine = o.to === s.me.id, own = s.me.picks.filter(x => x.to === s.me.id).length, got = s.me.hand.find(c => c.id === s.me.fresh.at(-1)), big = c => tile(c, `data-do="draft" data-n="${o.n}"`, 'wide');
+      const o = s.me.picks[0], mine = o.to === s.me.id, own = s.me.picks.filter(x => x.to === s.me.id).length, got = s.me.hand.find(c => c.id === s.me.fresh.at(-1)), big = (c, i) => tile(c, `data-do="draft" data-n="${o.n}"`, i, 'wide');
       if (!mine) { const to = esc(name(o.to)); return `${top('mine', `For ${to}`)}<h1>Pick ${to}’s next card</h1><p>${to} missed and you’re in last place, so you choose what ${to} draws. Be nice. Or don’t.</p>${o.offer.map(big).join('')}`; }
       const used = s.me.used, why = got ? `You drew <strong>${esc(got.title)}</strong>. ${own === 1 ? 'One more' : `${own} more`} to go.` : used.length ? `You played ${list(used.map(t => `<strong>${esc(t)}</strong>`))}, so your hand has ${own === 1 ? 'a gap' : `${own} gaps`} to fill.` : 'Your hand has a gap to fill.';
       const head = `${top('mine', own > 1 ? `Draw ${own} new cards` : 'Draw a new card')}${minis()}`;
       if (o.any || all === o.n) return `${head}<h1>${o.any ? 'Pick any category' : `Any category, ${pts(o.price)}`}</h1><p>${why}${o.any ? ' You’re in last place, so the choice is yours, free.' : ''}</p>${tip('draft')}
-        ${s.buckets.map(b => `<h2>${esc(b.name)}</h2><div class="opts">${b.cats.map(c => tile(c, `data-do="draft" data-n="${o.n}"`)).join('')}</div>`).join('')}${o.any ? '' : '<button class="quiet" data-do="all" data-n="0">Never mind</button>'}`;
+        ${s.buckets.map(b => `<h2>${esc(b.name)}</h2><div class="opts">${b.cats.map((c, i) => tile(c, `data-do="draft" data-n="${o.n}"`, i)).join('')}</div>`).join('')}${o.any ? '' : '<button class="quiet" data-do="all" data-n="0">Never mind</button>'}`;
       const pay = `<div class="end"><button class="quiet" data-do="all" data-n="${o.n}" ${s.me.score < o.price ? 'disabled' : ''}>Pay ${pts(o.price)} for any category</button></div>`;
-      return o.ahead ? `${head}<h1>You’re way out in front</h1><p>${why} The leader doesn’t get to choose. Tap to take it.</p>${big(o.offer[0])}${pay}`
+      return o.ahead ? `${head}<h1>You’re way out in front</h1><p>${why} The leader doesn’t get to choose. Tap to take it.</p>${big(o.offer[0], 0)}${pay}`
         : `${head}<h1>What kind of card do you want?</h1><p>${why}</p>${tip('draft')}${o.offer.map(big).join('')}${pay}`;
     },
     got: () => {
@@ -149,7 +148,8 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
     }
     // The room behind the buttons takes its light from the card in play.
     const lit = s.card || (s.result && s.line[s.result.at]) || (news.length && s.me?.hand.find(c => c.id === news[0])) || s.me?.hand[0];
-    aurora(lit).forEach((c, i) => root.style.setProperty(`--g${i + 1}`, `rgb(${c.join(' ')} / ${GLOW[i]})`));
+    const [g1, g2] = lit ? [vivid(lit), lit.colors[lit.colors[0] === vivid(lit) ? 1 : 0]] : ['#a0708c', '#5b6aa0'];
+    root.style.setProperty('--g1', dim(g1, .5, .4)); root.style.setProperty('--g2', dim(g2, .34, .4)); root.style.setProperty('--g3', footlight(g1));
     if (scr === 'place') {
       root.querySelector('.where').innerHTML = where();
       root.querySelector('.go').textContent = `Place it here for ${s.worth}`;
