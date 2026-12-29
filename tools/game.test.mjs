@@ -4,6 +4,8 @@ import { createGame, HAND, RULES, START_CARDS } from '../docs/game.js';
 import { box } from '../docs/shape.js';
 import { CATS, BUCKETS, DECK } from './card-list.mjs';
 import { LOOKS } from '../docs/looks.js';
+import { aurora } from '../docs/glow.js';
+import { GLOW } from '../docs/phone.js';
 import { stamped } from './stamp.mjs';
 import fs from 'node:fs';
 
@@ -180,13 +182,20 @@ test('the real deck: every card has a picture and a year, and every category is 
   assert.deepEqual(BUCKETS.flatMap(b => b.cats).sort(), Object.keys(CATS).sort());
   for (const cat of Object.keys(CATS)) assert.ok(real.filter(c => c.cat === cat).length >= 8, cat);
 });
-test('every category button has a look, its pictures exist, and white words are readable on it', () => {
+test('every category button has its pictures, and words are readable on the glass whatever card lights it', () => {
   const light = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).reduce((a, v, i) => a + v * [.2126, .7152, .0722][i], 0);
   const root = new URL('..', import.meta.url), css = fs.readFileSync(new URL('docs/style.css', root), 'utf8');
   assert.deepEqual(Object.keys(LOOKS).sort(), Object.keys(CATS).sort());
-  for (const [cat, [a, b, pics]] of Object.entries(LOOKS)) {
-    assert.equal(pics.length, 3); for (const c of [a, b]) assert.ok(1.05 / (light(c) + .05) >= 4.5, `${cat} ${c}`);
+  for (const [cat, pics] of Object.entries(LOOKS)) {
+    assert.equal(pics.length, 3);
     for (const id of pics) { assert.ok(fs.existsSync(new URL(`docs/thumbs/${id}.webp`, root)), id); assert.ok(DECK[cat].includes(`${id} | `), `${id} is not in ${cat}`); }
+  }
+  // Words sit on glass, over a glow taken from any card in the deck: check the brightest spot each one can make.
+  const over = (top, a, under) => top.map((c, i) => c * a + under[i] * (1 - a)), hex = v => '#' + v.map(c => Math.round(c).toString(16).padStart(2, '0')).join('');
+  for (const c of JSON.parse(fs.readFileSync(new URL('docs/cards.json', root))).cards) for (const [r, g, b] of aurora(c)) {
+    const glow = over([r, g, b], Math.max(...GLOW), [12, 11, 16]), glass = over([255, 255, 255], .14, glow);
+    assert.ok(1.05 / (light(hex(glass)) + .05) >= 4.5, `white on glass over ${c.id}`); assert.ok((light('#cfcad4') + .05) / (light(hex(glow)) + .05) >= 4, `gray words over ${c.id}`);
+    assert.ok(Math.max(r, g, b) - Math.min(r, g, b) > 40, `${c.id} gives a gray glow`);
   }
   for (const c of css.match(/--glow:linear-gradient\((.*?)\);/)[1].match(/#\w{6}/g)) assert.ok((light(c) + .05) / (light('#1a141d') + .05) >= 7, `dark words on ${c}`);
   assert.ok(!/[\u{1F000}-\u{1FAFF}\u2600-\u27BF]/u.test(fs.readFileSync(new URL('docs/phone.js', root), 'utf8')), 'no emojis');

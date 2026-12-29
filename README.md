@@ -41,7 +41,7 @@ Run `npm install` once, then:
 |---|---|---|
 | Points, bonuses, catch-up rules, game length | `RULES` in `docs/game.js` | `node tools/simulate.mjs` to see if it is still fair |
 | Cards and categories | `tools/card-list.mjs` | `npm run cards && npm run credits && npm run site` |
-| Button colors and pictures | `docs/looks.js` | `npm run thumbs` |
+| Pictures on the category buttons | `docs/looks.js` | `npm run thumbs` |
 
 After changing anything in `docs`, run `npm run stamp` so browsers pick up the new files together.
 `npm test` checks the rules and the stamp. `docs/link.js` connects phones to the TV page, using the free
