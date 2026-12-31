@@ -188,7 +188,7 @@ test('the real deck: every card has a picture and a year, and every category is 
   const root = new URL('..', import.meta.url), real = JSON.parse(fs.readFileSync(new URL('data/cards.json', root)));
   const listed = Object.values(DECK).flatMap(t => t.trim().split('\n'));
   assert.equal(real.length, listed.length); assert.equal(new Set(real.map(c => c.id)).size, real.length);
-  for (const c of real) { assert.ok(c.year > 1400 && c.year < 2030, c.id); assert.ok(fs.existsSync(new URL(`docs/cards/${c.id}.jpg`, root)), c.id); }
+  for (const c of real) { assert.ok(c.year > 1000 && c.year < 2030, c.id); assert.ok(fs.existsSync(new URL(`docs/cards/${c.id}.jpg`, root)), c.id); }
   assert.deepEqual(BUCKETS.flatMap(b => b.cats).sort(), Object.keys(CATS).sort());
   for (const cat of Object.keys(CATS)) assert.ok(real.filter(c => c.cat === cat).length >= 8, cat);
 });

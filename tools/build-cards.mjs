@@ -25,6 +25,7 @@ async function get(url, as = 'json') {
       if (r.ok) return as === 'json' ? await r.json() : Buffer.from(await r.arrayBuffer());
       last = new Error(`${r.status} ${url}`);
       if (![429, 500, 502, 503, 504].includes(r.status)) break;
+      if (Number(r.headers.get('retry-after')) > 60) { last = new Error(`asked to wait ${r.headers.get('retry-after')}s, run this again later: ${url}`); break; }
       await sleep(Math.max(1000 * (i + 1), 1000 * (Number(r.headers.get('retry-after')) || 0)));
     } catch (e) { last = e; await sleep(1000); }
   }

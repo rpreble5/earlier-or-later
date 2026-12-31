@@ -24,6 +24,10 @@ export const NEVER_CROP = ['films', 'tv', 'albums', 'songs', 'games', 'art'];
 // doesn't give the answer away: [left, top, right, bottom] as fractions, then brush size
 // (or 'corners' / 'down' to paint from the colours at the edge).
 export const HIDE = {
+  durerhare: [[0.536, 0.853, 0.612, 0.881, 'corners']],
+  declaration: [[0.598, 0.016, 0.83, 0.056, 'corners']],
+  winterg1: [[0.205, 0.934, 0.805, 0.955, 'corners']],
+  roswell: [[0.5, 0.148, 0.6, 0.2, 'corners']],
   millerhigh: [[0.43, 0.266, 0.485, 0.29, 'corners'], [0.52, 0.266, 0.578, 0.29, 'corners']],
   cinderella: [[.036, .034, .185, .134, 81]],
   fresca: [[0.365, 0.268, 0.47, 0.315, 25], [0.525, 0.268, 0.63, 0.315, 25]],
@@ -40,6 +44,10 @@ export const HIDE = {
 };
 // Shop photos sometimes carry a label strip down one side. Keep only [left, top, right, bottom].
 export const CROP = {
+  bandaid: [0.25, 0, 1, 0.755],
+  bears: [0.035, 0.05, 0.965, 0.95],
+  flatiron: [0.07, 0, 0.93, 1],
+  sharpie: [0, 0, 1, 0.76],
   budlight: [0, 0, 0.47, 1],
   millerhigh: [0, 0, 0.47, 1],
   budweiser: [0, 0, 0.45, 1],
@@ -275,15 +283,125 @@ hatchimals | 2016 | Hatchimals | file:Hatchimals logo.png
 squishmallows | 2017 | Squishmallows | file:Flip-A-Mallows Animated.gif
 fidget | 2017 | Fidget spinner craze | Fidget spinner`,
   gadgets: `
+typewriter | 1874 | The first Remington typewriter | Sholes and Glidden typewriter
+phonograph | 1877 | Edison's phonograph | Phonograph
 brownie | 1900 | Kodak Brownie camera | Brownie (camera)
+crayola | 1903 | Crayola crayons | pic:https://www.kroger.com/product/images/xlarge/front/0007166200024
+kitchenaid | 1919 | KitchenAid mixer | file:White KitchenAid mixer (KSM150PSWH).jpg
+bandaid | 1920 | Band-Aid | pic:https://www.kroger.com/product/images/xlarge/front/0038137004430
+leica | 1925 | The first Leica camera | file:LEI0060 186 Leica I Sn.5193 1927 Originalzustand Front-2 FS-15.jpg
+scotchtape | 1930 | Scotch Tape | pic:https://www.kroger.com/product/images/xlarge/front/0002120001113
+zippo | 1933 | Zippo lighter | file:Black Finish Zippo Lighter.jpg
+vespa | 1946 | Vespa scooter | file:Light blue Vespa GL, front.jpg
+landcamera | 1948 | Polaroid Land Camera | Land Camera
+bic | 1950 | Bic pen | Bic Cristal
+wayfarer | 1952 | Ray-Ban Wayfarer sunglasses | file:RayBanWayfarer.jpg
+lespaul | 1952 | Gibson Les Paul guitar | Gibson Les Paul
+stratocaster | 1954 | Fender Stratocaster guitar | Fender Stratocaster
+regency | 1954 | The first pocket transistor radio | Regency TR-1
+eames | 1956 | Eames lounge chair | Eames Lounge Chair
+speedmaster | 1957 | Omega Speedmaster watch | Omega Speedmaster
+instamatic | 1963 | Kodak Instamatic camera | Instamatic
+lavalamp | 1963 | Lava lamp | Lava lamp
+cassette | 1963 | Cassette tape | Compact Cassette
+stingraybike | 1963 | Schwinn Sting-Ray bike | file:Schwinn StingRay OrangeKrate 5speed 1968.jpg
+sharpie | 1964 | Sharpie marker | pic:https://www.kroger.com/product/images/xlarge/front/0007164130217
+atm | 1967 | The first cash machine | Automated teller machine
+trinitron | 1968 | Sony Trinitron TV | Trinitron
+floppy | 1971 | Floppy disk | Floppy disk
 sx70 | 1972 | Polaroid SX-70 | Polaroid SX-70
+hp35 | 1972 | HP-35 pocket calculator | HP-35
+odyssey-gadget | 1972 | Magnavox Odyssey, the first game console | Magnavox Odyssey
+mrcoffee | 1972 | Mr. Coffee | pic:https://www.kroger.com/product/images/xlarge/front/0007217923034
+altair | 1975 | Altair 8800 computer | file:Altair Computer Front Panel.jpg
+betamax | 1975 | Betamax | file:Sony betamax cassette L-750 SD 195min recordingtime.png
+vhs | 1976 | VHS tape | file:VHS-Video-Tape-Top-Flat (cropped).jpg
+apple1 | 1976 | Apple I computer | Apple I
+apple2 | 1977 | Apple II computer | Apple II (original)
+atari2600 | 1977 | Atari 2600 | Atari 2600
+trs80 | 1977 | TRS-80 computer | TRS-80
+laserdisc | 1978 | LaserDisc | file:Laserdisc CAV.jpg
 walkman | 1979 | Sony Walkman | file:Original Sony Walkman TPS-L2.JPG
+intellivision | 1979 | Intellivision | Intellivision
+postit | 1980 | Post-it Notes go nationwide | pic:https://www.kroger.com/product/images/xlarge/front/0063806028050
+ibmpc | 1981 | The first IBM PC | file:IBM PC-IMG 7271 (transparent).png
 c64 | 1982 | Commodore 64 | Commodore 64
+colecovision | 1982 | ColecoVision | ColecoVision
+cd | 1982 | The first CD player | file:CDP101a.jpg
+swatch | 1983 | Swatch watch | file:Swatch Swiss Autoquarz, 1998.jpg
+gshock | 1983 | Casio G-Shock watch | file:DW-5000.jpg
+dynatac | 1983 | Motorola "brick" cell phone goes on sale | file:DynaTAC8000X.jpg
+macintosh | 1984 | The first Macintosh | Macintosh 128K
+discman | 1984 | Sony Discman | file:Sony D50 Discman.JPG
+clapper | 1984 | The Clapper | pic:https://www.kroger.com/product/images/xlarge/front/0002136384000
+nes | 1985 | Nintendo NES arrives in America | Nintendo Entertainment System
+quicksnap | 1986 | Fujifilm disposable camera | file:Fujifilm QuickSnap Flash.jpg
 gameboy | 1989 | Game Boy | Game Boy
+casiof91 | 1989 | Casio F-91W watch | Casio F-91W
+genesis | 1989 | Sega Genesis arrives in America | Sega Genesis
+gamegear | 1990 | Sega Game Gear | Game Gear
+snes | 1991 | Super Nintendo arrives in America | Super Nintendo Entertainment System
+thinkpad | 1992 | IBM ThinkPad laptop | file:ThinkPad 701 and accessories.png
+minidisc | 1992 | MiniDisc | file:Sony MZ-1 and a disc 20040221.jpg
+newton | 1993 | Apple Newton | file:Apple Newton MessagePad 100 with stylus.jpg
+foreman | 1994 | George Foreman Grill | pic:https://www.kroger.com/product/images/xlarge/front/0008284603373
+aeron | 1994 | Aeron office chair | Aeron chair
+ibmsimon | 1994 | IBM Simon, the first smartphone | file:IBM Simon Personal Communicator.png
+playstation | 1994 | The first PlayStation | file:PlayStation-SCPH-1000-with-Controller.png
+virtualboy | 1995 | Nintendo Virtual Boy | Virtual Boy
+startac | 1996 | Motorola StarTAC flip phone | Motorola StarTAC
+n64 | 1996 | Nintendo 64 | file:Nintendo-64-wController-L.jpg
+dvd | 1996 | DVD | DVD
+ti83 | 1996 | TI-83 graphing calculator | TI-83 series
+palmpilot | 1997 | PalmPilot | PalmPilot
+imac | 1998 | The colorful iMac | IMac G3
+gbcolor | 1998 | Game Boy Color | Game Boy Color
+dreamcast | 1998 | Sega Dreamcast | file:Dreamcast-Console-Set.png
+tivo | 1999 | TiVo | file:Series 2 tivo front.jpg
 nokia | 2000 | Nokia 3310 | file:Nokia 3310 blue.jpg
+ps2 | 2000 | PlayStation 2 | PlayStation 2
+usbdrive | 2000 | USB flash drive | USB flash drive
 ipod | 2001 | iPod | file:IPod 1G.jpg
+xbox | 2001 | The first Xbox | Xbox (console)
+gamecube | 2001 | Nintendo GameCube | GameCube
+gba | 2001 | Game Boy Advance | Game Boy Advance
+roomba | 2002 | Roomba robot vacuum | Roomba
+sidekick | 2002 | T-Mobile Sidekick | file:Color sidekick.jpg
+razr | 2004 | Motorola Razr flip phone | Motorola Razr V3
+nintendods | 2004 | Nintendo DS | Nintendo DS
+gopro | 2004 | The first GoPro camera | file:GoPro Hero (film camera), front.jpg
+psp | 2004 | Sony PSP | PlayStation Portable
+xbox360 | 2005 | Xbox 360 | file:Xbox-360-Pro-wController.jpg
+ipodnano | 2005 | iPod Nano | file:IPod-Nano-package.jpg
+ipodshuffle | 2005 | iPod Shuffle | file:IPod shuffle 1G.png
+wii | 2006 | Nintendo Wii | Wii
+ps3 | 2006 | PlayStation 3 | file:Sony-PlayStation-3-CECHA01-Console-BR.jpg
+bluray | 2006 | Blu-ray | Blu-ray
 iphone | 2007 | The first iPhone | IPhone (1st generation)
-ipad | 2010 | The first iPad | IPad (1st generation)`,
+kindle | 2007 | Amazon Kindle | file:Kindle 3 by Jleon.jpg
+macbookair | 2008 | MacBook Air | file:Macbook Air.jpg
+roku | 2008 | Roku | file:Roku 2 XS.jpg
+snuggie | 2008 | Snuggie | pic:https://www.kroger.com/product/images/xlarge/front/0074027504565
+beats | 2008 | Beats headphones | file:Whitesolobeatsbydreheadphones.jpg
+fitbit | 2009 | Fitbit | file:Fitibit Flex.jpg
+ipad | 2010 | The first iPad | IPad (1st generation)
+instantpot | 2010 | Instant Pot | Instant Pot
+nintendo3ds | 2011 | Nintendo 3DS | Nintendo 3DS
+nest | 2011 | Nest thermostat | Nest Thermostat
+raspberrypi | 2012 | Raspberry Pi | Raspberry Pi
+chromecast | 2013 | Chromecast | file:Chromecast (1st generation)-0869.jpg
+googleglass | 2013 | Google Glass | file:Google Glass with frame.jpg
+ps4 | 2013 | PlayStation 4 | PlayStation 4
+echo | 2014 | Amazon Echo | file:Amazon Echo.jpg
+applewatch | 2015 | Apple Watch | file:Apple Watch Series 4 40mm space gray Aluminum.jpg
+hoverboard | 2015 | Hoverboard craze | Self-balancing scooter
+airpods | 2016 | AirPods | AirPods
+oculus | 2016 | Oculus Rift headset | Oculus Rift
+switch | 2017 | Nintendo Switch | file:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg
+ps5 | 2020 | PlayStation 5 | PlayStation 5
+airtag | 2021 | AirTag | AirTag
+steamdeck | 2022 | Steam Deck | Steam Deck
+visionpro | 2024 | Apple Vision Pro | file:Vision Pro - Facing right.jpg`,
   candy: `
 goodplenty | 1893 | Good & Plenty | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_10700_08813_0_702_08813_021_Item_Front?fmt=webp-alpha&hei=908&qlt=75
 juicyfruit | 1893 | Juicy Fruit gum | pic:https://www.kroger.com/product/images/xlarge/front/0002200001043
@@ -1122,58 +1240,526 @@ newhorizons-game | 2020 | Animal Crossing: New Horizons | Animal Crossing: New H
 wordle | 2021 | Wordle | file:Wordle 196 example.svg
 eldenring | 2022 | Elden Ring | Elden Ring`,
   events: `
+teaparty | 1773 | Boston Tea Party | Boston Tea Party
+declaration | 1776 | Declaration of Independence | United States Declaration of Independence
+bastille | 1789 | Storming of the Bastille | Storming of the Bastille
+waterloo | 1815 | Battle of Waterloo | Battle of Waterloo
+alamo | 1836 | Battle of the Alamo | Battle of the Alamo
+goldrush | 1848 | Gold is found in California | California gold rush
+sumter | 1861 | The Civil War begins | Battle of Fort Sumter
+gettysburg | 1863 | Gettysburg Address | Gettysburg Address
+lincolnshot | 1865 | Lincoln is assassinated | Assassination of Abraham Lincoln
+goldenspike | 1869 | Railroads join coast to coast | Golden spike
+chicagofire | 1871 | Great Chicago Fire | Great Chicago Fire
+custer | 1876 | Custer's last stand | Battle of the Little Bighorn
+okcorral | 1881 | Gunfight at the O.K. Corral | Gunfight at the O.K. Corral
+ellis | 1892 | Ellis Island opens | Ellis Island
 wright | 1903 | The Wright brothers fly | Wright Flyer
+sfquake | 1906 | San Francisco earthquake | 1906 San Francisco earthquake
+southpole | 1911 | First people reach the South Pole | Amundsen's South Pole expedition
 titanic | 1912 | The Titanic sinks | Sinking of the Titanic
+ferdinand | 1914 | World War I begins | World War I
+lusitania | 1915 | The Lusitania is sunk | Sinking of the RMS Lusitania
+russianrev | 1917 | Russian Revolution | Russian Revolution
+suffrage | 1920 | American women win the vote | file:Sewing stars on suffrage flag LCCN2016827559.jpg
+tut | 1922 | King Tut's tomb is found | Discovery of the tomb of Tutankhamun
+lindbergh | 1927 | Lindbergh flies the Atlantic | Charles Lindbergh
+crash29 | 1929 | Wall Street crash | Wall Street crash of 1929
+prohibition | 1933 | Prohibition ends | file:After End of Prohibition New York Times 1933 3.jpg
+bonnieclyde | 1934 | Bonnie and Clyde's last ride | Bonnie and Clyde
 hindenburg | 1937 | The Hindenburg disaster | Hindenburg disaster
+earhart | 1937 | Amelia Earhart disappears | Amelia Earhart
+warofworlds | 1938 | "War of the Worlds" radio scare | The War of the Worlds (1938 radio drama)
+poland | 1939 | World War II begins | Invasion of Poland
+dunkirk | 1940 | Dunkirk evacuation | Dunkirk evacuation
+pearlharbor | 1941 | Attack on Pearl Harbor | Attack on Pearl Harbor
 dday | 1944 | D-Day landings | Normandy landings
+iwojima | 1945 | Flag raised on Iwo Jima | Raising the Flag on Iwo Jima
+vjday | 1945 | The V-J Day kiss | V-J Day in Times Square
+roswell | 1947 | The Roswell UFO story | Roswell incident
+yeager | 1947 | Chuck Yeager breaks the sound barrier | Bell X-1
+airlift | 1948 | Berlin Airlift | Berlin Blockade
+dewey | 1948 | "Dewey Defeats Truman" | Dewey Defeats Truman
+korea | 1950 | Korean War begins | Korean War
+coronation | 1953 | Queen Elizabeth II's coronation | Coronation of Elizabeth II
+everest | 1953 | First climb to the top of Everest | 1953 British Mount Everest expedition
+rosaparks | 1955 | Rosa Parks keeps her seat | Rosa Parks
+sputnik | 1957 | Sputnik launches | Sputnik 1
+littlerock | 1957 | The Little Rock Nine | Little Rock Nine
+gagarin | 1961 | First human in space | Yuri Gagarin
+berlinup | 1961 | The Berlin Wall goes up | file:Berlin Wall 1961-11-20.jpg
+glenn | 1962 | John Glenn orbits the Earth | Mercury-Atlas 6
+cubanmissile | 1962 | Cuban Missile Crisis | Cuban Missile Crisis
 washington | 1963 | March on Washington | March on Washington for Jobs and Freedom
+jfkshot | 1963 | JFK is assassinated | Assassination of John F. Kennedy
+civilrights | 1964 | Civil Rights Act is signed | file:Lyndon Johnson signing Civil Rights Act, 2 July, 1964.jpg
+selma | 1965 | Selma marches | Selma to Montgomery marches
+summerlove | 1967 | Summer of Love | Summer of Love
+mlkshot | 1968 | Martin Luther King Jr. is killed | Assassination of Martin Luther King Jr.
+earthrise | 1968 | The "Earthrise" photo | Earthrise
 moon | 1969 | First Moon landing | Apollo 11
 woodstock | 1969 | Woodstock | Woodstock
+stonewall | 1969 | Stonewall uprising | Stonewall riots
+apollo13 | 1970 | Apollo 13 makes it home | Apollo 13
+earthday | 1970 | The first Earth Day | Earth Day
+nixonchina | 1972 | Nixon visits China | 1972 visit by Richard Nixon to China
+bluemarble | 1972 | The "Blue Marble" photo | The Blue Marble
+nixonquits | 1974 | Nixon resigns | Resignation of Richard Nixon
+saigon | 1975 | Fall of Saigon | Fall of Saigon
+bicentennial | 1976 | America's Bicentennial | file:Amerigo vespucci 1976 nyc aufgetakelt.jpg
+voyager | 1977 | Voyager heads for deep space | Voyager program
+campdavid | 1978 | Camp David peace deal | Camp David Accords
+threemile | 1979 | Three Mile Island accident | Three Mile Island accident
+hostages | 1979 | Iran hostage crisis begins | Iran hostage crisis
 sthelens | 1980 | Mount St. Helens erupts | 1980 eruption of Mount St. Helens
+mtv | 1981 | MTV goes on the air | MTV
+shuttle1 | 1981 | First space shuttle flight | STS-1
+royalwedding | 1981 | Charles and Diana's wedding | Wedding of Prince Charles and Lady Diana Spencer
+sallyride | 1983 | Sally Ride goes to space | Sally Ride
+liveaid | 1985 | Live Aid | file:Live Aid at JFK Stadium, Philadelphia, PA.jpg
+wreck | 1985 | The Titanic wreck is found | Wreck of the Titanic
+challengerloss | 1986 | The Challenger disaster | Space Shuttle Challenger disaster
+chernobyl | 1986 | Chernobyl disaster | Chernobyl disaster
+teardown | 1987 | "Tear down this wall!" | Berlin Wall Speech
 berlin | 1989 | The Berlin Wall falls | Fall of the Berlin Wall
-hubble | 1990 | Hubble telescope launches | Hubble Space Telescope`,
+exxon | 1989 | Exxon Valdez oil spill | Exxon Valdez oil spill
+tankman | 1989 | Tank Man in Tiananmen Square | Tank Man
+hubble | 1990 | Hubble telescope launches | Hubble Space Telescope
+gulfwar | 1991 | Gulf War | Gulf War
+ussrends | 1991 | The Soviet Union ends | file:RIAN archive 848095 Signing the Agreement to eliminate the USSR and establish the Commonwealth of Independent States.jpg
+mandelapres | 1994 | Mandela becomes president | Nelson Mandela
+dollysheep | 1996 | Dolly the sheep is born | Dolly (sheep)
+marsrover | 1997 | The first Mars rover lands | file:Pathfinder01.jpg
+dianadies | 1997 | Princess Diana's funeral | file:Princess Diana Funeral St James Park 1997.jpg
+hongkong | 1997 | Hong Kong goes back to China | Handover of Hong Kong
+iss | 1998 | Space Station building begins | International Space Station
+recount | 2000 | Florida recount | 2000 United States presidential election recount in Florida
+euro | 2002 | Euro cash arrives | Euro
+saddam | 2003 | Saddam's statue comes down | Firdos Square statue destruction
+tsunami | 2004 | Indian Ocean tsunami | 2004 Indian Ocean earthquake and tsunami
+katrina | 2005 | Hurricane Katrina | Hurricane Katrina
+pluto | 2006 | Pluto stops being a planet | Pluto
+obamain | 2009 | Obama is sworn in | First inauguration of Barack Obama
+hudson | 2009 | Miracle on the Hudson | US Airways Flight 1549
+chileminers | 2010 | Chilean miners are rescued | 2010 Copiapó mining accident
+deepwater | 2010 | Deepwater Horizon oil spill | Deepwater Horizon oil spill
+williamkate | 2011 | William and Kate's wedding | Wedding of Prince William and Catherine Middleton
+situation | 2011 | The Situation Room photo | Situation Room (photograph)
+curiosity | 2012 | Curiosity lands on Mars | Curiosity (rover)
+icebucket | 2014 | Ice Bucket Challenge | Ice Bucket Challenge
+newhorizons | 2015 | First close look at Pluto | New Horizons
+eclipse17 | 2017 | Great American Eclipse | Solar eclipse of August 21, 2017
+thaicave | 2018 | Thai cave rescue | Tham Luang cave rescue
+harrymeghan | 2018 | Harry and Meghan's wedding | Wedding of Prince Harry and Meghan Markle
+blackhole | 2019 | First photo of a black hole | file:Black hole - Messier 87 crop max res.jpg
+notredamefire | 2019 | Notre-Dame fire | Notre-Dame fire
+covid | 2020 | COVID-19 is declared a pandemic | COVID-19 pandemic
+evergiven | 2021 | A ship blocks the Suez Canal | 2021 Suez Canal obstruction
+webb | 2021 | Webb telescope launches | James Webb Space Telescope
+queendies | 2022 | Queen Elizabeth II dies | Death and state funeral of Elizabeth II
+kingcharles | 2023 | King Charles III's coronation | Coronation of Charles III and Camilla`,
   landmarks: `
+notredame | 1345 | Notre-Dame Cathedral, Paris | Notre-Dame de Paris
+pisa | 1372 | Leaning Tower of Pisa | Leaning Tower of Pisa
+forbidden | 1420 | The Forbidden City | Forbidden City
+duomo | 1436 | Florence Cathedral's dome | Florence Cathedral
+stbasil | 1561 | St. Basil's Cathedral, Moscow | Saint Basil's Cathedral
+rialto | 1591 | Rialto Bridge, Venice | Rialto Bridge
+stpeters | 1626 | St. Peter's Basilica | St. Peter's Basilica
+tajmahal | 1653 | Taj Mahal | Taj Mahal
+indhall | 1753 | Independence Hall, Philadelphia | Independence Hall
+trevi | 1762 | Trevi Fountain, Rome | Trevi Fountain
+brandenburg | 1791 | Brandenburg Gate, Berlin | Brandenburg Gate
+whitehouse | 1800 | The White House opens | White House
+arctriomphe | 1836 | Arc de Triomphe, Paris | Arc de Triomphe
 bigben | 1859 | Big Ben | Big Ben
+albert | 1871 | Royal Albert Hall, London | Royal Albert Hall
 brooklyn | 1883 | Brooklyn Bridge | Brooklyn Bridge
+washmonument | 1884 | Washington Monument | Washington Monument
 liberty | 1886 | Statue of Liberty | Statue of Liberty
+neuschwanstein | 1886 | Neuschwanstein Castle opens | Neuschwanstein Castle
 eiffel | 1889 | Eiffel Tower | file:Tour Eiffel Wikimedia Commons.jpg
+moulin | 1889 | Moulin Rouge, Paris | Moulin Rouge
+forthbridge | 1890 | Forth Bridge, Scotland | Forth Bridge
+frontenac | 1893 | Château Frontenac, Quebec | Château Frontenac
+towerbridge | 1894 | Tower Bridge, London | Tower Bridge
+biltmore | 1895 | Biltmore Estate opens | Biltmore Estate
+flatiron | 1902 | Flatiron Building, New York | Flatiron Building
+fenway | 1912 | Fenway Park, Boston | Fenway Park
+grandcentral | 1913 | Grand Central Terminal | Grand Central Terminal
+woolworth | 1913 | Woolworth Building, New York | file:The Woolworth Building in New York City LCCN2013650474.jpg
+mermaidstatue | 1913 | The Little Mermaid statue, Copenhagen | The Little Mermaid (statue)
+wrigley | 1914 | Wrigley Field, Chicago | Wrigley Field
+panamacanal | 1914 | Panama Canal opens | file:Agua Clara Locks 09 2019 0822.jpg
+sacrecoeur | 1914 | Sacré-Cœur, Paris | Sacré-Cœur, Paris
+lincolnmem | 1922 | Lincoln Memorial | Lincoln Memorial
+hollywood | 1923 | Hollywood Sign | Hollywood Sign
+indiagate | 1924 | Gateway of India, Mumbai | Gateway of India
+chrysler | 1930 | Chrysler Building, New York | file:Chrysler Building 1965 (cropped).tif
 empire | 1931 | Empire State Building | Empire State Building
+christ | 1931 | Christ the Redeemer, Rio | Christ the Redeemer (statue)
+harbourbridge | 1932 | Sydney Harbour Bridge | Sydney Harbour Bridge
+radiocity | 1932 | Radio City Music Hall | Radio City Music Hall
+alcatraz | 1934 | Alcatraz becomes a federal prison | Alcatraz Federal Penitentiary
+hoover | 1936 | Hoover Dam | Hoover Dam
+baybridge | 1936 | San Francisco Bay Bridge | San Francisco–Oakland Bay Bridge
 goldengate | 1937 | Golden Gate Bridge | Golden Gate Bridge
+rushmore | 1941 | Mount Rushmore | Mount Rushmore
+jeffersonmem | 1943 | Jefferson Memorial | Jefferson Memorial
+pentagon | 1943 | The Pentagon | The Pentagon
+disneyland | 1955 | Disneyland opens | Disneyland
+mackinac | 1957 | Mackinac Bridge, Michigan | Mackinac Bridge
+tokyotower | 1958 | Tokyo Tower | Tokyo Tower
+atomium | 1958 | Atomium, Brussels | Atomium
+vegassign | 1959 | Welcome to Las Vegas sign | Welcome to Fabulous Las Vegas sign
+guggenheim | 1959 | Guggenheim Museum, New York | Solomon R. Guggenheim Museum
 needle | 1962 | Space Needle | Space Needle
+unisphere | 1964 | Unisphere, New York | Unisphere
+verrazzano | 1964 | Verrazzano Bridge, New York | Verrazzano-Narrows Bridge
 arch | 1965 | Gateway Arch | Gateway Arch
+astrodome | 1965 | Astrodome, Houston | Astrodome
+caesars | 1966 | Caesars Palace, Las Vegas | file:Caesars Palace and fountains, Las Vegas - April 2026.jpg
+msg | 1968 | Madison Square Garden | Madison Square Garden
+hancock | 1969 | John Hancock Center, Chicago | 875 North Michigan Avenue
+magickingdom | 1971 | Disney World's Magic Kingdom opens | Magic Kingdom
+transamerica | 1972 | Transamerica Pyramid, San Francisco | Transamerica Pyramid
 sydney | 1973 | Sydney Opera House | Sydney Opera House
-burj | 2010 | Burj Khalifa | file:Burj Khalifa (16260269606).jpg`,
+twintowers | 1973 | The Twin Towers open | World Trade Center (1973–2001)
+willis | 1974 | Sears Tower, Chicago | Willis Tower
+superdome | 1975 | Superdome, New Orleans | Caesars Superdome
+cntower | 1976 | CN Tower, Toronto | file:CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg
+pompidou | 1977 | Pompidou Centre, Paris | file:Pompidou center.jpg
+epcot | 1982 | Epcot opens | Epcot
+vietnamwall | 1982 | Vietnam Veterans Memorial | Vietnam Veterans Memorial
+lotus | 1986 | Lotus Temple, Delhi | Lotus Temple
+louvrepyramid | 1989 | Louvre Pyramid, Paris | Louvre Pyramid
+bull | 1989 | Wall Street's Charging Bull | Charging Bull
+mallamerica | 1992 | Mall of America | Mall of America
+hassan | 1993 | Hassan II Mosque, Casablanca | Hassan II Mosque
+luxor | 1993 | Luxor hotel, Las Vegas | Luxor Las Vegas
+chunnel | 1994 | Channel Tunnel opens | Channel Tunnel
+rockhall | 1995 | Rock & Roll Hall of Fame | Rock and Roll Hall of Fame
+stratosphere | 1996 | Stratosphere Tower, Las Vegas | The Strat
+bilbao | 1997 | Guggenheim Museum, Bilbao | Guggenheim Museum Bilbao
+getty | 1997 | Getty Center, Los Angeles | file:2024 Getty Center 08.jpg
+bellagio | 1998 | Bellagio, Las Vegas | file:Bellagio Fountains at night.jpg
+burjalarab | 1999 | Burj Al Arab, Dubai | Burj Al Arab
+londoneye | 2000 | London Eye | London Eye
+disneyhall | 2003 | Walt Disney Concert Hall | Walt Disney Concert Hall
+taipei101 | 2004 | Taipei 101 | file:101.portrait.altonthompson.jpg
+millau | 2004 | Millau Viaduct, France | Millau Viaduct
+bean | 2006 | "The Bean" in Chicago | Cloud Gate
+birdsnest | 2008 | Bird's Nest stadium, Beijing | Beijing National Stadium
+highline | 2009 | The High Line, New York | High Line
+burj | 2010 | Burj Khalifa | file:Burj Khalifa (16260269606).jpg
+marinabay | 2010 | Marina Bay Sands, Singapore | Marina Bay Sands
+memorial911 | 2011 | 9/11 Memorial | National September 11 Memorial & Museum
+shard | 2012 | The Shard, London | The Shard
+skytree | 2012 | Tokyo Skytree | Tokyo Skytree
+onewtc | 2014 | One World Trade Center | file:One World Trade Center, New York (33224081040).jpg
+unity | 2018 | Statue of Unity, India | Statue of Unity
+vessel | 2019 | The Vessel, New York | Vessel (structure)
+sphere | 2023 | Sphere, Las Vegas | Sphere (venue)`,
   art: `
+arnolfini | 1434 | The Arnolfini Portrait | Arnolfini Portrait
+lastsupper | 1498 | The Last Supper | The Last Supper (Leonardo)
+durerhare | 1502 | Young Hare | Young Hare
+monalisa | 1503 | The Mona Lisa is begun | Mona Lisa
+athens | 1511 | The School of Athens | The School of Athens
+adam | 1512 | The Creation of Adam | The Creation of Adam
+babel | 1563 | The Tower of Babel | The Tower of Babel (Bruegel)
+nightwatch | 1642 | The Night Watch | The Night Watch
+meninas | 1656 | Las Meninas | Las Meninas
 pearl | 1665 | Girl with a Pearl Earring | Girl with a Pearl Earring
+swing | 1767 | The Swing | The Swing (Fragonard)
+blueboy | 1770 | The Blue Boy | The Blue Boy
+marat | 1793 | The Death of Marat | The Death of Marat
+napoleonalps | 1801 | Napoleon Crossing the Alps | file:Jacques-Louis David - Napoleon Crossing the Alps - Schloss Charlottenburg.jpg
+thirdmay | 1814 | The Third of May 1808 | The Third of May 1808
+wanderer | 1818 | Wanderer above the Sea of Fog | Wanderer above the Sea of Fog
+raft | 1819 | The Raft of the Medusa | The Raft of the Medusa
 wave | 1831 | The Great Wave | The Great Wave off Kanagawa
+temeraire | 1839 | The Fighting Temeraire | The Fighting Temeraire
+delaware | 1851 | Washington Crossing the Delaware | Washington Crossing the Delaware (1851 painting)
+ophelia | 1852 | Ophelia | file:John Everett Millais - Ophelia - Google Art Project.jpg
+gleaners | 1857 | The Gleaners | The Gleaners
 whistler | 1871 | Whistler's Mother | Whistler's Mother
+sunrise | 1872 | Impression, Sunrise | Impression, Sunrise
+danceclass | 1874 | The Dance Class | The Dance Class (Degas, Metropolitan Museum of Art)
+galette | 1876 | Dance at the Moulin de la Galette | Bal du moulin de la Galette
+parisrain | 1877 | Paris Street; Rainy Day | Paris Street; Rainy Day
+boatingparty | 1881 | Luncheon of the Boating Party | Luncheon of the Boating Party
+foliesbar | 1882 | A Bar at the Folies-Bergère | A Bar at the Folies-Bergère
+madamex | 1884 | Portrait of Madame X | Portrait of Madame X
+grandejatte | 1886 | A Sunday on La Grande Jatte | A Sunday Afternoon on the Island of La Grande Jatte
+cafeterrace | 1888 | Café Terrace at Night | Café Terrace at Night
+sunflowers | 1888 | Van Gogh's Sunflowers | Sunflowers (Van Gogh series)
 starry | 1889 | The Starry Night | The Starry Night
+almond | 1890 | Almond Blossoms | Almond Blossoms
 scream | 1893 | The Scream | The Scream
+dogspoker | 1903 | Dogs Playing Poker | Dogs Playing Poker
 kiss | 1908 | The Kiss | The Kiss (Klimt)
+matissedance | 1910 | Dance by Matisse | Dance (Matisse)
+unclesam | 1917 | "I Want You" Uncle Sam poster | Uncle Sam
+fountain | 1917 | Fountain, the urinal | Fountain (Duchamp)
+pipe | 1929 | "This is not a pipe" | The Treachery of Images
 gothic | 1930 | American Gothic | American Gothic
+mondrian | 1930 | Composition with Red, Blue and Yellow | file:Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow.jpg
+clocks | 1931 | The Persistence of Memory | The Persistence of Memory
+migrant | 1936 | Migrant Mother | Migrant Mother
 guernica | 1937 | Guernica | Guernica (Picasso)
-nighthawks | 1942 | Nighthawks | Nighthawks (Hopper)`,
+twofridas | 1939 | The Two Fridas | The Two Fridas
+nighthawks | 1942 | Nighthawks | Nighthawks (Hopper)
+freedomwant | 1943 | Freedom from Want | Freedom from Want
+rosie | 1943 | "We Can Do It!" poster | We Can Do It!
+boogie | 1943 | Broadway Boogie Woogie | Broadway Boogie Woogie
+christina | 1948 | Christina's World | Christina's World
+pollock | 1948 | Jackson Pollock's "drip" painting No. 5 | No. 5, 1948
+soupcans | 1962 | Campbell's Soup Cans | Campbell's Soup Cans
+marilyns | 1962 | Marilyn Diptych | Marilyn Diptych
+whaam | 1963 | Whaam! | Whaam!
+drowninggirl | 1963 | Drowning Girl | Drowning Girl
+sonofman | 1964 | The Son of Man | The Son of Man
+splash | 1967 | A Bigger Splash | A Bigger Splash
+spiraljetty | 1970 | Spiral Jetty | Spiral Jetty
+balloongirl | 2002 | Girl with Balloon | Girl with Balloon
+hopeposter | 2008 | Obama "Hope" poster | Barack Obama "Hope" poster`,
   sport: `
+olympics1 | 1896 | The first modern Olympics | file:Schuhmann lotta atene 1896.jpg
+tour1 | 1903 | The first Tour de France | file:Maurice Garin Meurisse BNF Gallica.jpg
+worldseries1 | 1903 | The first World Series | 1903 World Series
+indy1 | 1911 | The first Indianapolis 500 | 1911 Indianapolis 500
+winterg1 | 1924 | The first Winter Olympics | 1924 Winter Olympics
+ruth60 | 1927 | Babe Ruth hits 60 home runs | Babe Ruth
+worldcup1 | 1930 | The first World Cup | file:Uruguay goal v argentina 1930.jpg
+masters1 | 1934 | The first Masters | file:The Masters.jpg
 owens | 1936 | Jesse Owens wins in Berlin | Jesse Owens
+seabiscuit | 1938 | Seabiscuit beats War Admiral | Seabiscuit
+joelouis | 1938 | Joe Louis knocks out Schmeling | Joe Louis
+gehrig | 1939 | Lou Gehrig's farewell speech | Lou Gehrig
+dimaggio | 1941 | DiMaggio's 56-game hitting streak | Joe DiMaggio
+tedwilliams | 1941 | Ted Williams bats .406 | Ted Williams
 robinson | 1947 | Jackie Robinson's first season | Jackie Robinson
+bannister | 1954 | The first four-minute mile | file:Roger Bannister 1953.jpg
+mays | 1954 | Willie Mays makes "The Catch" | The Catch (baseball)
+larsen | 1956 | Don Larsen's perfect World Series game | Don Larsen's perfect game
+billrussell | 1957 | Bill Russell's first NBA title | Bill Russell
+palmer | 1958 | Arnold Palmer's first Masters win | Arnold Palmer
+daytona1 | 1959 | The first Daytona 500 | 1959 Daytona 500
+wilma | 1960 | Wilma Rudolph wins three golds | Wilma Rudolph
+maris | 1961 | Roger Maris hits 61 home runs | Roger Maris
+wilt100 | 1962 | Wilt Chamberlain scores 100 | Wilt Chamberlain's 100-point game
+liston | 1964 | Cassius Clay beats Sonny Liston | Sonny Liston
+koufax | 1965 | Sandy Koufax's perfect game | Sandy Koufax
+england66 | 1966 | England wins the World Cup | 1966 FIFA World Cup final
 superbowl | 1967 | The first Super Bowl | file:Super Bowl I halftime rehearsal (1).jpg
+switzer | 1967 | Kathrine Switzer runs Boston | file:Kathrine Switzer, Boston Marathon.jpg
+salute68 | 1968 | The Olympic podium salute | 1968 Olympics Black Power salute
+beamon | 1968 | Bob Beamon's giant long jump | file:Bob Beamon 1968.jpg
+fosbury | 1968 | The Fosbury Flop wins gold | Dick Fosbury
+namath | 1969 | Joe Namath guarantees a win | Joe Namath
+mets69 | 1969 | The Miracle Mets win it all | file:Tom Seaver Mets.jpg
+pele70 | 1970 | Pelé's third World Cup win | Pelé
+orr | 1970 | Bobby Orr's flying goal | file:BobbyOrr1970.png
+frazier | 1971 | Ali and Frazier's first fight | Fight of the Century
+spitz | 1972 | Mark Spitz wins seven golds | file:Mark Spitz 1972.jpg
+fischer | 1972 | Bobby Fischer wins the chess title | Bobby Fischer
 secretariat | 1973 | Secretariat's Triple Crown | Secretariat (horse)
+billiejean | 1973 | Billie Jean King's "Battle of the Sexes" | Battle of the Sexes (tennis)
 rumble | 1974 | Ali beats Foreman | Muhammad Ali
+aaron715 | 1974 | Hank Aaron passes Babe Ruth | Hank Aaron
+thrilla | 1975 | Thrilla in Manila | file:Ali vs frazier elgrafico.jpg
+ashe | 1975 | Arthur Ashe wins Wimbledon | Arthur Ashe
+fisk | 1975 | Carlton Fisk waves it fair | Carlton Fisk
 nadia | 1976 | Nadia's perfect 10 | file:Nadia Comăneci Montreal1976c.jpg
+reggie | 1977 | Reggie Jackson's three-homer game | Reggie Jackson
+espn | 1979 | ESPN goes on the air | file:ESPN wordmark.svg
 miracle | 1980 | Miracle on Ice | Miracle on Ice
+heiden | 1980 | Eric Heiden wins five golds | Eric Heiden
+borg | 1980 | Björn Borg's fifth Wimbledon in a row | file:Björn Borg (1979) cropped.jpg
+fernando | 1981 | Fernandomania | Fernando Valenzuela
+catch49 | 1982 | Montana to Clark: "The Catch" | file:1986 Jeno's Pizza - 28 - Roger Craig (Joe Montana crop).jpg
+retton | 1984 | Mary Lou Retton's perfect vault | file:Mary Lou Retton doing a beam routine.jpg
+carllewis | 1984 | Carl Lewis wins four golds | file:Carl Lewis as a University of Houston athlete.jpg
+rose | 1985 | Pete Rose breaks the hits record | Pete Rose
+bears | 1986 | The '85 Bears win the Super Bowl | file:1986 Jeno's Pizza - 12 - Walter Payton.jpg
+nicklaus | 1986 | Jack Nicklaus wins his last Masters | file:Jack Nicklaus en 1973.jpg
+handofgod | 1986 | Maradona's "Hand of God" | Diego Maradona
+tyson | 1986 | Mike Tyson becomes champion | file:Mike Tyson in 1987 cropped.jpg
+flojo | 1988 | Flo-Jo's world records | Florence Griffith Joyner
+gretzky | 1988 | Gretzky is traded to Los Angeles | file:Gretzky1988.png
+lemond | 1989 | Greg LeMond wins the Tour by 8 seconds | file:GregLeMond.1989 Tour de France st 21.TT-crop (2).jpg
+magic91 | 1991 | Magic Johnson's HIV announcement | file:Magic Johnson Steve Lipofsky.jpg
+dreamteam | 1992 | The Dream Team | file:Dream Team at the 1992 Summer Olympics.JPEG
+kerrigan | 1994 | Nancy Kerrigan wins silver | Nancy Kerrigan
+wc94 | 1994 | The World Cup comes to America | file:Usa94mascot.png
+ripken | 1995 | Cal Ripken Jr. breaks the streak record | file:Cal Ripken Jr. in 1993.jpg
 jordan | 1996 | Jordan's fourth title | file:Michael Jordan - 1984 (1).jpg
 tiger | 1997 | Tiger's first Masters | file:TigerWoods1997.jpg
-bolt | 2009 | Bolt runs 9.58 | file:Usain Bolt smiling Berlin 2009.JPG`,
+homerchase | 1998 | McGwire and Sosa's home run race | 1998 Major League Baseball home run record chase
+chastain | 1999 | Brandi Chastain wins the World Cup | file:Brandi Chastain.jpg
+serena99 | 1999 | Serena's first major title | file:SWilliams-SYD-1.jpg
+freeman | 2000 | Cathy Freeman's Sydney gold | file:Cathy Freeman 2000 olympics.jpg
+brady1 | 2002 | Tom Brady's first Super Bowl win | file:Tom Brady 2011.JPG
+redsox | 2004 | The Red Sox break the curse | file:World Series Trophy (48266104832).jpg
+kobe81 | 2006 | Kobe Bryant scores 81 | file:Lipofsky Kobe (high quality).jpg
+zidane | 2006 | Zidane's World Cup headbutt | file:Zinedine zidane wcf 2006-edit.jpg
+shaunwhite | 2006 | Shaun White's first gold | file:Shaun White 27913015 (cropped).jpg
+phelps8 | 2008 | Michael Phelps wins eight golds | file:Michael Phelps wins 8th gold medal.jpg
+helmetcatch | 2008 | The Helmet Catch | Helmet Catch
+bolt | 2009 | Bolt runs 9.58 | file:Usain Bolt smiling Berlin 2009.JPG
+thedecision | 2010 | LeBron James takes his talents to Miami | file:LeBron James 2011-03-30.jpg
+linsanity | 2012 | Linsanity | file:Jeremy Lin with the Knicks and reporters.jpg
+pharoah | 2015 | American Pharoah's Triple Crown | American Pharoah
+cubs | 2016 | The Cubs end their long wait | file:The Cubs celebrate after winning the 2016 World Series. (30709972906).jpg
+leicester | 2016 | Leicester City's miracle title | 2015–16 Leicester City F.C. season
+biles | 2016 | Simone Biles wins four golds | file:Simone Biles at the 2016 Olympics all-around gold medal podium (28262782114).jpg
+comeback51 | 2017 | The Patriots' 28–3 comeback | file:Confetti after Super Bowl LI.jpg
+osaka | 2018 | Naomi Osaka's first US Open | file:Naomi Osaka (42699829781) (cropped).jpg
+rapinoe | 2019 | Megan Rapinoe's World Cup | file:Megan Rapinoe Crystal Dunn (47288621861).jpg
+messi22 | 2022 | Messi wins the World Cup | Lionel Messi
+clark | 2024 | Caitlin Clark's scoring record | Caitlin Clark
+ohtani | 2024 | Ohtani's 50–50 season | Shohei Ohtani`,
   faces: `
+davinci | 1452 | Leonardo da Vinci is born | Leonardo da Vinci
+shakespeare | 1564 | William Shakespeare is born | William Shakespeare
+franklin | 1706 | Benjamin Franklin is born | Benjamin Franklin
+gwashington | 1732 | George Washington is born | George Washington
+jeffersont | 1743 | Thomas Jefferson is born | Thomas Jefferson
+mozart | 1756 | Mozart is born | Wolfgang Amadeus Mozart
+napoleon | 1769 | Napoleon is born | Napoleon
+beethoven | 1770 | Beethoven is born | Ludwig van Beethoven
+lincoln | 1809 | Abraham Lincoln is born | Abraham Lincoln
+dickens | 1812 | Charles Dickens is born | Charles Dickens
+victoria | 1819 | Queen Victoria is born | Queen Victoria
+twain | 1835 | Mark Twain is born | Mark Twain
+edison | 1847 | Thomas Edison is born | Thomas Edison
+vangogh | 1853 | Vincent van Gogh is born | Vincent van Gogh
+freud | 1856 | Sigmund Freud is born | Sigmund Freud
+tesla | 1856 | Nikola Tesla is born | Nikola Tesla
+troosevelt | 1858 | Theodore Roosevelt is born | Theodore Roosevelt
+henryford | 1863 | Henry Ford is born | Henry Ford
+curie | 1867 | Marie Curie is born | Marie Curie
+gandhi | 1869 | Mahatma Gandhi is born | Mahatma Gandhi
+churchill | 1874 | Winston Churchill is born | Winston Churchill
+houdini | 1874 | Harry Houdini is born | Harry Houdini
 einstein | 1879 | Albert Einstein is born | Albert Einstein
+helenkeller | 1880 | Helen Keller is born | Helen Keller
+picasso | 1881 | Pablo Picasso is born | Pablo Picasso
+fdr | 1882 | Franklin D. Roosevelt is born | Franklin D. Roosevelt
+chanel | 1883 | Coco Chanel is born | Coco Chanel
 chaplin | 1889 | Charlie Chaplin is born | Charlie Chaplin
+hitchcock | 1899 | Alfred Hitchcock is born | Alfred Hitchcock
 disney | 1901 | Walt Disney is born | Walt Disney
+armstrongl | 1901 | Louis Armstrong is born | Louis Armstrong
+seuss | 1904 | Dr. Seuss is born | Dr. Seuss
+khepburn | 1907 | Katharine Hepburn is born | Katharine Hepburn
+frida | 1907 | Frida Kahlo is born | Frida Kahlo
+reagan | 1911 | Ronald Reagan is born | Ronald Reagan
+lucilleball | 1911 | Lucille Ball is born | Lucille Ball
+juliachild | 1912 | Julia Child is born | Julia Child
+rosap | 1913 | Rosa Parks is born | Rosa Parks
+nixon | 1913 | Richard Nixon is born | Richard Nixon
+sinatra | 1915 | Frank Sinatra is born | Frank Sinatra
+jfk | 1917 | John F. Kennedy is born | John F. Kennedy
+mandela | 1918 | Nelson Mandela is born | Nelson Mandela
+johnpaul | 1920 | Pope John Paul II is born | Pope John Paul II
 bettywhite | 1922 | Betty White is born | Betty White
+stanlee | 1922 | Stan Lee is born | Stan Lee
+bush41 | 1924 | George H. W. Bush is born | George H. W. Bush
+carter | 1924 | Jimmy Carter is born | Jimmy Carter
+dickvandyke-faces | 1925 | Dick Van Dyke is born | Dick Van Dyke
 queen | 1926 | Queen Elizabeth II is born | Elizabeth II
+marilyn | 1926 | Marilyn Monroe is born | Marilyn Monroe
+attenborough | 1926 | David Attenborough is born | David Attenborough
+mrrogers | 1928 | Mr. Rogers is born | Fred Rogers
 mlk | 1929 | Martin Luther King Jr. is born | Martin Luther King Jr.
+audrey | 1929 | Audrey Hepburn is born | Audrey Hepburn
+jackieo | 1929 | Jackie Kennedy is born | Jacqueline Kennedy Onassis
+annefrank | 1929 | Anne Frank is born | Anne Frank
+neil | 1930 | Neil Armstrong is born | Neil Armstrong
+eastwood | 1930 | Clint Eastwood is born | Clint Eastwood
+connery | 1930 | Sean Connery is born | Sean Connery
+jamesdean | 1931 | James Dean is born | James Dean
+rbg | 1933 | Ruth Bader Ginsburg is born | Ruth Bader Ginsburg
+goodall | 1934 | Jane Goodall is born | Jane Goodall
 elvis | 1935 | Elvis Presley is born | Elvis Presley
+julieandrews | 1935 | Julie Andrews is born | Julie Andrews
+popefrancis | 1936 | Pope Francis is born | Pope Francis
+redford | 1936 | Robert Redford is born | Robert Redford
+freemanm | 1937 | Morgan Freeman is born | Morgan Freeman
+tinaturner | 1939 | Tina Turner is born | Tina Turner
+lennon | 1940 | John Lennon is born | John Lennon
+brucelee | 1940 | Bruce Lee is born | Bruce Lee
+trebek | 1940 | Alex Trebek is born | Alex Trebek
 mccartney | 1942 | Paul McCartney is born | Paul McCartney
+aliborn | 1942 | Muhammad Ali is born | Muhammad Ali
+hendrix | 1942 | Jimi Hendrix is born | Jimi Hendrix
+aretha | 1942 | Aretha Franklin is born | Aretha Franklin
+streisand | 1942 | Barbra Streisand is born | Barbra Streisand
+harrisonford | 1942 | Harrison Ford is born | Harrison Ford
+hawking | 1942 | Stephen Hawking is born | Stephen Hawking
+jagger | 1943 | Mick Jagger is born | Mick Jagger
+georgelucas | 1944 | George Lucas is born | George Lucas
+marley | 1945 | Bob Marley is born | Bob Marley
 dolly | 1946 | Dolly Parton is born | Dolly Parton
+cher | 1946 | Cher is born | Cher
+trump | 1946 | Donald Trump is born | Donald Trump
+bush43 | 1946 | George W. Bush is born | George W. Bush
+clintonb | 1946 | Bill Clinton is born | Bill Clinton
+spielberg | 1946 | Steven Spielberg is born | Steven Spielberg
+hillary | 1947 | Hillary Clinton is born | Hillary Clinton
+eltonj | 1947 | Elton John is born | Elton John
+stephenking | 1947 | Stephen King is born | Stephen King
+arnold | 1947 | Arnold Schwarzenegger is born | Arnold Schwarzenegger
+charles3 | 1948 | King Charles III is born | Charles III
+stevienicks | 1948 | Stevie Nicks is born | Stevie Nicks
+streep | 1949 | Meryl Streep is born | Meryl Streep
+springsteen | 1949 | Bruce Springsteen is born | Bruce Springsteen
+billmurray | 1950 | Bill Murray is born | Bill Murray
+robinw | 1951 | Robin Williams is born | Robin Williams
 oprah | 1954 | Oprah Winfrey is born | Oprah Winfrey
-diana | 1961 | Princess Diana is born | Diana, Princess of Wales`,
+stevejobs | 1955 | Steve Jobs is born | Steve Jobs
+billgates | 1955 | Bill Gates is born | Bill Gates
+hanks | 1956 | Tom Hanks is born | Tom Hanks
+madonna | 1958 | Madonna is born | Madonna
+prince | 1958 | Prince is born | Prince (musician)
+mjackson | 1958 | Michael Jackson is born | Michael Jackson
+diana | 1961 | Princess Diana is born | Diana, Princess of Wales
+obama | 1961 | Barack Obama is born | Barack Obama
+eddiemurphy | 1961 | Eddie Murphy is born | Eddie Murphy
+clooney | 1961 | George Clooney is born | George Clooney
+cruise | 1962 | Tom Cruise is born | Tom Cruise
+mjordan | 1963 | Michael Jordan is born | Michael Jordan
+whitney | 1963 | Whitney Houston is born | Whitney Houston
+bradpitt | 1963 | Brad Pitt is born | Brad Pitt
+bullock | 1964 | Sandra Bullock is born | Sandra Bullock
+keanu | 1964 | Keanu Reeves is born | Keanu Reeves
+rowling | 1965 | J. K. Rowling is born | J. K. Rowling
+juliaroberts | 1967 | Julia Roberts is born | Julia Roberts
+cobain | 1967 | Kurt Cobain is born | Kurt Cobain
+willsmith | 1968 | Will Smith is born | Will Smith
+jlo | 1969 | Jennifer Lopez is born | Jennifer Lopez
+aniston | 1969 | Jennifer Aniston is born | Jennifer Aniston
+musk | 1971 | Elon Musk is born | Elon Musk
+shaq | 1972 | Shaquille O'Neal is born | Shaquille O'Neal
+therock | 1972 | Dwayne "The Rock" Johnson is born | Dwayne Johnson
+dicaprio | 1974 | Leonardo DiCaprio is born | Leonardo DiCaprio
+tigerw | 1975 | Tiger Woods is born | Tiger Woods
+jolie | 1975 | Angelina Jolie is born | Angelina Jolie
+reese | 1976 | Reese Witherspoon is born | Reese Witherspoon
+kobeb | 1978 | Kobe Bryant is born | Kobe Bryant
+beyonce | 1981 | Beyoncé is born | Beyoncé
+britney | 1981 | Britney Spears is born | Britney Spears
+serenab | 1981 | Serena Williams is born | Serena Williams
+princewilliam | 1982 | Prince William is born | William, Prince of Wales
+kate | 1982 | Kate Middleton is born | Catherine, Princess of Wales
+princeharry | 1984 | Prince Harry is born | Prince Harry, Duke of Sussex
+lebron | 1984 | LeBron James is born | LeBron James
+gaga | 1986 | Lady Gaga is born | Lady Gaga
+adele | 1988 | Adele is born | Adele
+taylorswift | 1989 | Taylor Swift is born | Taylor Swift
+bieber | 1994 | Justin Bieber is born | Justin Bieber
+bilesb | 1997 | Simone Biles is born | Simone Biles
+eilish | 2001 | Billie Eilish is born | Billie Eilish`,
 };
