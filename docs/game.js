@@ -216,7 +216,23 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     },
   };
 
-  if (saved) { Object.assign(g, { recent: [] }, saved); for (const p of g.players) { p.online = false; p.used ??= []; } }   // pick up a saved game; phones say hello again
+  // A saved game can hold cards that have since left the deck. Swap those out quietly and play on.
+  function mend() {
+    const real = id => byId.has(id), shown = g.phase === 'reveal' ? g.result?.card : null;
+    for (const k of ['deck', 'line', 'recent', 'retired']) g[k] = (g[k] || []).filter(real);
+    if (g.squeeze && !real(g.squeeze.card)) g.squeeze = null;
+    if ((g.card && !real(g.card)) || (shown && !real(shown))) Object.assign(g, { card: null, result: null, clue: null, calls: {}, phase: 'choose' });
+    for (const p of g.players) {
+      const n = (p.hand || []).length; p.hand = (p.hand || []).filter(real); p.fresh = (p.fresh || []).filter(real); p.used = p.used.filter(real);
+      while (p.hand.length < n && g.deck.length) draw(p, false);
+    }
+    if (g.phase === 'lobby' || g.phase === 'over') return;
+    while (g.line.length < 2 && g.deck.length) g.line.push(takeMixed(() => true));
+    g.line.sort((a, b) => year(a) - year(b));
+    if (g.phase === 'reveal' && g.result) g.gap = g.result.at = g.line.indexOf(g.result.card);
+    else g.gap = Math.min(g.gap, g.line.length);
+  }
+  if (saved) { Object.assign(g, { recent: [] }, saved); for (const p of g.players) { p.online = false; p.used ??= []; } mend(); }   // pick up a saved game; phones say hello again
   const samples = shuffle(allCards.map(c => c.id)).slice(0, 9);
   const known = id => { const { id: i, year, title, cat, w, h, colors } = byId.get(id); return { id: i, year, title, cat, w, h, colors }; };
   const secret = id => { const { year, ...rest } = known(id); return rest; };   // the year never leaves the server early

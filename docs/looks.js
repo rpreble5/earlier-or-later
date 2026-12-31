@@ -14,7 +14,7 @@ export const LOOKS = {
   albums: ['#706887', '#2c2645', ['abbeyroad', 'thriller', 'darkside']],
   songs: ['#b04e70', '#45204c', ['dancingqueen', 'hounddog', 'jolene']],
   games: ['#5b63cc', '#25245c', ['mario', 'invaders', 'sims']],
-  events: ['#4474b6', '#23295a', ['moon', 'titanic', 'sthelens']],
+  events: ['#4474b6', '#23295a', ['moon', 'wright', 'woodstock']],
   landmarks: ['#30806a', '#1b3549', ['eiffel', 'sydney', 'goldengate']],
   art: ['#a24cb3', '#401d5b', ['starry', 'wave', 'kiss']],
   sport: ['#667c31', '#2a3440', ['rumble', 'miracle', 'owens']],

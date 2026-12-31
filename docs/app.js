@@ -12,7 +12,7 @@ document.addEventListener('visibilitychange', stayAwake); addEventListener('clic
 async function tvScreen() {
   document.body.className = 'is-tv'; stayAwake();
   const [{ createGame }, { mountTV }, { default: QR }, data] = await Promise.all([import('./game.js'), import('./tv.js'), import('./vendor/qrcode.js'), fetch('cards.json?v=' + (document.documentElement.dataset.v || '')).then(r => r.json())]);
-  const tv = mountTV($('tv')), old = JSON.parse(store.get('game') || 'null'), fresh = old && Date.now() - old.at < 6 * 3600e3 && old.state.players.length && old.state.line.every(id => data.cards.some(c => c.id === id));
+  const tv = mountTV($('tv')), old = JSON.parse(store.get('game') || 'null'), fresh = old && Date.now() - old.at < 6 * 3600e3 && old.state.players.length;
   let code, game, net, extra;
   const show = () => { tv.render({ ...game.tvView(), ...extra }); for (const l of net?.links || []) if (l.pid) l.send(game.phoneView(l.pid)); };
   const save = () => store.set('game', JSON.stringify({ at: Date.now(), code, state: JSON.parse(game.save()) }));

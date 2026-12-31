@@ -161,6 +161,32 @@ test('sleeping phones: turns can be skipped, votes are not waited for, and wakin
   for (let i = 0; i < 4; i++) { assert.notEqual(who(g), p, 'skipped until they return'); lay(g, true); g.do('next', { id: who(g).id }); }
   g.setOnline(p.id, true); assert.ok(!p.away); void y;
 });
+test('a saved game plays on after cards have been taken out of the deck', () => {
+  const phases = new Set();
+  for (let i = 0; i < 240; i++) {
+    const g = fresh(['a', 'b', 'c'], 'short');
+    for (let t = 0; t < i % 9; t++) { const p = who(g); if (!lay(g, rng() < .7) || g.state.phase === 'over') break; if (t % 2 && g.state.phase === 'reveal') g.do('next', { id: p.id }); }
+    if (i % 3 && g.state.phase === 'reveal') g.do('next', { id: who(g).id });
+    if (i % 4 === 1 && g.state.phase === 'choose') g.do('pick', { id: who(g).id, card: who(g).hand[0] });
+    phases.add(g.state.phase);
+    const state = JSON.parse(g.save()), less = deck.filter(c => i % 5 === 4 ? !state.line.includes(c.id) : rng() > .35), left = new Set(less.map(c => c.id));
+    const h = createGame(less, { cats: CATS, buckets: BUCKETS, rng, saved: state }), s = h.state;
+    for (const id of ['a', 'b', 'c']) h.setOnline(id, true);
+    const seen = () => { h.tvView(); for (const p of s.players) h.phoneView(p.id); };
+    seen(); for (const id of [...s.line, ...s.deck, ...s.players.flatMap(p => p.hand), ...(s.card ? [s.card] : [])]) assert.ok(left.has(id));
+    assert.deepEqual(s.players.map(p => p.score), g.state.players.map(p => p.score), 'scores are kept'); assert.ok(inOrder(h));
+    for (let n = 0; n < 60 && s.phase !== 'over'; n++) {
+      const p = who(h);
+      if (s.phase === 'choose') { assert.ok(p.hand.length); h.do('pick', { id: p.id, card: p.hand[0] }); }
+      else if (s.phase === 'place') h.do('place', { id: p.id });
+      else if (s.phase === 'reveal') h.do('next', { id: p.id });
+      else for (const o of others(h)) h.do('call', { id: o.id, says: 'right' });
+      seen();
+    }
+    assert.ok(s.count > 0);
+  }
+  assert.ok(phases.has('choose') && phases.has('place') && phases.has('reveal'), [...phases].join());
+});
 test('300 whole games finish: everyone gets equal turns, the top score wins, awards make sense', () => {
   for (let n = 0; n < 300; n++) {
     const g = fresh(['a', 'b', 'c', 'd'].slice(0, 1 + n % 4), ['short', 'medium', 'long'][n % 3]), turns = {}; let steps = 0;
