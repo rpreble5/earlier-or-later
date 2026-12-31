@@ -7,13 +7,13 @@
 //   album:Title/Artist  -> front cover from MusicBrainz + Cover Art Archive (or album:#id for one exact MusicBrainz release group)
 // After a change here, run:  npm run cards
 export const BUCKETS = [
-  { id: 'stuff', name: 'Stuff we bought', cats: ['cars', 'toys', 'gadgets', 'candy', 'snacks', 'drinks'] },
+  { id: 'stuff', name: 'Stuff we bought', cats: ['cars', 'toys', 'gadgets', 'candy', 'snacks', 'drinks', 'companies'] },
   { id: 'fun', name: 'Entertainment', cats: ['films', 'tv', 'albums', 'songs', 'games'] },
   { id: 'places', name: 'History and places', cats: ['events', 'landmarks', 'art'] },
   { id: 'people', name: 'People', cats: ['sport', 'faces'] },
 ];
 export const CATS = {
-  cars: 'Cars', toys: 'Toys', gadgets: 'Gadgets', candy: 'Candy', snacks: 'Snacks', drinks: 'Drinks', films: 'Movies', tv: 'TV shows',
+  cars: 'Cars', toys: 'Toys', gadgets: 'Gadgets', candy: 'Candy', snacks: 'Snacks', drinks: 'Drinks', companies: 'Companies', films: 'Movies', tv: 'TV shows',
   albums: 'Albums', songs: 'Songs', games: 'Video games', events: 'Big events', landmarks: 'Landmarks', art: 'Art',
   sport: 'Sports', faces: 'Famous births',
 };
@@ -22,8 +22,10 @@ export const NEVER_CROP = ['films', 'tv', 'albums', 'songs', 'games', 'art'];
 
 // Packaging loves to print its founding year. These patches are smoothed over so the picture
 // doesn't give the answer away: [left, top, right, bottom] as fractions, then brush size
-// (or 'corners' / 'down' to paint from the colours at the edge).
+// (or 'corners' / 'down' to paint from the colours at the edge, or a plain '#colour').
 export const HIDE = {
+  guinness: [[0.3889, 0.3854, 0.4178, 0.4110, '#e4b46a'], [0.4444, 0.3880, 0.4611, 0.3956, '#e4b46a'], [0.3967, 0.4110, 0.4244, 0.4353, '#e4b46a'], [0.4500, 0.4149, 0.4644, 0.4213, '#e4b46a'], [0.4556, 0.4213, 0.4733, 0.4302, '#e4b46a'], [0.4056, 0.4315, 0.4322, 0.4545, '#e4b46a'], [0.4489, 0.4315, 0.4656, 0.4379, '#e4b46a'], [0.4511, 0.4392, 0.4689, 0.4469, '#e4b46a'], [0.4167, 0.4558, 0.4389, 0.4789, '#e4b46a'], [0.4633, 0.4571, 0.4867, 0.4699, '#e4b46a'], [0.4100, 0.4661, 0.4189, 0.4776, '#e4b46a'], [0.4111, 0.4891, 0.4467, 0.5109, '#e4b46a'], [0.4189, 0.5096, 0.4578, 0.5378, '#e4b46a'], [0.4278, 0.5416, 0.4678, 0.5762, '#e4b46a'], [0.4378, 0.5749, 0.4767, 0.6069, '#e4b46a']],
+  heinz: [[0.302, 0.68, 0.7, 0.79, 'corners']],
   durerhare: [[0.536, 0.853, 0.612, 0.881, 'corners']],
   declaration: [[0.598, 0.016, 0.83, 0.056, 'corners']],
   winterg1: [[0.205, 0.934, 0.805, 0.955, 'corners']],
@@ -77,7 +79,7 @@ export const PLAIN = ['dietcoke', 'dietpepsi'];
 // Pale boxes that the white-background check would mistake for empty space.
 export const AS_IS = ['crystalpepsi'];
 // Things that look best cut out and stood on a tinted tile.
-export const OBJECTS = ['toys', 'gadgets', 'candy', 'snacks', 'drinks'];
+export const OBJECTS = ['toys', 'gadgets', 'candy', 'snacks', 'drinks', 'companies'];
 
 export const DECK = {
   cars: `
@@ -601,6 +603,175 @@ whiteclaw | 2016 | White Claw | pic:https://www.whiteclaw.com/wp-content/uploads
 bubly | 2018 | Bubly | pic:https://www.kroger.com/product/images/xlarge/front/0001200017127
 liquiddeath | 2019 | Liquid Death | pic:https://www.kroger.com/product/images/xlarge/front/0086000002390
 prime | 2022 | Prime Hydration | pic:https://cdn.shopify.com/s/files/1/0609/9356/9009/files/PRIME_hydration_1serve_16.9oz_US_CollectorSeries_00000.png?v=1748550723`,
+  companies: `
+twinings | 1706 | Twinings is founded | file:Twinings Tea logo.png
+guinness | 1759 | Guinness is founded | file:Guinness logo dark text.svg
+colgate | 1806 | Colgate is founded | file:Colgate-Palmolive (2025).svg
+pg | 1837 | Procter & Gamble is founded | file:Procter & Gamble logo.svg
+tiffany | 1837 | Tiffany & Co. is founded | file:Tiffany & Co. 2024 logo.svg
+deere | 1837 | John Deere is founded | file:John Deere Logo – Flat 2 Color.svg
+hermes | 1837 | Hermès is founded | file:Hermès.svg
+pfizer | 1849 | Pfizer is founded | file:Pfizer (2021).svg
+amex | 1850 | American Express is founded | file:American Express logo (2018).svg
+singer | 1851 | Singer is founded | file:Singer 2007Trans.jpg
+nytimes | 1851 | The New York Times is founded | file:NewYorkTimes.svg
+westernunion | 1851 | Western Union is founded | file:Western Union current logo.svg
+wellsfargo | 1852 | Wells Fargo is founded | file:Wells Fargo Logo (2020).svg
+levis | 1853 | Levi's is founded | file:Levi's logo.svg
+steinway | 1853 | Steinway & Sons is founded | file:Steinway & Sons concert grand piano, model D-274, manufactured at Steinway's factory in Hamburg, Germany.png
+lv | 1854 | Louis Vuitton is founded | file:Louis Vuitton logo and wordmark.svg
+burberry | 1856 | Burberry is founded | file:Logo Burberry 03.svg
+macys | 1858 | Macy's is founded | file:Macy's Logo 2019.png
+nokiaco | 1865 | Nokia is founded | file:Nokia 2023.svg
+nestle | 1866 | Nestlé is founded | file:Nestlé.svg
+sherwin | 1866 | Sherwin-Williams is founded | file:Sherwin Williams.svg
+heinz | 1869 | Heinz is founded | file:H. J. Heinz Company - Logo.svg
+kroger | 1883 | Kroger is founded | file:Kroger logo (1961-2019).svg
+jnj | 1886 | Johnson & Johnson is founded | file:JNJ_Logo_New.svg
+avon | 1886 | Avon is founded | file:Avon 2026.svg
+yamaha | 1887 | Yamaha is founded | file:Yamaha logo.svg
+nintendoco | 1889 | Nintendo is founded | file:Nintendo.svg
+michelin | 1889 | Michelin is founded | file:Michelin (2017).svg
+philips | 1891 | Philips is founded | file:Philips shield (2013).svg
+ge | 1892 | General Electric is founded | file:General Electric logo.svg
+searsco | 1892 | Sears is founded | file:Sears logo (2020).svg
+hersheyco | 1894 | Hershey is founded | file:HersheyCo.svg
+goodyear | 1898 | Goodyear is founded | file:Goodyear Logo 2025.svg
+gillette | 1901 | Gillette is founded | file:Gillette.svg
+walgreens | 1901 | Walgreens is founded | file:Walgreens 2020 primary logo.svg
+nordstrom | 1901 | Nordstrom is founded | file:Nordstrom Logo 2019.svg
+jcpenney | 1902 | JCPenney is founded | file:JCPenney logo (2019).svg
+threem | 1902 | 3M is founded | file:3M wordmark.svg
+cadillacco | 1902 | Cadillac is founded | file:Cadillac logo BW.svg
+fordco | 1903 | Ford is founded | file:Ford logo flat.svg
+harley | 1903 | Harley-Davidson is founded | file:Harley Davidson orange logo.svg
+rolex | 1905 | Rolex is founded | file:Logo da Rolex.png
+kelloggs | 1906 | Kellogg's is founded | file:Kellogg's-Logo.svg
+upsco | 1907 | UPS is founded | file:United Parcel Service logo 2014.svg
+shell | 1907 | Shell is founded | file:Shell logo.svg
+gm | 1908 | General Motors is founded | file:General motors logo with wordmark.svg
+converse | 1908 | Converse is founded | file:Converse logo.svg
+loreal | 1909 | L'Oréal is founded | file:L'Oréal logo.svg
+hallmark | 1910 | Hallmark is founded | file:Hallmark logo.svg
+chanelco | 1910 | Chanel is founded | file:Chanel logo interlocking cs.svg
+blackdecker | 1910 | Black & Decker is founded | file:Black+Decker Logo.svg
+chevrolet | 1911 | Chevrolet is founded | file:Chevrolet_(logo).svg
+ibm | 1911 | IBM is founded | file:IBM logo.svg
+llbean | 1912 | L.L.Bean is founded | file:L.L.Bean wordmark.svg
+paramount | 1912 | Paramount Pictures is founded | file:Paramount Pictures Corporation logo.svg
+universal | 1912 | Universal Pictures is founded | file:Universal Pictures 2021 (Blue).svg
+prada-co | 1913 | Prada is founded | file:Prada-Logo.svg
+greyhound | 1914 | Greyhound is founded | file:Greyhound UK logo.png
+bmw | 1916 | BMW is founded | file:BMW logo (gray).svg
+boeing | 1916 | Boeing is founded | file:Boeing full logo.svg
+nikon | 1917 | Nikon is founded | file:Nikon Logo.svg
+panasonic | 1918 | Panasonic is founded | file:Panasonic Group logo.svg
+hilton | 1919 | Hilton is founded | file:HiltonHotelsLogo.svg
+qantas | 1920 | Qantas is founded | file:Qantas Airways logo 2016.svg
+gucci | 1921 | Gucci is founded | file:Gucci logo.svg
+radioshack | 1921 | RadioShack is founded | file:RadioShack logo.svg
+lowes | 1921 | Lowe's is founded | file:Lowes Companies Logo.svg
+statefarm | 1922 | State Farm is founded | file:State Farm logo.svg
+disneyco | 1923 | Disney is founded | file:The Walt Disney company logo.svg
+warner | 1923 | Warner Bros. is founded | file:Warner Bros. Discovery (symbol).svg
+hasbro | 1923 | Hasbro is founded | file:Hasbro logo.svg
+mgm | 1924 | MGM is founded | file:MGM full print logo with Amazon byline.svg
+caterpillar | 1925 | Caterpillar is founded | file:Caterpillar logo.svg
+nbc | 1926 | NBC goes on the air | file:NBC logo 2022 (vertical).svg
+mercedes | 1926 | Mercedes-Benz is founded | file:Mercedes-Benz Star (1969-1986, 2025-).svg
+cbs | 1927 | CBS goes on the air | file:CBS logo (2020).svg
+seveneleven | 1927 | 7-Eleven is founded | file:7-Eleven_logo_2021.svg
+panam | 1927 | Pan Am is founded | file:Pan Am Logo.svg
+volvo | 1927 | Volvo is founded | file:Volvo-Iron-Mark-Black.svg
+motorola | 1928 | Motorola is founded | file:Motorola-Logo.svg
+publix | 1930 | Publix is founded | file:PublixLogo.svg
+fisherprice | 1930 | Fisher-Price is founded | file:Fisher-Price 2019.svg
+allstate | 1931 | Allstate is founded | file:Allstate logo.svg
+porsche | 1931 | Porsche is founded | file:Newporschecrest.jpg
+legoco | 1932 | Lego is founded | file:LEGO logo.svg
+geico | 1936 | GEICO is founded | file:Geico logo.svg
+toyota | 1937 | Toyota is founded | file:Registered trademark img 06.png
+vwco | 1937 | Volkswagen is founded | file:Volkswagen logo 2019.svg
+canon | 1937 | Canon is founded | file:Canon wordmark.svg
+samsung | 1938 | Samsung is founded | file:Samsung old logo before year 2015.svg
+marvel | 1939 | Marvel Comics is founded | file:Marvel Comics 2024 logo.svg
+hp | 1939 | Hewlett-Packard is founded | file:HP logo 2025.svg
+dollargeneral | 1939 | Dollar General is founded | file:Dollar General logo.svg
+ikea | 1943 | IKEA is founded | file:Ikea logo.svg
+mattel | 1945 | Mattel is founded | file:Mattel (2019).svg
+uhaul | 1945 | U-Haul is founded | file:U-Haul logo.svg
+sonyco | 1946 | Sony is founded | file:Sony logo.svg
+dior | 1946 | Dior is founded | file:Dior Logo.svg
+tupperware | 1946 | Tupperware goes on sale | file:Tupperware Brands Corporation logo.svg
+fender | 1946 | Fender is founded | file:Fender guitars logo.svg
+hm | 1947 | H&M is founded | file:H&M-Logo.svg
+puma | 1948 | Puma is founded | file:Puma complete logo.svg
+honda | 1948 | Honda is founded | file:Honda.svg
+adidas | 1949 | Adidas gets its name | file:Adidas 2022 logo.svg
+holidayinn | 1952 | Holiday Inn is founded | file:Holiday_Inn_by_IHG_logo.svg
+subaruco | 1953 | Subaru is founded | file:Subaru logo (transparent).svg
+visa | 1958 | Visa cards begin, as BankAmericard | file:Visa Inc. logo (2021–present).svg
+reebok | 1958 | Reebok is founded | file:Reebok red logo.svg
+walmart | 1962 | The first Walmart opens | file:Walmart logo (2025).svg
+targetco | 1962 | The first Target opens | file:Target (2018).svg
+kmart | 1962 | The first Kmart opens | file:Kmart logo.svg
+lamborghini | 1963 | Lamborghini is founded | file:Lamborghini Logo.svg
+cvs | 1963 | CVS is founded | file:CVS_Logo_2016.svg
+mastercard | 1966 | Mastercard is founded | file:Mastercard 2019 logo.svg
+vans | 1966 | Vans is founded | file:Vans (brand) logo.svg
+northface | 1966 | The North Face is founded | file:TheNorthFace logo.svg
+southwest | 1967 | Southwest Airlines is founded | file:Southwest Airlines logo 2014.svg
+ralphlauren | 1967 | Ralph Lauren is founded | file:Ralph Lauren logo.svg
+intel | 1968 | Intel is founded | file:Intel logo 2023.svg
+gap | 1969 | Gap is founded | file:GAP Logo.svg
+virgin-co | 1970 | Virgin is founded | file:Virgin-logo.svg
+amtrak | 1971 | Amtrak starts running | file:Amtrak logo.svg
+fedex | 1971 | FedEx is founded | file:FedEx Wordmark.svg
+nike | 1971 | Nike gets its name | file:Nike logo 1978.svg
+atarico | 1972 | Atari is founded | file:Atari logo alt.svg
+hbo | 1972 | HBO goes on the air | file:HBO logo.svg
+hobbylobby | 1972 | Hobby Lobby is founded | file:Hobby Lobby logo.svg
+carnival | 1972 | Carnival Cruise Line is founded | file:Carnival Cruise Line Logo.svg
+patagonia | 1973 | Patagonia is founded | file:Patagonia (Unternehmen) logo.svg
+microsoft | 1975 | Microsoft is founded | file:Microsoft logo (2012).svg
+zara | 1975 | Zara is founded | file:Zara Logo.svg
+appleco | 1976 | Apple is founded | file:Apple logo black.svg
+victorias | 1977 | Victoria's Secret is founded | file:Victoria’s Secret Logo - Wordmark.png
+homedepot | 1978 | The Home Depot is founded | file:The Home Depot logo.svg
+cnn | 1980 | CNN goes on the air | file:CNN Logo (2014).svg
+wholefoods | 1980 | Whole Foods is founded | file:Whole Foods Market 201x logo.svg
+adobe | 1982 | Adobe is founded | file:Adobe Corporate logo.svg
+ea | 1982 | Electronic Arts is founded | file:Electronic Arts Logo Blue.svg
+costco | 1983 | The first Costco opens | file:Costco Wholesale logo 2010-10-26.svg
+dell | 1984 | Dell is founded | file:Dell logo 2016.svg
+uniqlo | 1984 | The first Uniqlo opens | file:UNIQLO logo.svg
+burtsbees | 1984 | Burt's Bees is founded | file:Burts-bees-logo.svg
+blockbuster | 1985 | Blockbuster Video is founded | file:Blockbuster logo.svg
+staples | 1986 | Staples is founded | file:Staples 2019.svg
+pixar | 1986 | Pixar is founded | file:Pixar logo.svg
+qvc | 1986 | QVC is founded | file:QVC.svg
+bathbody | 1990 | Bath & Body Works is founded | file:Bath & Body Works logo.svg
+nvidia | 1993 | Nvidia is founded | file:NVIDIA logo.svg
+amazon | 1994 | Amazon is founded | file:Amazon 2024.svg
+oldnavy | 1994 | Old Navy is founded | file:Old Navy Logo.svg
+ebay | 1995 | eBay is founded | file:EBay logo.svg
+underarmour | 1996 | Under Armour is founded | file:Under armour logo.svg
+netflix | 1997 | Netflix is founded | file:Netflix 2015 logo.svg
+google | 1998 | Google is founded | file:Google 2026 logo.svg
+paypal | 1998 | PayPal is founded | file:PayPal 2024 (Alt).svg
+lululemon | 1998 | Lululemon is founded | file:Lululemon Athletica logo.svg
+spanx | 2000 | Spanx is founded | file:Spanx logo.png
+crocs | 2002 | Crocs is founded | file:Crocs wordmark.svg
+spacex | 2002 | SpaceX is founded | file:SpaceX logo black.svg
+tesla-co | 2003 | Tesla is founded | file:Tesla Motors.svg
+facebook | 2004 | Facebook launches | file:2023 Facebook icon.svg
+spotify | 2006 | Spotify is founded | file:2024 Spotify Logo.svg
+yeti | 2006 | Yeti is founded | file:YETI Holdings logo.svg
+airbnb | 2008 | Airbnb is founded | file:Airbnb Logo Bélo.svg
+uber | 2009 | Uber is founded | file:Uber logo 2018.svg
+zoom | 2011 | Zoom is founded | file:Zoom Logo 2022.svg
+peloton | 2012 | Peloton is founded | file:Peloton (Unternehmen) logo.svg
+openai | 2015 | OpenAI is founded | file:OpenAI Blossom and wordmark combination 2025.svg`,
   films: `
 snowwhite | 1937 | Snow White | Snow White and the Seven Dwarfs (1937 film)
 oz | 1939 | The Wizard of Oz | The Wizard of Oz

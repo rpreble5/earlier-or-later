@@ -1395,6 +1395,91 @@
   "by": "Prime",
   "page": "https://drinkprime.com/"
  },
+ "guinness": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Guinness logo dark text.svg"
+ },
+ "deere": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "John Deere Logo – Flat 2 Color.svg"
+ },
+ "hermes": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Hermès.svg"
+ },
+ "nestle": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Nestlé.svg"
+ },
+ "michelin": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Michelin (2017).svg"
+ },
+ "goodyear": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Goodyear Logo 2025.svg"
+ },
+ "cadillacco": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Cadillac logo BW.svg"
+ },
+ "shell": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Shell logo.svg"
+ },
+ "chanelco": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Chanel logo interlocking cs.svg"
+ },
+ "chevrolet": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Chevrolet (logo).svg"
+ },
+ "greyhound": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Greyhound UK logo.png"
+ },
+ "qantas": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Qantas Airways logo 2016.svg"
+ },
+ "mgm": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "MGM full print logo with Amazon byline.svg"
+ },
+ "allstate": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Allstate logo.svg"
+ },
+ "puma": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Puma complete logo.svg"
+ },
+ "lamborghini": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Lamborghini Logo.svg"
+ },
+ "carnival": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Carnival Cruise Line Logo.svg"
+ },
  "bambi": {
   "kind": "not free",
   "why": "Wikipedia fair use",
@@ -4905,6 +4990,731 @@
   "by": "Bryan Allison",
   "restr": "personality",
   "page": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_wins_8th_gold_medal.jpg"
+ },
+ "shaunwhite": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "U.S. Mission Korea",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaun_White_27913015_(cropped).jpg"
+ },
+ "zidane": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "David Ruddell modified by SuperManu",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinedine_zidane_wcf_2006-edit.jpg"
+ },
+ "kobe81": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Steve Lipofsky Basketballphoto.com",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lipofsky_Kobe_(high_quality).jpg"
+ },
+ "redsox": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Erik Drost",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:World_Series_Trophy_(48266104832).jpg"
+ },
+ "brady1": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Jeffrey Beall",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Brady_2011.JPG"
+ },
+ "freeman": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Ian @ ThePaperboy.com",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathy_Freeman_2000_olympics.jpg"
+ },
+ "serena99": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "TwoWings",
+  "restr": "personality",
+  "page": "https://commons.wikimedia.org/wiki/File:SWilliams-SYD-1.jpg"
+ },
+ "chastain": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Curt Gibbs",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Brandi_Chastain.jpg"
+ },
+ "homerchase": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Jon Gudorf Photography",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_McGwire_follow-thru_Piazza_catching-53.jpg"
+ },
+ "tiger": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Tim Hipps, U.S. Army Family and Morale, Welfare and Recreation Command (FMWRC) Public Affa",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:TigerWoods1997.jpg"
+ },
+ "jordan": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Carmine Galasso of North Jersey Media Group; published by The Record",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_-_1984_(1).jpg"
+ },
+ "ripken": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "Original uploader was Rdikeman at en.wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cal_Ripken_Jr._in_1993.jpg"
+ },
+ "kerrigan": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nancy_Kerrigan_1995.jpg"
+ },
+ "dreamteam": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Ken Hackman, U.S. Air Force",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dream_Team_at_the_1992_Summer_Olympics.JPEG"
+ },
+ "magic91": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "[copyright held by Steve Lipofsky]",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_Steve_Lipofsky.jpg"
+ },
+ "lemond": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Benjamin Werner",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:GregLeMond.1989_Tour_de_France_st_21.TT-crop_(2).jpg"
+ },
+ "gretzky": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gretzky1988.png"
+ },
+ "flojo": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "All the photographs are in the public domain and may be credited \"Courtesy Ronald Reagan L",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg"
+ },
+ "tyson": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Bill Apter",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_in_1987_cropped.jpg"
+ },
+ "handofgod": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg"
+ },
+ "nicklaus": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Panini",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jack_Nicklaus_en_1973.jpg"
+ },
+ "bears": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Jeno's",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_12_-_Walter_Payton.jpg"
+ },
+ "rose": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pete_Rose_(cropped).jpg"
+ },
+ "carllewis": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "University of Houston",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lewis_as_a_University_of_Houston_athlete.jpg"
+ },
+ "retton": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "Tony Barnard, Los Angeles Times",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Lou_Retton_doing_a_beam_routine.jpg"
+ },
+ "catch49": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Jeno's",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_28_-_Roger_Craig_(Joe_Montana_crop).jpg"
+ },
+ "fernando": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "Tony Barnard, Los Angeles Times",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fernando_Valenzuela_in_wind_up_for_pitch_(cropped).jpg"
+ },
+ "borg": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0 nl",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "by": "Rob Croes / Anefo",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Borg_(1979)_cropped.jpg"
+ },
+ "heiden": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Koen Suyk / Anefo",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Eric_Heiden_(Verenigde_Staten)_bij_de_start_van_zijn_rit_op_de_500_meter,_Bestanddeelnr_930-1361.jpg"
+ },
+ "miracle": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Henry Zbyszynski",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:USA_-_Soviet_Union_1980_match.jpg"
+ },
+ "espn": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "ESPN, LLC",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg"
+ },
+ "reggie": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_-_New_York_Yankees_-_1981.jpg"
+ },
+ "nadia": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown (Comitetul Olimpic si Sportiv Roman)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_Montreal1976c.jpg"
+ },
+ "fisk": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Carlton_Fisk_1976.jpg"
+ },
+ "ashe": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "Unknown -- Photos in the Los Angeles Daily News collection at the UCLA library are from th",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Ashe_in_the_1966_(cropped).jpg"
+ },
+ "thrilla": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ali_vs_frazier_elgrafico.jpg"
+ },
+ "aaron715": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hank_Aaron_1974.jpg"
+ },
+ "rumble": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Ira Rosenberg",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
+ },
+ "billiejean": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_and_Bobby_Riggs_1973.jpg"
+ },
+ "secretariat": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Carl D. Harris",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ron_Turcotte_and_Secretariat_after_winning_the_1973_Preakness_Stakes.jpg"
+ },
+ "fischer": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Bert Verhoeff for Anefo",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg"
+ },
+ "spitz": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Giorgio Lotti (Mondadori Publishers)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Spitz_1972.jpg"
+ },
+ "frazier": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fight_of_the_Century_onsite_poster.jpg"
+ },
+ "orr": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BobbyOrr1970.png"
+ },
+ "pele70": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
+ },
+ "mets69": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "New York Mets",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Seaver_Mets.jpg"
+ },
+ "namath": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "New York Jets",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Namath_1965.jpg"
+ },
+ "fosbury": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dick_Fosbury_1968.jpg"
+ },
+ "beamon": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bob_Beamon_1968.jpg"
+ },
+ "salute68": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Angelo Cozzi (Mondadori Publishers)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Carlos,_Tommie_Smith,_Peter_Norman_1968cr.jpg"
+ },
+ "switzer": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Harry Trask",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kathrine_Switzer,_Boston_Marathon.jpg"
+ },
+ "superbowl": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Jimberg13",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Super_Bowl_I_halftime_rehearsal_(1).jpg"
+ },
+ "england66": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Merv Payne",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_Twin_Towers.jpg"
+ },
+ "koufax": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "publicity still",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandy_Koufax.jpg"
+ },
+ "liston": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Stanley Weston",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sonny_Liston_1962_Portrait.jpg"
+ },
+ "wilt100": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Paul Vathis",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_100_Point_Game_1962_(original).jpg"
+ },
+ "maris": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Roger_Maris_1960.png"
+ },
+ "wilma": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0 nl",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "by": "Lindeboom, Henk / Anefo",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wilma_Rudolph_1960.jpg"
+ },
+ "daytona1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Associated Press Photographer",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1959_Daytona_500_finish.jpg"
+ },
+ "palmer": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "U.S. Coast Guard",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:YN3ArnoldPalmer.jpg"
+ },
+ "billrussell": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg"
+ },
+ "bannister": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown (United Press International)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Roger_Bannister_1953.jpg"
+ },
+ "robinson": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Harry Warnecke / Frank Livia / Robert F. Cranston / William Klein",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg"
+ },
+ "tedwilliams": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ted_Williams_(cropped).jpg"
+ },
+ "dimaggio": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Tom Sande",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Joe_DiMaggio.jpg"
+ },
+ "gehrig": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lou_Gehrig_in_1923_(cropped).jpg"
+ },
+ "joelouis": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Carl Van Vechten",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg"
+ },
+ "seabiscuit": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Seabiscuit Heritage Foundation",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Seabiscuit_workout_with_GW_up.jpg"
+ },
+ "owens": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Acme News Photos",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg"
+ },
+ "masters1": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "pocketwiley",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Masters.jpg"
+ },
+ "worldcup1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Uruguay_goal_v_argentina_1930.jpg"
+ },
+ "ruth60": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Irwin, La Broad, &amp; Pudlin.",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg"
+ },
+ "winterg1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Auguste Matisse",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:1924WOlympicPoster.jpg"
+ },
+ "indy1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Indianapolis Motor Speedway",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1911_Indianapolis_500_program_cover.jpg"
+ },
+ "worldseries1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:WorldSeries1903-640.jpg"
+ },
+ "tour1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Agence de presse Meurisse",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Maurice_Garin_Meurisse_BNF_Gallica.jpg"
+ },
+ "olympics1": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Albert Meyer",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Schuhmann_lotta_atene_1896.jpg"
+ },
+ "spiraljetty": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Sculpture: Robert Smithson 1938-1973Image:Soren.harward at en.wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Spiral-jetty-from-rozel-point.png"
+ },
+ "soupcans": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Brandon Fick",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg"
+ },
+ "boogie": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Piet Mondrian",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg"
+ },
+ "rosie": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "J. Howard Miller",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:We_Can_Do_It!_NARA_535413_-_Restoration_2.jpg"
+ },
+ "freedomwant": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Norman Rockwell",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Freedom_From_Want%22_-_NARA_-_513539.jpg"
+ },
+ "nighthawks": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Edward Hopper",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg"
+ },
+ "migrant": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Dorothea Lange",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
+ },
+ "mondrian": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Piet Mondrian",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg"
+ },
+ "gothic": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Grant Wood",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg"
+ },
+ "fountain": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Marcel Duchamp / Alfred Stieglitz",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg"
+ },
+ "unclesam": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "James Montgomery Flagg / Adam Cuerden",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg"
+ },
+ "matissedance": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Henri Matisse",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg"
+ },
+ "kiss": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Gustav Klimt",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+ },
+ "dogspoker": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Cassius Marcellus Coolidge",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Coolidge_-_Poker_Game_(1894).png"
+ },
+ "scream": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Edvard Munch",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+ },
+ "almond": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Vincent van Gogh",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg"
+ },
+ "starry": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Vincent van Gogh",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+ },
+ "sunflowers": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Vincent van Gogh",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg"
+ },
+ "cafeterrace": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Vincent van Gogh",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg"
+ },
+ "grandejatte": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Georges Seurat",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg"
+ },
+ "madamex": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "John Singer Sargent (American, Florence 1856–1925 London) (1856 - 1925) – Artist Details o",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg"
+ },
+ "foliesbar": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Édouard Manet",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg"
+ },
+ "boatingparty": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Pierre-Auguste Renoir",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
  },
  "parisrain": {
   "kind": "free photo",
@@ -9837,729 +10647,1064 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
  },
- "boatingparty": {
+ "twinings": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Pierre-Auguste Renoir",
+  "by": "Twings Of London",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Twinings_Tea_logo.png"
  },
- "foliesbar": {
+ "colgate": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Édouard Manet",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg"
+  "by": "Colgate-Palmolive",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Colgate-Palmolive_(2025).svg"
  },
- "madamex": {
+ "pg": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "John Singer Sargent (American, Florence 1856–1925 London) (1856 - 1925) – Artist Details o",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg"
+  "by": "Procter &amp; Gamble. The original uploader was KarimKoueider at English Wikipedia.. Later",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Procter_%26_Gamble_logo.svg"
  },
- "grandejatte": {
+ "tiffany": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Georges Seurat",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg"
+  "by": "Tiffany &amp; Co. of New York Limited",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiffany_%26_Co._2024_logo.svg"
  },
- "cafeterrace": {
+ "pfizer": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Vincent van Gogh",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg"
+  "by": "Pfizer, Team",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg"
  },
- "sunflowers": {
+ "amex": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Vincent van Gogh",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg"
+  "by": "Pentagram Studio",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:American_Express_logo_(2018).svg"
  },
- "starry": {
+ "singer": {
+  "kind": "free photo",
+  "lic": "Attribution",
+  "by": "Patrick Soupart - Director of Marketing Singer Europe [2]",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Singer_2007Trans.jpg"
+ },
+ "nytimes": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Vincent van Gogh",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+  "by": "Unknown authorUnknown author",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:NewYorkTimes.svg"
  },
- "almond": {
+ "westernunion": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Vincent van Gogh",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg"
+  "by": "Western Union",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_Union_current_logo.svg"
  },
- "scream": {
+ "wellsfargo": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Edvard Munch",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+  "by": "Wells Fargo",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Logo_(2020).svg"
  },
- "dogspoker": {
+ "levis": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Cassius Marcellus Coolidge",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Coolidge_-_Poker_Game_(1894).png"
+  "by": "Levi Strauss &amp; Co.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Levi%27s_logo.svg"
  },
- "kiss": {
+ "steinway": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Steinway &amp; Sons, 10 Rondenbarg, Hamburg D-22525, Germany, eu.steinway.com.Steinway &am",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_concert_grand_piano,_model_D-274,_manufactured_at_Steinway%27s_factory_in_Hamburg,_Germany.png"
+ },
+ "lv": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Gustav Klimt",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+  "by": "Louis Vuitton",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_logo_and_wordmark.svg"
  },
- "matissedance": {
+ "burberry": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Henri Matisse",
+  "by": "Burberry Group Plc.",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_Burberry_03.svg"
  },
- "unclesam": {
+ "macys": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "James Montgomery Flagg / Adam Cuerden",
+  "by": "Macys, Inc.",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Macy%27s_Logo_2019.png"
  },
- "fountain": {
+ "nokiaco": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Marcel Duchamp / Alfred Stieglitz",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg"
+  "by": "Lippincott Studio, per source",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokia_2023.svg"
  },
- "gothic": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Grant Wood",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg"
- },
- "mondrian": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Piet Mondrian",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg"
- },
- "migrant": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Dorothea Lange",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
- },
- "nighthawks": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Edward Hopper",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg"
- },
- "freedomwant": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Norman Rockwell",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:%22Freedom_From_Want%22_-_NARA_-_513539.jpg"
- },
- "rosie": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "J. Howard Miller",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:We_Can_Do_It!_NARA_535413_-_Restoration_2.jpg"
- },
- "boogie": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Piet Mondrian",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg"
- },
- "soupcans": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Brandon Fick",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg"
- },
- "spiraljetty": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Sculpture: Robert Smithson 1938-1973Image:Soren.harward at en.wikipedia",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Spiral-jetty-from-rozel-point.png"
- },
- "olympics1": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Albert Meyer",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Schuhmann_lotta_atene_1896.jpg"
- },
- "tour1": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Agence de presse Meurisse",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Maurice_Garin_Meurisse_BNF_Gallica.jpg"
- },
- "worldseries1": {
+ "sherwin": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:WorldSeries1903-640.jpg"
- },
- "indy1": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Indianapolis Motor Speedway",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:1911_Indianapolis_500_program_cover.jpg"
- },
- "winterg1": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Auguste Matisse",
   "restr": "trademarked",
-  "page": "https://commons.wikimedia.org/wiki/File:1924WOlympicPoster.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Sherwin_Williams.svg"
  },
- "ruth60": {
+ "heinz": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Irwin, La Broad, &amp; Pudlin.",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg"
+  "by": "Heinz",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:H._J._Heinz_Company_-_Logo.svg"
  },
- "worldcup1": {
+ "kroger": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Kroger",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Kroger_logo_(1961-2019).svg"
+ },
+ "jnj": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Johnson &amp; Johnson Services, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg"
+ },
+ "avon": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Avon Products, Inc",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Avon_2026.svg"
+ },
+ "yamaha": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Yamaha",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Yamaha_logo.svg"
+ },
+ "nintendoco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Nintendo",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nintendo.svg"
+ },
+ "philips": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Koninklijke Philips N.V.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Philips_shield_(2013).svg"
+ },
+ "ge": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "General Electric Company",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:General_Electric_logo.svg"
+ },
+ "searsco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Sears",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Sears_logo_(2020).svg"
+ },
+ "hersheyco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "The Hershey Company",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:HersheyCo.svg"
+ },
+ "gillette": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Procter &amp; Gamble",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Gillette.svg"
+ },
+ "walgreens": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Walgreens",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_primary_logo.svg"
+ },
+ "nordstrom": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Nordstrom, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nordstrom_Logo_2019.svg"
+ },
+ "jcpenney": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "JCPenney",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:JCPenney_logo_(2019).svg"
+ },
+ "threem": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Stephen Dunne of Siegel &amp; Gale",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:3M_wordmark.svg"
+ },
+ "fordco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Ford Motor Company",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_logo_flat.svg"
+ },
+ "harley": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Uruguay_goal_v_argentina_1930.jpg"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_orange_logo.svg"
  },
- "masters1": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "pocketwiley",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Masters.jpg"
- },
- "owens": {
+ "rolex": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Acme News Photos",
+  "by": "Hans Wilsdorf",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_da_Rolex.png"
  },
- "seabiscuit": {
+ "kelloggs": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Seabiscuit Heritage Foundation",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Seabiscuit_workout_with_GW_up.jpg"
+  "by": "Interbrand",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Kellogg%27s-Logo.svg"
  },
- "joelouis": {
+ "upsco": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Carl Van Vechten",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg"
+  "by": "United Parcel Service (UPS)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Parcel_Service_logo_2014.svg"
  },
- "gehrig": {
+ "gm": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "General Motors",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:General_motors_logo_with_wordmark.svg"
+ },
+ "converse": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Converse?; Bernardo Pereira; Quibik",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg"
+ },
+ "loreal": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "L'Oréal",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:L%27Or%C3%A9al_logo.svg"
+ },
+ "hallmark": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Hallmark Cards; crown designed by Andrew Szoeke",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Hallmark_logo.svg"
+ },
+ "blackdecker": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Black+Decker",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Black%2BDecker_Logo.svg"
+ },
+ "ibm": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Paul Rand",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg"
+ },
+ "llbean": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "L.L. Bean, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:L.L.Bean_wordmark.svg"
+ },
+ "paramount": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "™/®Paramount Global",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Paramount_Pictures_Corporation_logo.svg"
+ },
+ "universal": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Universal Studios",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Universal_Pictures_2021_(Blue).svg"
+ },
+ "prada-co": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Prada S.p.A.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Prada-Logo.svg"
+ },
+ "bmw": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "BMW",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_logo_(gray).svg"
+ },
+ "boeing": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Boeing, Richard Burch Eiber",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg"
+ },
+ "nikon": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Nikon Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nikon_Logo.svg"
+ },
+ "panasonic": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Panasonic Holdings Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Panasonic_Group_logo.svg"
+ },
+ "hilton": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Hilton Hotels &amp; Resorts",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:HiltonHotelsLogo.svg"
+ },
+ "gucci": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Gucci in 1960s",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Gucci_logo.svg"
+ },
+ "radioshack": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "UnknownUnknown (probably an employee working for the corporation)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:RadioShack_logo.svg"
+ },
+ "lowes": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Lowe's",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Lowes_Companies_Logo.svg"
+ },
+ "statefarm": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Chermayeff &amp; Geismar Studio for State Farm",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:State_Farm_logo.svg"
+ },
+ "disneyco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Disney Enterprises, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Walt_Disney_company_logo.svg"
+ },
+ "warner": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Warner Bros. Entertainment (Warner Bros. Discovery)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Warner_Bros._Discovery_(symbol).svg"
+ },
+ "hasbro": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Hasbro",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Hasbro_logo.svg"
+ },
+ "caterpillar": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Caterpillar Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg"
+ },
+ "nbc": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "™/®NBCUniversal Media, LLC",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:NBC_logo_2022_(vertical).svg"
+ },
+ "mercedes": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Mercedes-Benz",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_(1969-1986,_2025-).svg"
+ },
+ "cbs": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "CBS Broadcasting Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:CBS_logo_(2020).svg"
+ },
+ "seveneleven": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Seven &amp; I Holdings",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:7-Eleven_logo_2021.svg"
+ },
+ "panam": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Pan Am Systems",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Pan_Am_Logo.svg"
+ },
+ "volvo": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Volvo Group",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Volvo-Iron-Mark-Black.svg"
+ },
+ "motorola": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Lou_Gehrig_in_1923_(cropped).jpg"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Motorola-Logo.svg"
  },
- "dimaggio": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Tom Sande",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Joe_DiMaggio.jpg"
- },
- "tedwilliams": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Ted_Williams_(cropped).jpg"
- },
- "robinson": {
-  "kind": "free photo",
-  "lic": "CC0",
-  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "Harry Warnecke / Frank Livia / Robert F. Cranston / William Klein",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg"
- },
- "bannister": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown (United Press International)",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Roger_Bannister_1953.jpg"
- },
- "billrussell": {
+ "publix": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:PublixLogo.svg"
  },
- "palmer": {
+ "fisherprice": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "U.S. Coast Guard",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:YN3ArnoldPalmer.jpg"
+  "by": "Mattel",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Fisher-Price_2019.svg"
  },
- "daytona1": {
+ "porsche": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Associated Press Photographer",
+  "by": "Martin M.B.",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:1959_Daytona_500_finish.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Newporschecrest.jpg"
  },
- "wilma": {
+ "legoco": {
   "kind": "free photo",
-  "lic": "CC BY-SA 3.0 nl",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
-  "by": "Lindeboom, Henk / Anefo",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Wilma_Rudolph_1960.jpg"
+  "lic": "Public domain",
+  "by": "The Lego Group",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:LEGO_logo.svg"
  },
- "maris": {
+ "geico": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "GEICO.png: Dream out loud. The original uploader was Dream out loud at English Wikipedia. ",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Geico_logo.svg"
+ },
+ "toyota": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "TOYOTA MOTOR CORPORATION.（トヨタ自動車株式会社）",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Registered_trademark_img_06.png"
+ },
+ "vwco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Volkswagen",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg"
+ },
+ "canon": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Canon_wordmark.svg"
+ },
+ "samsung": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Samsung",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_old_logo_before_year_2015.svg"
+ },
+ "marvel": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Marvel (vectorized by Deltaspace42)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Marvel_Comics_2024_logo.svg"
+ },
+ "hp": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "HP Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:HP_logo_2025.svg"
+ },
+ "dollargeneral": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Dollar General",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General_logo.svg"
+ },
+ "ikea": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IKEA International Group",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Ikea_logo.svg"
+ },
+ "mattel": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Mattel, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Mattel_(2019).svg"
+ },
+ "uhaul": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "All-free-download.com",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:U-Haul_logo.svg"
+ },
+ "sonyco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Yasuo Kuroki, Sony",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Sony_logo.svg"
+ },
+ "dior": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Dior. Converted to SVG by Morn the Gorn",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Dior_Logo.svg"
+ },
+ "tupperware": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Master Scott Hall. Original uploader was Master Scott Hall at en.wikipedia. Later version(",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Tupperware_Brands_Corporation_logo.svg"
+ },
+ "fender": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Roger_Maris_1960.png"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Fender_guitars_logo.svg"
  },
- "wilt100": {
+ "hm": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Paul Vathis",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_100_Point_Game_1962_(original).jpg"
+  "by": "Original: Unknown Vector: Afrank99",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:H%26M-Logo.svg"
  },
- "liston": {
+ "honda": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Stanley Weston",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Sonny_Liston_1962_Portrait.jpg"
+  "by": "Unknown authorUnknown author",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Honda.svg"
  },
- "koufax": {
+ "adidas": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "publicity still",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Sandy_Koufax.jpg"
+  "by": "Adidas",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg"
  },
- "england66": {
+ "holidayinn": {
   "kind": "free photo",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "by": "Merv Payne",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_Twin_Towers.jpg"
+  "lic": "Public domain",
+  "by": "Holiday Inn",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg"
  },
- "superbowl": {
+ "subaruco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Subaru Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Subaru_logo_(transparent).svg"
+ },
+ "visa": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Visa Inc., Nikon1803, Gameposo, and Tokyoship",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_(2021%E2%80%93present).svg"
+ },
+ "reebok": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Reebok",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Reebok_red_logo.svg"
+ },
+ "walmart": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Walmart",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Walmart_logo_(2025).svg"
+ },
+ "targetco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Target Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Target_(2018).svg"
+ },
+ "kmart": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Kmart",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Kmart_logo.svg"
+ },
+ "cvs": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "CVS",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:CVS_Logo_2016.svg"
+ },
+ "mastercard": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Mastercard Incorporated",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg"
+ },
+ "vans": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Blitzkrieg",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Vans_(brand)_logo.svg"
+ },
+ "northface": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg"
+ },
+ "southwest": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Lippincott Studio, NY",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_logo_2014.svg"
+ },
+ "ralphlauren": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Ralph Lauren Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Ralph_Lauren_logo.svg"
+ },
+ "intel": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Intel",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Intel_logo_2023.svg"
+ },
+ "gap": {
   "kind": "free photo",
   "lic": "CC BY-SA 4.0",
   "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "by": "Jimberg13",
+  "by": "Gap Inc.",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Super_Bowl_I_halftime_rehearsal_(1).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:GAP_Logo.svg"
  },
- "switzer": {
+ "virgin-co": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Harry Trask",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Kathrine_Switzer,_Boston_Marathon.jpg"
- },
- "salute68": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Angelo Cozzi (Mondadori Publishers)",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:John_Carlos,_Tommie_Smith,_Peter_Norman_1968cr.jpg"
- },
- "beamon": {
-  "kind": "free photo",
-  "lic": "CC0",
-  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Bob_Beamon_1968.jpg"
- },
- "fosbury": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Dick_Fosbury_1968.jpg"
- },
- "namath": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "New York Jets",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Namath_1965.jpg"
- },
- "mets69": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "New York Mets",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Tom_Seaver_Mets.jpg"
- },
- "pele70": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
- },
- "orr": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:BobbyOrr1970.png"
- },
- "frazier": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Fight_of_the_Century_onsite_poster.jpg"
- },
- "spitz": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Giorgio Lotti (Mondadori Publishers)",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Mark_Spitz_1972.jpg"
- },
- "fischer": {
-  "kind": "free photo",
-  "lic": "CC0",
-  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "Bert Verhoeff for Anefo",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg"
- },
- "secretariat": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Carl D. Harris",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Ron_Turcotte_and_Secretariat_after_winning_the_1973_Preakness_Stakes.jpg"
- },
- "billiejean": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_and_Bobby_Riggs_1973.jpg"
- },
- "rumble": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Ira Rosenberg",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
- },
- "aaron715": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Hank_Aaron_1974.jpg"
- },
- "thrilla": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Ali_vs_frazier_elgrafico.jpg"
- },
- "ashe": {
-  "kind": "free photo",
-  "lic": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0",
-  "by": "Unknown -- Photos in the Los Angeles Daily News collection at the UCLA library are from th",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Ashe_in_the_1966_(cropped).jpg"
- },
- "fisk": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Carlton_Fisk_1976.jpg"
- },
- "nadia": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown (Comitetul Olimpic si Sportiv Roman)",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_Montreal1976c.jpg"
- },
- "reggie": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Reggie_Jackson_-_New_York_Yankees_-_1981.jpg"
- },
- "espn": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "ESPN, LLC",
+  "by": "Virgin Group",
   "restr": "trademarked",
-  "page": "https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg"
+  "page": "https://commons.wikimedia.org/wiki/File:Virgin-logo.svg"
  },
- "miracle": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "Henry Zbyszynski",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:USA_-_Soviet_Union_1980_match.jpg"
- },
- "heiden": {
-  "kind": "free photo",
-  "lic": "CC0",
-  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "Koen Suyk / Anefo",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Eric_Heiden_(Verenigde_Staten)_bij_de_start_van_zijn_rit_op_de_500_meter,_Bestanddeelnr_930-1361.jpg"
- },
- "borg": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0 nl",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
-  "by": "Rob Croes / Anefo",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Borg_(1979)_cropped.jpg"
- },
- "fernando": {
-  "kind": "free photo",
-  "lic": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0",
-  "by": "Tony Barnard, Los Angeles Times",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Fernando_Valenzuela_in_wind_up_for_pitch_(cropped).jpg"
- },
- "catch49": {
+ "amtrak": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Jeno's",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_28_-_Roger_Craig_(Joe_Montana_crop).jpg"
+  "by": "Amtrak",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Amtrak_logo.svg"
  },
- "retton": {
-  "kind": "free photo",
-  "lic": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0",
-  "by": "Tony Barnard, Los Angeles Times",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Mary_Lou_Retton_doing_a_beam_routine.jpg"
- },
- "carllewis": {
+ "fedex": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "University of Houston",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lewis_as_a_University_of_Houston_athlete.jpg"
+  "by": "Logo: FedEx File: The Navigators",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:FedEx_Wordmark.svg"
  },
- "rose": {
+ "nike": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Nike, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nike_logo_1978.svg"
+ },
+ "atarico": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "George Opperman (1935-1985), per source",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Atari_logo_alt.svg"
+ },
+ "hbo": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Gerard Huerta",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:HBO_logo.svg"
+ },
+ "hobbylobby": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Original: Hobby Lobby Vector: Locke Cole",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Hobby_Lobby_logo.svg"
+ },
+ "patagonia": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Pete_Rose_(cropped).jpg"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Patagonia_(Unternehmen)_logo.svg"
  },
- "bears": {
+ "microsoft": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Jeno's",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_12_-_Walter_Payton.jpg"
+  "by": "Microsoft Corporation — Jason Wells",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg"
  },
- "nicklaus": {
+ "zara": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Panini",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Jack_Nicklaus_en_1973.jpg"
+  "by": "Inditex S.A.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Zara_Logo.svg"
  },
- "handofgod": {
+ "appleco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Original: Rob Janoff",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg"
+ },
+ "victorias": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Victoria’s Secret &amp; Co.",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria%E2%80%99s_Secret_Logo_-_Wordmark.png"
+ },
+ "homedepot": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Don Watt [1] The original uploader was Alex43223 at English Wikipedia.18 June 2007 (origin",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_logo.svg"
+ },
+ "cnn": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Cable News Network",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:CNN_Logo_(2014).svg"
+ },
+ "wholefoods": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Market_201x_logo.svg"
  },
- "tyson": {
+ "adobe": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Bill Apter",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_in_1987_cropped.jpg"
+  "by": "Adobe Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Adobe_Corporate_logo.svg"
  },
- "flojo": {
+ "ea": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "All the photographs are in the public domain and may be credited \"Courtesy Ronald Reagan L",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg"
+  "by": "Electronic Arts Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_Logo_Blue.svg"
  },
- "gretzky": {
+ "costco": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Costco Wholesale",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg"
+ },
+ "dell": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Brand Union Studio (NY)[1]",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg"
+ },
+ "uniqlo": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Kashiwa Satō",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:UNIQLO_logo.svg"
+ },
+ "burtsbees": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Clorox, User:Stepshep",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Burts-bees-logo.svg"
+ },
+ "blockbuster": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Blockbuster L.L.C.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Blockbuster_logo.svg"
+ },
+ "staples": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown [1]",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Staples_2019.svg"
+ },
+ "pixar": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Pete Docter (vectorization by Delas)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Pixar_logo.svg"
+ },
+ "qvc": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "QVC Television",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:QVC.svg"
+ },
+ "bathbody": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Bath &amp; Body Works",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Bath_%26_Body_Works_logo.svg"
+ },
+ "nvidia": {
+  "kind": "free photo",
+  "lic": "Apache License 2.0",
+  "url": "http://www.apache.org/licenses/LICENSE-2.0",
+  "by": "Nvidia",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg"
+ },
+ "amazon": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg"
+ },
+ "oldnavy": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Old Navy",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Navy_Logo.svg"
+ },
+ "ebay": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Lippincott Studio/Adrian Frutiger (typeface).",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:EBay_logo.svg"
+ },
+ "underarmour": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown (Vector graphics logo by Kalel2007)",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Under_armour_logo.svg"
+ },
+ "netflix": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "TM/®Netflix Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg"
+ },
+ "google": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Google LLC",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg"
+ },
+ "paypal": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "PayPal",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:PayPal_2024_(Alt).svg"
+ },
+ "lululemon": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Lululemon Athletica. The original uploader was Esrever at English Wikipedia.. Later versio",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg"
+ },
+ "spanx": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Spanx",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Spanx_logo.png"
+ },
+ "crocs": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Crocs, inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Crocs_wordmark.svg"
+ },
+ "spacex": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "SpaceX",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg"
+ },
+ "tesla-co": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Tesla",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg"
+ },
+ "facebook": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Facebook",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Facebook_icon.svg"
+ },
+ "spotify": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Spotify AB, Dinamo Typefaces",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg"
+ },
+ "yeti": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Yeti Holdings, Inc.",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:YETI_Holdings_logo.svg"
+ },
+ "airbnb": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "DesignStudio",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Airbnb_Logo_B%C3%A9lo.svg"
+ },
+ "uber": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Wolff Olins, in collaboration with Uber's Brand Team [1]",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Uber_logo_2018.svg"
+ },
+ "zoom": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Zoom Video Communications",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Zoom_Logo_2022.svg"
+ },
+ "peloton": {
   "kind": "free photo",
   "lic": "Public domain",
   "by": "Unknown authorUnknown author",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Gretzky1988.png"
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Peloton_(Unternehmen)_logo.svg"
  },
- "lemond": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "Benjamin Werner",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:GregLeMond.1989_Tour_de_France_st_21.TT-crop_(2).jpg"
- },
- "magic91": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "by": "[copyright held by Steve Lipofsky]",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_Steve_Lipofsky.jpg"
- },
- "dreamteam": {
+ "openai": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "Ken Hackman, U.S. Air Force",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Dream_Team_at_the_1992_Summer_Olympics.JPEG"
- },
- "kerrigan": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "by": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Nancy_Kerrigan_1995.jpg"
- },
- "ripken": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "by": "Original uploader was Rdikeman at en.wikipedia",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Cal_Ripken_Jr._in_1993.jpg"
- },
- "jordan": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Carmine Galasso of North Jersey Media Group; published by The Record",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_-_1984_(1).jpg"
- },
- "tiger": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "Tim Hipps, U.S. Army Family and Morale, Welfare and Recreation Command (FMWRC) Public Affa",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:TigerWoods1997.jpg"
- },
- "homerchase": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "by": "Jon Gudorf Photography",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Mark_McGwire_follow-thru_Piazza_catching-53.jpg"
- },
- "chastain": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "Curt Gibbs",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Brandi_Chastain.jpg"
- },
- "serena99": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "by": "TwoWings",
-  "restr": "personality",
-  "page": "https://commons.wikimedia.org/wiki/File:SWilliams-SYD-1.jpg"
- },
- "freeman": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "by": "Ian @ ThePaperboy.com",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Cathy_Freeman_2000_olympics.jpg"
- },
- "brady1": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "by": "Jeffrey Beall",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Tom_Brady_2011.JPG"
- },
- "redsox": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "Erik Drost",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:World_Series_Trophy_(48266104832).jpg"
- },
- "kobe81": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "by": "Steve Lipofsky Basketballphoto.com",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Lipofsky_Kobe_(high_quality).jpg"
- },
- "zidane": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "David Ruddell modified by SuperManu",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Zinedine_zidane_wcf_2006-edit.jpg"
- },
- "shaunwhite": {
-  "kind": "free photo",
-  "lic": "Public domain",
-  "by": "U.S. Mission Korea",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Shaun_White_27913015_(cropped).jpg"
+  "by": "OpenAI",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:OpenAI_Blossom_and_wordmark_combination_2025.svg"
  }
 }

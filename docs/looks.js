@@ -8,6 +8,7 @@ export const LOOKS = {
   candy: ['#bb4a8e', '#4d1c52', ['mms', 'kitkat', 'snickers']],
   snacks: ['#936e25', '#472a2e', ['doritos', 'cheerios', 'cupnoodles']],
   drinks: ['#2a7d9c', '#1b2f58', ['tab', 'crystalpepsi', 'snapple']],
+  companies: ['#37784a', '#1c3440', ['ikea', 'appleco', 'legoco']],
   films: ['#7f5dc8', '#321f61', ['jaws', 'bttf', 'jurassic']],
   tv: ['#26807c', '#1a3350', ['friends', 'startrek', 'cheers']],
   albums: ['#706887', '#2c2645', ['abbeyroad', 'thriller', 'darkside']],

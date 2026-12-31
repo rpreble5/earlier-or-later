@@ -241,7 +241,7 @@ await pool(cards, 6, async c => {
       const { width: W, height: H } = await img.metadata(), whole = await img.toBuffer();
       img = sharp(whole).composite(await Promise.all(HIDE[c.id].map(async ([l, t, r, b, brush]) => {
         const box = { left: Math.round(l * W), top: Math.round(t * H), width: Math.round((r - l) * W), height: Math.round((b - t) * H) };
-        const patch = typeof brush === 'number' ? sharp(whole).extract(box).median(brush) : await blend(whole, box, brush);
+        const patch = typeof brush === 'number' ? sharp(whole).extract(box).median(brush) : brush[0] === '#' ? sharp({ create: { width: box.width, height: box.height, channels: 3, background: brush } }) : await blend(whole, box, brush);
         return { input: await patch.png().toBuffer(), left: box.left, top: box.top };
       })));
     }
