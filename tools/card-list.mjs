@@ -2,8 +2,9 @@
 //   a plain name        -> lead picture of that Wikipedia article
 //   file:Name.jpg      -> that exact file on Wikimedia Commons
 //   food:barcode       -> front of the pack from Open Food Facts (food cards show packaging, not food)
+//   pic:https://...     -> the maker's own product photo, or a shop's or museum's studio photo
 //   tv:Show name        -> poster from TVmaze (or tv:#431 for one exact show)
-//   album:Title/Artist  -> front cover from MusicBrainz + Cover Art Archive
+//   album:Title/Artist  -> front cover from MusicBrainz + Cover Art Archive (or album:#id for one exact MusicBrainz release group)
 // After a change here, run:  npm run cards
 export const BUCKETS = [
   { id: 'stuff', name: 'Stuff we bought', cats: ['cars', 'toys', 'gadgets', 'candy', 'snacks', 'drinks'] },
@@ -20,43 +21,259 @@ export const CATS = {
 export const NEVER_CROP = ['films', 'tv', 'albums', 'songs', 'games', 'art'];
 
 // Packaging loves to print its founding year. These patches are smoothed over so the picture
-// doesn't give the answer away: [left, top, right, bottom] as fractions, then brush size.
+// doesn't give the answer away: [left, top, right, bottom] as fractions, then brush size
+// (or 'corners' / 'down' to paint from the colours at the edge).
 export const HIDE = {
-  drpepper: [[.578, .445, .67, .503, 27], [.66, .422, .745, .48, 27]],
-  awroot: [[.19, .28, .275, .47, 15], [.415, .28, .51, .47, 15]],
-  hershey: [[.103, .24, .1365, .425, 21]],
-  gummybear: [[.54, .395, .715, .49, 27]],
+  millerhigh: [[0.43, 0.266, 0.485, 0.29, 'corners'], [0.52, 0.266, 0.578, 0.29, 'corners']],
   cinderella: [[.036, .034, .185, .134, 81]],
-  drumstick: [[.60, .222, .75, .275, 23], [.73, .238, .87, .318, 23]],
-  life: [[.19, .197, .43, .24, 13]],
-  cornflakes: [[.10, .495, .44, .57, 19]],
+  fresca: [[0.365, 0.268, 0.47, 0.315, 25], [0.525, 0.268, 0.63, 0.315, 25]],
+  drpepper: [[0.587, 0.402, 0.634, 0.436, 'corners'], [0.632, 0.393, 0.678, 0.428, 'corners'], [0.676, 0.381, 0.718, 0.418, 'corners']],
+  awroot: [[0.395, 0.733, 0.605, 0.766, 'down']],
+  rccola: [[0.6, 0.468, 0.645, 0.5, 'corners'], [0.64, 0.448, 0.69, 0.485, 'corners'], [0.685, 0.425, 0.735, 0.462, 'corners']],
+  ibc: [[0.42, 0.27, 0.575, 0.303, 17], [0.425, 0.683, 0.57, 0.716, 17]],
+  cheerwine: [[0.375, 0.56, 0.645, 0.599, 'corners']],
+  canadadry: [[0.442, 0.376, 0.476, 0.397, 'corners'], [0.474, 0.37, 0.512, 0.39, 'corners'], [0.508, 0.366, 0.555, 0.383, 'corners']],
+  drumstick: [[0.563, 0.169, 0.6, 0.197, 'corners'], [0.597, 0.175, 0.642, 0.206, 'corners'], [0.638, 0.186, 0.668, 0.214, 'corners'], [0.665, 0.196, 0.7, 0.222, 'corners']],
+  corona: [[0.455, 0.662, 0.555, 0.692, 13]],
+  squirt: [[0.219, 0.583, 0.2445, 0.63, 'corners'], [0.232, 0.558, 0.254, 0.586, 'corners'], [0.244, 0.543, 0.279, 0.568, 'corners']],
+  bigred: [[0.598, 0.631, 0.646, 0.664, 'corners']],
 };
+// Shop photos sometimes carry a label strip down one side. Keep only [left, top, right, bottom].
+export const CROP = {
+  budlight: [0, 0, 0.47, 1],
+  millerhigh: [0, 0, 0.47, 1],
+  budweiser: [0, 0, 0.45, 1],
+  nutella: [0, 0, 0.5, 1],
+  animalcrackers: [0, 0, 1, 0.745],
+  fijiwater: [0, 0, 0.78, 1],
+  clifbar: [0, 0, 0.735, 1],
+  grapenuts: [0, 0, 0.73, 1],
+  hotpockets: [0, 0, 1, 0.76],
+  redbull: [0.1, 0, 0.9, 0.775],
+  ritz: [0, 0, 1, 0.755],
+  digiorno: [0, 0, 1, 0.78],
+  aquafina: [0, 0, 0.72, 1],
+  eggo: [0, 0.305, 1, 0.9],
+  monster: [0, 0, 1, 0.76],
+  oreo: [0, 0, 1, 0.74],
+  codered: [0, 0, 0.74, 1],
+  ovaltine: [0, 0, 0.8, 1],
+  powerade: [0.455, 0, 1, 1],
+  rockstar: [0, 0, 0.74, 1],
+  v8: [0, 0, 0.421, 1],
+  celsius: [0.6, 0, 1, 0.74],
+  planters: [0, 0, 1, 0.93],
+};
+// Silver and white packs that look wrong on a coloured tile.
+export const PLAIN = ['dietcoke', 'dietpepsi'];
 // Pale boxes that the white-background check would mistake for empty space.
-export const AS_IS = ['cornflakes', 'twinkie', 'crystalpepsi'];
+export const AS_IS = ['crystalpepsi'];
 // Things that look best cut out and stood on a tinted tile.
 export const OBJECTS = ['toys', 'gadgets', 'candy', 'snacks', 'drinks'];
 
 export const DECK = {
   cars: `
 model-t | 1908 | Ford Model T | Ford Model T
+modela | 1927 | Ford Model A | Ford Model A (1927–1931)
+airflow | 1934 | Chrysler Airflow | Chrysler Airflow
+suburban | 1935 | Chevrolet Suburban | file:1936 Chevrolet Suburban (15019443381).jpg
 beetle | 1938 | Volkswagen Beetle | Volkswagen Beetle
+willys | 1941 | The Jeep | file:1942Jeep.jpg
+twocv | 1948 | Citroën 2CV | Citroën 2CV
+porsche356 | 1948 | Porsche 356 | Porsche 356
+landrover | 1948 | Land Rover | file:Land Rover Series I 1948 (HUE 166).jpg
+fseries | 1948 | Ford F-Series truck | file:1951 Ford F1 or F2 in Greenwich.jpg
+belair | 1950 | Chevrolet Bel Air | file:1951 Chevrolet Deluxe Bel Air Hardtop Coupé.jpg
+vwbus | 1950 | Volkswagen Bus | Volkswagen Type 2
+landcruiser | 1951 | Toyota Land Cruiser | file:Toyota jeep-bj 1951 pictures 1 b.jpg
 corvette | 1953 | Chevrolet Corvette | Chevrolet Corvette (C1)
+eldorado | 1953 | Cadillac Eldorado | file:1953 Eldorado (14245524610).jpg
+gullwing | 1954 | Mercedes-Benz 300 SL | Mercedes-Benz 300 SL
+thunderbird | 1955 | Ford Thunderbird | Ford Thunderbird
+citroends | 1955 | Citroën DS | Citroën DS
+karmannghia | 1955 | Karmann Ghia | Volkswagen Karmann Ghia
+fiat500 | 1957 | Fiat 500 | Fiat 500
+trabant | 1957 | Trabant | file:Trabant601.jpg
+edsel | 1958 | The Edsel | file:58 Edsel Corsair (9130191315).jpg
+impala | 1958 | Chevrolet Impala | file:1958 Chevrolet Bel Air Impala Sport Coupe, front left, 06-15-2024.jpg
 mini | 1959 | The Mini | Mini
+elcamino | 1959 | Chevrolet El Camino | file:59 El Camino.jpg
+corvair | 1960 | Chevrolet Corvair | Chevrolet Corvair
+etype | 1961 | Jaguar E-Type | Jaguar E-Type
+ferrarigto | 1962 | Ferrari 250 GTO | Ferrari 250 GTO
+cobra | 1962 | Shelby Cobra | file:Shelby_AC_Cobra,_CSX2000.JPG
+stingray | 1963 | Corvette Sting Ray | Chevrolet Corvette (C2)
+db5 | 1963 | Aston Martin DB5 | Aston Martin DB5
+riviera | 1963 | Buick Riviera | file:Buick Riviera silver (cropped).jpg
 mustang | 1964 | Ford Mustang | Ford Mustang (first generation)
+gto | 1964 | Pontiac GTO | file:1966 Pontiac GTO (14229809133) (cropped).jpg
+barracuda | 1964 | Plymouth Barracuda | file:1964 Plymouth Barracuda, front left (Cruisin' the River Lowellville Car Cruise, July 17, 2023).jpg
+porsche911 | 1964 | Porsche 911 | Porsche 911 (classic)
+fordgt40 | 1964 | Ford GT40 | Ford GT40
+chevelle | 1964 | Chevrolet Chevelle | file:1964 Chevrolet Chevelle 300 4-door sedan, front left (Wings-n-Wheels 2023).jpg
+bronco | 1966 | Ford Bronco | file:Ford Bronco.jpg
+corolla | 1966 | Toyota Corolla | file:1966 Toyota Corolla 03.jpg
+miura | 1966 | Lamborghini Miura | Lamborghini Miura
+charger | 1966 | Dodge Charger | file:Atlantic Nationals Antique Cars (34552361283).jpg
+camaro | 1967 | Chevrolet Camaro | file:1967 Chevrolet Camaro Sport Coupe.JPG
+cougar | 1967 | Mercury Cougar | file:1967 Mercury Cougar, front right, 06-15-2024.jpg
+firebird | 1967 | Pontiac Firebird | file:1967 Pontiac Firebird 400 (30250531103) (cropped).jpg
+toyota2000 | 1967 | Toyota 2000GT | Toyota 2000GT
+roadrunner | 1968 | Plymouth Road Runner | Plymouth Road Runner
+z240 | 1969 | Datsun 240Z | file:Mondial de l'Automobile 2010, Paris - France (5058929956).jpg
+blazer | 1969 | Chevrolet Blazer | file:1972 K5 Blazer.jpg
+challenger-car | 1970 | Dodge Challenger | file:1970 Dodge Challenger RT 440 Magnum (13440447413) (cropped).jpg
+gremlin | 1970 | AMC Gremlin | AMC Gremlin
+pinto | 1970 | Ford Pinto | Ford Pinto
+rangerover | 1970 | Range Rover | file:1973 Land Rover Range Rover 3.5.jpg
+civic | 1972 | Honda Civic | file:1976 Honda Civic Hondamatic (38099844461).jpg
+vwgolf | 1974 | Volkswagen Golf | file:VW Golf I Facelift front 20081209.jpg
+countach | 1974 | Lamborghini Countach | file:Countach Autostadt.jpg
+pacer | 1975 | AMC Pacer | AMC Pacer
+bmw3 | 1975 | BMW 3 Series | file:1981 BMW 320 2.0 Front.jpg
+accord | 1976 | Honda Accord | file:Honda Accord Mk1 (18794188379) (cropped).jpg
+fiesta | 1976 | Ford Fiesta | file:Ford Fiesta MK1 front 20071023.jpg
+mazdarx7 | 1978 | Mazda RX-7 | file:1980 Mazda RX-7 SE Limited (17888386539) (cropped).jpg
+bmwm1 | 1978 | BMW M1 | BMW M1
+gwagen | 1979 | Mercedes G-Wagen | file:1986_280GE.jpg
+quattro | 1980 | Audi Quattro | Audi Quattro
+yugo | 1980 | Yugo | Yugo
 delorean | 1981 | DeLorean | DMC DeLorean
+camry | 1982 | Toyota Camry | file:1st Toyota Camry.jpg
+caravan | 1984 | Dodge Caravan minivan | file:87-90 Dodge Grand Caravan.jpg
+fiero | 1984 | Pontiac Fiero | Pontiac Fiero
+cherokee | 1984 | Jeep Cherokee | Jeep Cherokee (XJ)
+testarossa | 1984 | Ferrari Testarossa | Ferrari Testarossa
+taurus | 1986 | Ford Taurus | file:1st Ford Taurus GL sedan.jpg
+wrangler | 1986 | Jeep Wrangler | file:94 JEEP Wrangler (8235592322).jpg
+f40 | 1987 | Ferrari F40 | Ferrari F40
 miata | 1989 | Mazda Miata | Mazda MX-5 (NA)
+lexusls | 1989 | Lexus LS | file:Lexus LS 400 UCF10 I.jpg
+explorer | 1990 | Ford Explorer | file:1991-1994 Ford Explorer, Front right.png
+nsx | 1990 | Acura NSX | Honda NSX (first generation)
+lamdiablo | 1990 | Lamborghini Diablo | Lamborghini Diablo
+viper | 1992 | Dodge Viper | file:1992 Dodge Viper Petersen Automotive Museum.jpg
+hummer | 1992 | Hummer H1 | Hummer H1
+mclarenf1 | 1992 | McLaren F1 | McLaren F1
+grandcherokee | 1992 | Jeep Grand Cherokee | file:1993-1995 Jeep Grand Cherokee -- 03-30-2012.JPG
+outback | 1994 | Subaru Outback | file:1998 Subaru Outback (BG9 MY98) Special Edition station wagon (2010-09-23) 01.jpg
+rav4 | 1994 | Toyota RAV4 | file:1996 Toyota RAV4 in Purple Storm Metallic, front right, 07-06-2026.jpg
+odyssey-car | 1994 | Honda Odyssey | file:1996 Honda Odyssey van (2015-08-07) 01.jpg
+crv | 1995 | Honda CR-V | file:1996 Honda CR-V (RD1), front right.jpg
+z3 | 1995 | BMW Z3 | BMW Z3
+tacoma | 1995 | Toyota Tacoma | file:01-04 Toyota Tacoma.jpg
+boxster | 1996 | Porsche Boxster | file:1999 Porsche Boxster 2.5 Front.jpg
+gmev1 | 1996 | GM EV1 | file:EV1A014 (1) cropped.jpg
 prius | 1997 | Toyota Prius | Toyota Prius (XW10)
-model-s | 2012 | Tesla Model S | Tesla Model S`,
+navigator | 1997 | Lincoln Navigator | file:2001–02 Lincoln Navigator in College Park, Maryland (December 15, 2007).jpg
+prowler | 1997 | Plymouth Prowler | Plymouth Prowler
+newbeetle | 1998 | Volkswagen New Beetle | Volkswagen New Beetle
+smartcar | 1998 | Smart car | file:Smart City-Coupé passion front.jpg
+auditt | 1998 | Audi TT | file:2000 Audi TT Quattro 1.8 Front.jpg
+focus | 1998 | Ford Focus | file:1999 Ford Focus Zetec 1.8 Front.jpg
+escalade | 1999 | Cadillac Escalade | file:1st-Cadillac-Escalade.jpg
+insight | 1999 | Honda Insight | file:HondaInsight.jpg
+ptcruiser | 2000 | Chrysler PT Cruiser | Chrysler PT Cruiser
+aztek | 2000 | Pontiac Aztek | Pontiac Aztek
+hummerh2 | 2002 | Hummer H2 | Hummer H2
+cayenne | 2002 | Porsche Cayenne | file:Porsche Cayenne Turbo front 20080527.jpg
+enzo | 2002 | Ferrari Enzo | Ferrari Enzo Ferrari
+gallardo | 2003 | Lamborghini Gallardo | Lamborghini Gallardo
+fordgt | 2004 | Ford GT | file:Ford_GT_Carmel.jpg
+veyron | 2005 | Bugatti Veyron | Bugatti Veyron
+audir8 | 2006 | Audi R8 | file:Audi R8 - Flickr - Alexandre Prévot (160) (cropped).jpg
+nissangtr | 2007 | Nissan GT-R | Nissan GT-R
+kiasoul | 2008 | Kia Soul | file:Kia Soul AM Cocktail Orange (3) (cropped).jpg
+roadster | 2008 | Tesla Roadster | Tesla Roadster (first generation)
+leaf | 2010 | Nissan Leaf | file:2017 Nissan LEAF (ZE0 MY17) hatchback (2018-11-02) 01.jpg
+volt | 2010 | Chevrolet Volt | Chevrolet Volt
+model-s | 2012 | Tesla Model S | Tesla Model S
+modelx | 2015 | Tesla Model X | Tesla Model X
+bolt-car | 2016 | Chevrolet Bolt | file:Gray 2020 Chevrolet Bolt EV 01.jpg
+model3 | 2017 | Tesla Model 3 | file:2019 Tesla Model 3 Performance AWD Front.jpg
+modely | 2020 | Tesla Model Y | file:2022 Tesla Model Y Performance AWD.jpg
+mache | 2020 | Mustang Mach-E | Ford Mustang Mach-E
+rivian | 2021 | Rivian R1T truck | Rivian R1T
+cybertruck | 2023 | Tesla Cybertruck | Tesla Cybertruck`,
   toys: `
+teddybear | 1902 | Teddy bear | Teddy bear
+erector | 1913 | Erector Set | pic:https://www.museumofplay.org/app/uploads/2021/09/Erector-sq.jpg
+tinkertoy | 1914 | Tinkertoy | file:Tinkertoy 120137669430.JPG
+lincolnlogs | 1918 | Lincoln Logs go on sale | Lincoln Logs
 monopoly | 1935 | Monopoly | Monopoly (game)
+viewmaster | 1939 | View-Master | View-Master
+chutes | 1943 | Chutes and Ladders | file:Cnl03.jpg
 slinky | 1945 | Slinky | Slinky
-potato-head | 1952 | Mr. Potato Head | Mr. Potato Head
+scrabble | 1948 | Scrabble | Scrabble
+candyland | 1949 | Candy Land | Candy Land
+clue | 1949 | Clue | file:Cluesuspectstokens.jpg
+cootie | 1949 | Cootie | The Game of Cootie
+sillyputty | 1950 | Silly Putty | pic:https://www.museumofplay.org/app/uploads/2021/08/silly-putty-sq.jpg
+magic8 | 1950 | Magic 8 Ball | Magic 8 Ball
+potato-head | 1952 | Mr. Potato Head | pic:https://www.museumofplay.org/app/uploads/2021/08/potatohead-sq.jpg
+matchbox | 1953 | Matchbox cars | file:Esso Wreck Truck Matchbox.jpg
+playdoh | 1956 | Play-Doh | file:Orange Play-Doh (2025).jpg
+yahtzee | 1956 | Yahtzee | Yahtzee
+frisbee | 1957 | Frisbee | Frisbee
+risk | 1957 | Risk | pic:https://www.museumofplay.org/app/uploads/2021/09/Risk.jpg
 lego | 1958 | The Lego brick | file:Lego bricks.jpg
+hulahoop | 1958 | Hula hoop craze | pic:https://www.museumofplay.org/app/uploads/2021/08/Hula-hoop-sq.jpg
 barbie | 1959 | Barbie | Barbie
+trolls | 1959 | Troll dolls | Troll doll
 etch | 1960 | Etch A Sketch | Etch A Sketch
+gameoflife | 1960 | The Game of Life | The Game of Life
+seamonkeys | 1962 | Sea-Monkeys | Sea-Monkeys
+easybake | 1963 | Easy-Bake Oven | file:The first three versions of the famous Easy-Bake oven.jpg
+mousetrap | 1963 | Mouse Trap | file:Mouse Trap Board and Box.jpg
+gijoe | 1964 | G.I. Joe | file:GIJoe OriginalLineup.jpg
+operation | 1965 | Operation | file:Operation (game) logo.png
+spirograph | 1965 | Spirograph | Spirograph
+twister | 1966 | Twister | pic:https://www.museumofplay.org/app/uploads/2021/08/twister-sq.jpg
+litebrite | 1967 | Lite-Brite | Lite-Brite
+hotwheels | 1968 | Hot Wheels | file:HOT WHEELS MAINLINE 2013 - CHEVY CAMARO.jpg
+bigwheel | 1969 | Big Wheel tricycle | Big Wheel (tricycle)
+nerf | 1970 | Nerf ball | file:Nerflogo-original.png
+uno | 1971 | Uno | file:Baraja de UNO.JPG
+weebles | 1971 | Weebles | Weeble
+shrinkydinks | 1973 | Shrinky Dinks | pic:https://www.kroger.com/product/images/xlarge/front/0088576509038
+connectfour | 1974 | Connect Four | Connect Four
+dnd | 1974 | Dungeons & Dragons | pic:https://www.museumofplay.org/app/uploads/2021/08/dungeons-and-dragons-sq.jpg
+magnadoodle | 1974 | Magna Doodle | Magna Doodle
+petrock | 1975 | Pet Rock | Pet Rock
+stretcharm | 1976 | Stretch Armstrong | Stretch Armstrong
+simon | 1978 | Simon | Simon (game)
+speakspell | 1978 | Speak & Spell | Speak & Spell (toy)
+hippos | 1978 | Hungry Hungry Hippos | pic:https://www.kroger.com/product/images/xlarge/front/0065356974092
+guesswho | 1979 | Guess Who? | file:Guess who game logo.png
 rubik | 1980 | Rubik's Cube goes worldwide | Rubik's Cube
+trivial | 1981 | Trivial Pursuit | Trivial Pursuit
+glowworm | 1982 | Glo Worm | Glo Worm
+cabbagepatch | 1983 | Cabbage Patch Kids craze | Cabbage Patch Kids
+carebears | 1983 | Care Bears toys | Care Bears
+jenga | 1983 | Jenga | file:Jenga distorted.jpg
+transformers | 1984 | Transformers | file:Transformers 2014 logo.png
+pictionary | 1985 | Pictionary | Pictionary
+teddyruxpin | 1985 | Teddy Ruxpin | Teddy Ruxpin
+americangirl | 1986 | American Girl dolls | file:American Girl Molly McIntire.jpg
+supersoaker | 1990 | Super Soaker | Super Soaker
+beanie | 1993 | Beanie Babies | pic:https://cdn.ty.com/static/images/79a7e279f2f094863c571daa1ffa6ad6_md.png
+catan | 1995 | Catan | Catan
 tamagotchi | 1996 | Tamagotchi | Tamagotchi
-furby | 1998 | Furby | file:1998 Furby yayyyy.jpg`,
+tickleelmo | 1996 | Tickle Me Elmo | pic:https://www.hasbro.com/common/productimages/en_CA/F26E9D01EA1C4F2E8029A902943C298E/915cece56721fabea38181ffe12805ee4ff0a0ab.jpg
+bopit | 1996 | Bop It | file:Bop it.jpg
+furby | 1998 | Furby | pic:https://www.hasbro.com/common/productimages/en_US/9D100875758848AF8D1674ACFF4A437B/EB3F9C8767C1408E8C7C3C8FBE3A28E7.jpg
+cranium | 1998 | Cranium | pic:https://www.hasbro.com/common/productimages/en_US/84dd09ad50569047f51b702ba83401f7/247d55d533488fcffa672acb12b0950fbb7e4f72.jpg
+apples | 1999 | Apples to Apples | Apples to Apples
+beyblade | 1999 | Beyblade | pic:https://www.hasbro.com/common/productimages/en_US/70C2EC44CFED4226AC7AAB62C1463D0B/3668690cb3a8d7d7eae496876128f503ea62170c.jpg
+razor | 2000 | Razor scooter | Razor (scooter)
+bratz | 2001 | Bratz dolls | file:Bratz dolls.jpg
+webkinz | 2005 | Webkinz | Webkinz
+zhuzhu | 2009 | Zhu Zhu Pets | file:Pipsqueak Go Go Hamster.png
+cah | 2011 | Cards Against Humanity | Cards Against Humanity
+explodingkittens | 2015 | Exploding Kittens | Exploding Kittens
+hatchimals | 2016 | Hatchimals | file:Hatchimals logo.png
+squishmallows | 2017 | Squishmallows | file:Flip-A-Mallows Animated.gif
+fidget | 2017 | Fidget spinner craze | Fidget spinner`,
   gadgets: `
 brownie | 1900 | Kodak Brownie camera | Brownie (camera)
 sx70 | 1972 | Polaroid SX-70 | Polaroid SX-70
@@ -68,149 +285,204 @@ ipod | 2001 | iPod | file:IPod 1G.jpg
 iphone | 2007 | The first iPhone | IPhone (1st generation)
 ipad | 2010 | The first iPad | IPad (1st generation)`,
   candy: `
-goodplenty | 1893 | Good & Plenty | food:0010700608208
-juicyfruit | 1893 | Juicy Fruit gum | food:0022000115737
-hershey | 1900 | Hershey bar | file:2020-07-22 10 32 43 A wrapped Hershey's Milk Chocolate bar in the Dulles section of Sterling, Loudoun County, Virginia.jpg
-tootsie | 1907 | Tootsie Roll | food:0071720007112
-hersheykiss | 1907 | Hershey's Kisses | food:0768395495503
-toblerone | 1908 | Toblerone | food:7614500034033
-lifesavers | 1912 | Life Savers | food:0022000013378
-doublemint | 1914 | Doublemint gum | food:02266600
-mounds | 1920 | Mounds | food:0003400000031
+goodplenty | 1893 | Good & Plenty | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_10700_08813_0_702_08813_021_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+juicyfruit | 1893 | Juicy Fruit gum | pic:https://www.kroger.com/product/images/xlarge/front/0002200001043
+hershey | 1900 | Hershey bar | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00240_5_701_24000_108_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+tootsie | 1907 | Tootsie Roll | pic:https://tootsie.com/app/uploads/2024/09/TootsieRoll.Original.ProductLandingBrandBox.png
+hersheykiss | 1907 | Hershey's Kisses | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_14058_9_701_14058_004_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+toblerone | 1908 | Toblerone | pic:https://www.kroger.com/product/images/xlarge/front/0007022100428
+lifesavers | 1912 | Life Savers | pic:https://www.kroger.com/product/images/xlarge/front/0002200028024
+doublemint | 1914 | Doublemint gum | pic:https://www.kroger.com/product/images/xlarge/front/0002200010697
+mounds | 1920 | Mounds | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00031_9_701_00310_034_Item_Front?fmt=webp-alpha&hei=908&qlt=75
 ohhenry | 1920 | Oh Henry! | food:0028000089092
-gummybear | 1922 | Haribo gummy bears | food:0501203595244
-butterfinger | 1923 | Butterfinger | food:0009990010087
-dumdums | 1924 | Dum-Dums | food:0030800184006
-mrgoodbar | 1925 | Mr. Goodbar | food:0034000193417
-charleston | 1925 | Charleston Chew | food:0071720531082
-raisinets | 1927 | Raisinets | food:0099900711154
-pez | 1927 | Pez | food:0073621000452
-reeses | 1928 | Reese's Peanut Butter Cups | food:0077567201744
-milkduds | 1928 | Milk Duds | food:0010700021526
-dubblebubble | 1928 | Dubble Bubble | food:0059642364032
-heath | 1928 | Heath bar | food:0001070006080
-twizzlers | 1929 | Twizzlers | food:0003400053104
-snickers | 1930 | Snickers | food:0040000524311
-tootsiepop | 1931 | Tootsie Pops | food:0071720077450
-musketeers | 1932 | 3 Musketeers | food:0004000042208
-payday | 1932 | PayDay | food:0010700808769
-mentos | 1932 | Mentos | food:4800214061271
-kitkat | 1935 | Kit Kat | food:0034000002290
-fifthavenue | 1936 | 5th Avenue bar | food:03428807
-rolo | 1937 | Rolo | food:0034000379248
-crunch | 1938 | Nestlé Crunch | food:0099900722181
-yorkpattie | 1940 | York Peppermint Pattie | food:0003400000330
-mikeike | 1940 | Mike and Ike | food:0070970471254
-mms | 1941 | M&M's | food:0004000000031
-dots | 1945 | Dots | food:0071720850008
-almondjoy | 1946 | Almond Joy | food:0003400000320
-bazooka | 1947 | Bazooka bubble gum | food:0041116206016
-juniormints | 1949 | Junior Mints | food:0071720539446
-whoppers | 1949 | Whoppers | food:0010700023858
-smarties | 1949 | Smarties | food:0011206003764
-jollyrancher | 1949 | Jolly Ranchers | food:0010700156808
-hottamales | 1950 | Hot Tamales | food:0070970449949
-peeps | 1953 | Peeps | food:0070970000041
-nowlater | 1962 | Now and Later | food:0041420528910
-lemonhead | 1962 | Lemonhead | food:0041420031892
-sweetarts | 1963 | SweeTarts | food:0079200244538
-twix | 1967 | Twix | food:0004000000435
-tictac | 1969 | Tic Tac | food:0009800007639
+gummybear | 1922 | Haribo gummy bears | pic:https://www.kroger.com/product/images/xlarge/front/0004223830761
+butterfinger | 1923 | Butterfinger | pic:https://ferrero-kube-stack-prod-static.s3.eu-west-1.amazonaws.com/butterfinger-com/s3fs-public/image/2019-10/99900100873_0.png
+dumdums | 1924 | Dum-Dums | pic:https://www.kroger.com/product/images/xlarge/front/0003080010049
+mrgoodbar | 1925 | Mr. Goodbar | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_34000_00243_6_701_24305_010_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+charleston | 1925 | Charleston Chew | pic:https://tootsie.com/app/uploads/2024/09/CharlestonChew.Vanilla.DetailImageLarge.png
+raisinets | 1927 | Raisinets | pic:https://www.kroger.com/product/images/xlarge/front/0009990072052
+pez | 1927 | Pez | pic:https://www.kroger.com/product/images/xlarge/front/0007362100087
+reeses | 1928 | Reese's Peanut Butter Cups | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_34000_00440_9_701_44000_136_Item_Front?fmt=png-alpha&hei=908
+milkduds | 1928 | Milk Duds | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_10700_02152_6_702_02152_040_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+dubblebubble | 1928 | Dubble Bubble | pic:https://tootsie.com/app/uploads/2024/08/Dubble-Bubble.HomePageBrandButton-e1723132674467.png
+heath | 1928 | Heath bar | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_10700_06080_8_702_06100_021_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+twizzlers | 1929 | Twizzlers | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_56002_8_701_56002_025_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+snickers | 1930 | Snickers | pic:https://www.snickers.com/sites/g/files/fnmzdf616/files/migrate-product-files/dryeqrv2efldaaoyceat.png
+tootsiepop | 1931 | Tootsie Pops | pic:https://tootsie.com/app/uploads/2024/08/TootsiePop.TheOriginal.ProductDetailPageLargeImage.png
+musketeers | 1932 | 3 Musketeers | pic:https://www.kroger.com/product/images/xlarge/front/0004000042208
+payday | 1932 | PayDay | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_10700_80722_9_702_80751_015_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+mentos | 1932 | Mentos | pic:https://www.kroger.com/product/images/xlarge/front/0007339000011
+kitkat | 1935 | Kit Kat | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00246_7_701_24600_073_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+fifthavenue | 1936 | 5th Avenue bar | pic:http://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00155_2_701_15503_003_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+rolo | 1937 | Rolo | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00244_3_701_45798_003_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+crunch | 1938 | Nestlé Crunch | pic:https://www.kroger.com/product/images/xlarge/front/0009990072218
+yorkpattie | 1940 | York Peppermint Pattie | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00330_3_701_00330_046_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+mikeike | 1940 | Mike and Ike | pic:https://www.mikeandike.com/wp-content/uploads/sites/76/2020/08/00070970475337_4.25OZSEMIOrigFr_BeautyNOwt1.webp
+mms | 1941 | M&M's | pic:https://www.kroger.com/product/images/xlarge/front/0004000049752
+dots | 1945 | Dots | pic:https://www.kroger.com/product/images/xlarge/front/0007172004972
+almondjoy | 1946 | Almond Joy | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_34000_00320_4_701_00320_059_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+bazooka | 1947 | Bazooka bubble gum | pic:https://www.kroger.com/product/images/xlarge/front/0081587101177
+juniormints | 1949 | Junior Mints | pic:https://www.kroger.com/product/images/xlarge/front/0007172053944
+whoppers | 1949 | Whoppers | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_10700_02385_8_702_02385_029_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+smarties | 1949 | Smarties | pic:https://www.kroger.com/product/images/xlarge/front/0001120600376
+jollyrancher | 1949 | Jolly Ranchers | pic:https://s7d1.scene7.com/is/image/hersheyprodcloud/0_10700_70230_2_702_70230_024_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+hottamales | 1950 | Hot Tamales | pic:https://www.hottamales.com/wp-content/uploads/sites/75/2023/09/00070970475313_4.25OZSEHTCBeautyNOwt1.webp
+peeps | 1953 | Peeps | pic:https://www.kroger.com/product/images/xlarge/front/0007097000002
+nowlater | 1962 | Now and Later | pic:https://www.kroger.com/product/images/xlarge/front/0004142002916
+lemonhead | 1962 | Lemonhead | pic:https://www.kroger.com/product/images/xlarge/front/0004142005261
+sweetarts | 1963 | SweeTarts | pic:https://www.kroger.com/product/images/xlarge/front/0007920092839
+twix | 1967 | Twix | pic:https://www.kroger.com/product/images/xlarge/front/0004000050550
+tictac | 1969 | Tic Tac | pic:https://www.kroger.com/product/images/xlarge/front/0000980000763
 kindersurprise | 1974 | Kinder Surprise | food:06202644
-jellybelly | 1976 | Jelly Belly jelly beans | food:0071567980098
+jellybelly | 1976 | Jelly Belly jelly beans | pic:https://www.kroger.com/product/images/xlarge/front/0007157002195
 bubblicious | 1977 | Bubblicious | food:0012546915199
-reesespieces | 1978 | Reese's Pieces | food:0096619255696
-whatchamacallit | 1978 | Whatchamacallit | food:0034000297078
-skittles | 1979 | Skittles reach America | food:0022000279705
-hubbabubba | 1979 | Hubba Bubba | food:0064900429668
-bigleaguechew | 1980 | Big League Chew | food:0042897661605
-skor | 1981 | Skor | food:0056600782488
-sourpatch | 1985 | Sour Patch Kids | food:0057700215067
-airheads | 1985 | Airheads | food:0007339000407
-bubbletape | 1988 | Bubble Tape | food:0022000016935
-warheads | 1993 | Warheads reach America | food:0032134215319
-take5 | 2004 | Take 5 | food:0003400000386`,
+reesespieces | 1978 | Reese's Pieces | pic:http://s7d2.scene7.com/is/image/hersheysassets/0_34000_00248_1_701_24851_007_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+whatchamacallit | 1978 | Whatchamacallit | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_34000_00247_4_701_24700_029_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+skittles | 1979 | Skittles reach America | pic:https://www.kroger.com/product/images/xlarge/front/0002200028858
+hubbabubba | 1979 | Hubba Bubba | pic:https://www.kroger.com/product/images/xlarge/front/0002200029564
+bigleaguechew | 1980 | Big League Chew | pic:https://images.squarespace-cdn.com/content/v1/5e656e9405f12c0e70fcbdf8/9d929078-832b-49f2-9bdf-b51d19aef51d/BLC-Pouch-OuttaHereOriginal.png
+skor | 1981 | Skor | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_34000_00370_9_701_37021_014_Item_Front?fmt=webp-alpha&hei=908&qlt=75
+sourpatch | 1985 | Sour Patch Kids | pic:https://www.kroger.com/product/images/xlarge/front/0007046209850
+airheads | 1985 | Airheads | pic:https://www.kroger.com/product/images/xlarge/front/0007339000201
+bubbletape | 1988 | Bubble Tape | pic:https://www.kroger.com/product/images/xlarge/front/0002211007980
+warheads | 1993 | Warheads reach America | pic:https://www.kroger.com/product/images/xlarge/front/0003213423800
+take5 | 2004 | Take 5 | pic:https://s7d2.scene7.com/is/image/hersheysassets/0_34000_00386_0_701_38645_018_Item_Front?fmt=png-alpha&hei=908`,
   snacks: `
-fignewtons | 1891 | Fig Newtons | food:0044999046526
-crackerjack | 1896 | Cracker Jack | food:0028400099714
-jello | 1897 | Jell-O | food:0043000201350
-grapenuts | 1897 | Grape-Nuts | food:0884912004710
-animalcrackers | 1902 | Barnum's Animals | food:0044000007461
-triscuit | 1903 | Triscuit | food:71395265
-cornflakes | 1906 | Kellogg's Corn Flakes | food:5053827184687
-planters | 1906 | Planters peanuts | food:0029000015449
-oreo | 1912 | Oreo | food:0044000033279
-cupcakes | 1919 | Hostess CupCakes | food:0008810911485
-cheezit | 1921 | Cheez-It | food:0024100226429
-klondike | 1922 | Klondike bar | food:0075856024159
-wheaties | 1924 | Wheaties | food:0016000275652
-drumstick | 1928 | Drumstick | food:0072554000225
-ricekrispies | 1928 | Rice Krispies | food:0038000291210
-slimjim | 1929 | Slim Jim | food:0026200144412
-twinkie | 1930 | Twinkie | food:0888109000110
-fritos | 1932 | Fritos | food:0028400327305
-skippy | 1932 | Skippy peanut butter | food:08242507
-ritz | 1934 | Ritz Crackers | food:0044000031121
-spam | 1937 | Spam | food:0037600349536
-kix | 1937 | Kix | food:0016000625709
-cheerios | 1941 | Cheerios | food:0016000125414
-wheatthins | 1947 | Wheat Thins | food:0066721002600
-cheetos | 1948 | Cheetos | food:0028400314091
-eggo | 1953 | Eggo waffles | food:0038000766060
-trix | 1954 | Trix | food:0016000161979
-cocoapuffs | 1956 | Cocoa Puffs | food:0016000151543
-life | 1961 | Life cereal | food:0030000316009
-goldfish | 1962 | Goldfish crackers reach America | food:0014100073352
-chipsahoy | 1963 | Chips Ahoy! | food:0044000007522
-froot | 1963 | Froot Loops | food:0038000219740
-capncrunch | 1963 | Cap'n Crunch | food:0030000573303
-poptarts | 1964 | Pop-Tarts | food:0038000223006
-nutella | 1964 | Nutella | food:8000500082379
-doritos | 1964 | Doritos | food:0028400517799
-luckycharms | 1964 | Lucky Charms | food:0016000275348
-bugles | 1966 | Bugles | food:0016000283701
-dingdongs | 1967 | Ding Dongs | food:0888109111977
-pringles | 1968 | Pringles | file:Pizza Pringles.jpg
-funyuns | 1969 | Funyuns | food:0028400351393
-nutterbutter | 1969 | Nutter Butter | food:0044000041083
-topramen | 1970 | Top Ramen | food:0070662055038
-cupnoodles | 1971 | Cup Noodles | food:0070662038031
-countchocula | 1971 | Count Chocula | food:0016000151536
-benjerry | 1978 | Ben & Jerry's | food:0076840108008
-honeynut | 1979 | Honey Nut Cheerios | food:0016000169685
-hotpockets | 1983 | Hot Pockets | food:0043695796100
-toastcrunch | 1984 | Cinnamon Toast Crunch | food:00169133
-toasterstrudel | 1985 | Toaster Strudel | food:0018000426980
-smartfood | 1985 | Smartfood popcorn | food:0028400020008
-piratesbooty | 1987 | Pirate's Booty | food:0015665601325
-lunchables | 1988 | Lunchables go nationwide | food:0044700360019
-teddygrahams | 1988 | Teddy Grahams | food:0044000045579
-dippindots | 1988 | Dippin' Dots | food:0073321051174
-dunkaroos | 1990 | Dunkaroos | food:0016000129283
-gushers | 1991 | Fruit Gushers | food:0065633225558
-clifbar | 1992 | Clif Bar | food:0722252660046
-digiorno | 1995 | DiGiorno pizza | food:0071921744007
-takis | 1999 | Takis | food:0608866242482
-kindbar | 2004 | Kind bars | food:0602652431142
-chobani | 2007 | Chobani yogurt | food:0000103783001`,
+fignewtons | 1891 | Fig Newtons | pic:https://www.kroger.com/product/images/xlarge/front/0004400004061
+crackerjack | 1896 | Cracker Jack | pic:https://www.kroger.com/product/images/xlarge/front/0002840017251
+jello | 1897 | Jell-O | pic:https://cdn.allotta.io/image/upload/v1740409352/dxp-images/brands/products/00043000200018-strawberry-gelatin-dessert-mix/marketing-view-color-front_content-hub-11253101_8af31457e32c390c28673837c059fc7b.png
+grapenuts | 1897 | Grape-Nuts | pic:https://www.kroger.com/product/images/xlarge/front/0088491210531
+animalcrackers | 1902 | Barnum's Animals | pic:https://www.kroger.com/product/images/xlarge/front/0004400000379
+triscuit | 1903 | Triscuit | pic:https://www.kroger.com/product/images/xlarge/front/0004400002795
+cornflakes | 1906 | Kellogg's Corn Flakes | pic:https://www.kroger.com/product/images/xlarge/front/0003800026975
+planters | 1906 | Planters peanuts | pic:https://www.kroger.com/product/images/xlarge/front/0002900002711
+oreo | 1912 | Oreo | pic:https://www.kroger.com/product/images/xlarge/front/0004400006023
+cupcakes | 1919 | Hostess CupCakes | pic:http://www.hostesscakes.com/hostesscakes/products/cupcakes/100214/image-thumb__100214__schema_image/cupcakes_00888109110017_C1C1.cb088e02.jpg
+cheezit | 1921 | Cheez-It | pic:https://www.kroger.com/product/images/xlarge/front/0002410010685
+klondike | 1922 | Klondike bar | pic:https://www.kroger.com/product/images/xlarge/front/0007585600110
+wheaties | 1924 | Wheaties | pic:https://www.kroger.com/product/images/xlarge/front/0001600027565
+drumstick | 1928 | Drumstick | pic:https://www.kroger.com/product/images/xlarge/front/0007255400154
+ricekrispies | 1928 | Rice Krispies | pic:https://www.kroger.com/product/images/xlarge/front/0003800029121
+slimjim | 1929 | Slim Jim | pic:https://www.kroger.com/product/images/xlarge/front/0002620017188
+twinkie | 1930 | Twinkie | pic:http://www.hostesscakes.com/hostesscakes/products/twinkies/100221/image-thumb__100221__schema_image/twinkies_00888109110109_C1C1.e7cf5465.jpg
+fritos | 1932 | Fritos | pic:https://www.kroger.com/product/images/xlarge/front/0002840032730
+skippy | 1932 | Skippy peanut butter | pic:https://www.kroger.com/product/images/xlarge/front/0004800127068
+ritz | 1934 | Ritz Crackers | pic:https://www.kroger.com/product/images/xlarge/front/0004400003111
+spam | 1937 | Spam | pic:https://www.kroger.com/product/images/xlarge/front/0003760013872
+kix | 1937 | Kix | pic:https://www.kroger.com/product/images/xlarge/front/0001600027567
+cheerios | 1941 | Cheerios | pic:https://www.kroger.com/product/images/xlarge/front/0001600050368
+wheatthins | 1947 | Wheat Thins | pic:https://www.kroger.com/product/images/xlarge/front/0004400000225
+cheetos | 1948 | Cheetos | pic:https://www.kroger.com/product/images/xlarge/front/0002840023981
+eggo | 1953 | Eggo waffles | pic:https://www.kroger.com/product/images/xlarge/front/0003800040260
+trix | 1954 | Trix | pic:https://www.kroger.com/product/images/xlarge/front/0001600016197
+cocoapuffs | 1956 | Cocoa Puffs | pic:https://www.kroger.com/product/images/xlarge/front/0001600016399
+life | 1961 | Life cereal | pic:https://www.kroger.com/product/images/xlarge/front/0003000031600
+goldfish | 1962 | Goldfish crackers reach America | pic:https://www.kroger.com/product/images/xlarge/front/0001410007523
+chipsahoy | 1963 | Chips Ahoy! | pic:https://www.kroger.com/product/images/xlarge/front/0004400000752
+froot | 1963 | Froot Loops | pic:https://www.kroger.com/product/images/xlarge/front/0003800021974
+capncrunch | 1963 | Cap'n Crunch | pic:https://www.kroger.com/product/images/xlarge/front/0003000057327
+poptarts | 1964 | Pop-Tarts | pic:https://www.kroger.com/product/images/xlarge/front/0003800022271
+nutella | 1964 | Nutella | pic:https://www.kroger.com/product/images/xlarge/front/0000980089226
+doritos | 1964 | Doritos | pic:https://www.kroger.com/product/images/xlarge/front/0002840077059
+luckycharms | 1964 | Lucky Charms | pic:https://www.kroger.com/product/images/xlarge/front/0001600012499
+bugles | 1966 | Bugles | pic:https://www.kroger.com/product/images/xlarge/front/0001600061270
+dingdongs | 1967 | Ding Dongs | pic:http://www.hostesscakes.com/hostesscakes/products/ding-dongs/98598/image-thumb__98598__schema_image/ding-dongs_00888109110611_C1C1.1a7ef48d.jpg
+pringles | 1968 | Pringles | pic:https://www.kroger.com/product/images/xlarge/front/0003800013841
+funyuns | 1969 | Funyuns | pic:https://www.kroger.com/product/images/xlarge/front/0002840031360
+nutterbutter | 1969 | Nutter Butter | pic:https://www.kroger.com/product/images/xlarge/front/0004400004106
+topramen | 1970 | Top Ramen | pic:https://www.kroger.com/product/images/xlarge/front/0007066206002
+cupnoodles | 1971 | Cup Noodles | pic:https://www.kroger.com/product/images/xlarge/front/0007066203003
+countchocula | 1971 | Count Chocula | pic:https://www.kroger.com/product/images/xlarge/front/0001600017822
+benjerry | 1978 | Ben & Jerry's | pic:https://www.kroger.com/product/images/xlarge/front/0007684010177
+honeynut | 1979 | Honey Nut Cheerios | pic:https://www.kroger.com/product/images/xlarge/front/0001600012479
+hotpockets | 1983 | Hot Pockets | pic:https://www.kroger.com/product/images/xlarge/front/0004369553509
+toastcrunch | 1984 | Cinnamon Toast Crunch | pic:https://www.kroger.com/product/images/xlarge/front/0001600012254
+toasterstrudel | 1985 | Toaster Strudel | pic:https://www.kroger.com/product/images/xlarge/front/0001800042698
+smartfood | 1985 | Smartfood popcorn | pic:https://www.kroger.com/product/images/xlarge/front/0002840002000
+piratesbooty | 1987 | Pirate's Booty | pic:https://www.kroger.com/product/images/xlarge/front/0001566577045
+lunchables | 1988 | Lunchables go nationwide | pic:https://www.kroger.com/product/images/xlarge/front/0004470036001
+teddygrahams | 1988 | Teddy Grahams | pic:https://www.kroger.com/product/images/xlarge/front/0004400002036
+dippindots | 1988 | Dippin' Dots | pic:https://www.kroger.com/product/images/xlarge/front/0007332105117
+dunkaroos | 1990 | Dunkaroos | pic:https://www.kroger.com/product/images/xlarge/front/0001600012928
+gushers | 1991 | Fruit Gushers | pic:https://prodcontent.gushers.com/wp-content/uploads/2023/03/Gushers-Variety-Pack-460x460-1.png
+clifbar | 1992 | Clif Bar | pic:https://www.kroger.com/product/images/xlarge/front/0072225266004
+digiorno | 1995 | DiGiorno pizza | pic:https://www.kroger.com/product/images/xlarge/front/0007192156768
+takis | 1999 | Takis | pic:https://www.kroger.com/product/images/xlarge/front/0075752800879
+kindbar | 2004 | Kind bars | pic:https://www.kindsnacks.com/sites/g/files/fnmzdf5536/files/migrate-product-files/a020719bce4f313a69d3a79df52dbb4f5c33403d.png
+chobani | 2007 | Chobani yogurt | pic:http://chobani.com/cdn/shop/files/chobani-greek-yogurt-strawberry-4.png?v=1794334771`,
   drinks: `
-drpepper | 1885 | Dr Pepper | file:Dr Pepper Dose 2024.jpg
+hires | 1876 | Hires Root Beer | Hires Root Beer
+budweiser | 1876 | Budweiser | pic:https://www.kroger.com/product/images/xlarge/front/0001820025000
+drpepper | 1885 | Dr Pepper | pic:https://s7d1.scene7.com/is/image/kdrp/DP_Regular_12oz_Can_Hero_Wet?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
 coke | 1886 | Coca-Cola | Coca-Cola
 pepsi | 1898 | Pepsi-Cola gets its name | file:Pepsi 355 ml, 591 ml, and 710 ml, Canada (obverse), 2026-03-05.jpg
-awroot | 1919 | A&W Root Beer | file:A&W Root Beer (14152516125).jpg
-koolaid | 1927 | Kool-Aid | food:0043000082201
-fanta | 1940 | Fanta | food:8847100560094
-tang | 1959 | Tang goes on sale | food:0043000059050
-sprite | 1961 | Sprite arrives in America | food:0049000050158
+millerhigh | 1903 | Miller High Life | pic:https://www.kroger.com/product/images/xlarge/front/0003410000005
+canadadry | 1904 | Canada Dry ginger ale | pic:https://www.kroger.com/product/images/xlarge/front/0007800005032
+ovaltine | 1904 | Ovaltine | pic:https://www.kroger.com/product/images/xlarge/front/0075174603212
+rccola | 1905 | RC Cola | pic:https://s7d1.scene7.com/is/image/kdrp/RC_Cola_12oz_Can_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+crush | 1911 | Orange Crush | pic:https://s7d1.scene7.com/is/image/kdrp/CR_Orange_20oz_Ripple_Dry1?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+cheerwine | 1917 | Cheerwine | pic:https://www.kroger.com/product/images/xlarge/front/0007092500027
+awroot | 1919 | A&W Root Beer | pic:https://s7d1.scene7.com/is/image/kdrp/AW_RootBeer_12oz_Can_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+ibc | 1919 | IBC Root Beer | pic:https://s7d1.scene7.com/is/image/kdrp/IB_RootBeer_CaneSugar_12oz_Glass_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+nehi | 1924 | Nehi | pic:https://s7d1.scene7.com/is/image/kdrp/NH_Peach_20oz_Splash_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+corona | 1925 | Corona beer | pic:https://www.coronausa.com/cdn/shop/files/corona-extra-menu_1200x.png?v=1614355250
+koolaid | 1927 | Kool-Aid | pic:https://www.kroger.com/product/images/xlarge/front/0007047018959
+yoohoo | 1928 | Yoo-hoo | pic:https://s7d1.scene7.com/is/image/kdrp/YH_Chocolate_15.5oz_Glass_Dry1?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+v8 | 1933 | V8 juice | pic:https://www.kroger.com/product/images/xlarge/front/0005100012157
+hawaiianpunch | 1934 | Hawaiian Punch | pic:https://s7d1.scene7.com/is/image/kdrp/HP_FruitJuicyRed_20oz_Ripple_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+bigred | 1937 | Big Red | pic:https://s7d1.scene7.com/is/image/kdrp/BR_BigRed_2L_ISO_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+squirt | 1938 | Squirt | pic:https://s7d1.scene7.com/is/image/kdrp/SQ_GrapefruitSoda_12oz_Can_Dry?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+nescafe | 1938 | Nescafé | pic:https://www.kroger.com/product/images/xlarge/front/0002800091960
+fanta | 1940 | Fanta | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/fanta/product-landing-page/fanta-plp-prod-orange-allbreakpoints.png
+nesquik | 1948 | Nesquik | pic:https://www.kroger.com/product/images/xlarge/front/0002800036120
+tang | 1959 | Tang goes on sale | pic:https://www.kroger.com/product/images/xlarge/front/0004300003227
+sprite | 1961 | Sprite arrives in America | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/sprite/brand-landing-page/sprite-blp-prod-original-allbreakpoints.png
+swissmiss | 1961 | Swiss Miss cocoa | pic:https://www.kroger.com/product/images/xlarge/front/0061124738683
 tab | 1963 | Tab | file:Tab can.png
-gatorade | 1965 | Gatorade | file:GSeries.jpg
-caprisun | 1969 | Capri Sun | food:4000177012529
-snapple | 1972 | Snapple | food:0076183323748
-dietcoke | 1982 | Diet Coke | file:Diet Coke Products.JPG
-redbull | 1987 | Red Bull | file:Red Bull energy drinks.jpg
+sunnyd | 1963 | SunnyD | pic:https://www.kroger.com/product/images/xlarge/front/0005020000880
+dietpepsi | 1964 | Diet Pepsi | pic:https://www.kroger.com/product/images/xlarge/front/0001200000050
+gatorade | 1965 | Gatorade | pic:https://www.kroger.com/product/images/xlarge/front/0005200000901
+fresca | 1966 | Fresca | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/fresca/fresca-plp-prod-grapefruit-allbreakpoints.png
+slurpee | 1966 | Slurpee | Slurpee
+caprisun | 1969 | Capri Sun | pic:https://www.kroger.com/product/images/xlarge/front/0008768400107
+snapple | 1972 | Snapple | pic:https://s7d1.scene7.com/is/image/kdrp/26-3598_910567_SN_Tea_Lemon_16oz_Glass_Hero_Hero_Dry_r1?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+millerlite | 1975 | Miller Lite | pic:https://www.millerlite.com/sites/millerlite/files/inline-images/ML%20can_0%20%281%29_0.png
+countrytime | 1975 | Country Time lemonade | pic:https://cdn.allotta.io/image/upload/v1712525621/dxp-images/brands/products/00043000951170-lemonade-naturally-flavored-powdered-drink-mix/marketing-view-color-front_b52e96610c5bddae40a64551c67ab1128b96cb0a_eab882932c7d794376902edf3175658a.png
+juicyjuice | 1977 | Juicy Juice | pic:https://juicyjuice.com/wp-content/uploads/2025/03/apple-64-oz.png
+coorslight | 1978 | Coors Light | pic:https://www.coorslight.com/sites/coorslight/files/inline-images/coorslight-can.png
+melloyello | 1979 | Mello Yello | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/mello-yello/en_melloyello_prod_12oz__750x750_v1.jpg
+sunkist | 1979 | Sunkist orange soda | pic:https://s7d1.scene7.com/is/image/kdrp/SK_Orange_12oz_Can_Wet?$Dynamic-PublicURL-PNG$&wid=1200&hei=1200
+lacroix | 1980 | LaCroix | file:La Croix can.png
+dietcoke | 1982 | Diet Coke | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/diet-coke/pdp-updates/dko-prod-og.png
+budlight | 1982 | Bud Light | pic:https://www.kroger.com/product/images/xlarge/front/0001820025001
+crystallight | 1984 | Crystal Light | pic:https://cdn.allotta.io/image/upload/v1769203641/dxp-images/brands/products/00043000945025-lemonade-powdered-drink-mix/marketing-view-color-front_content-hub-11996324_f2805e6f10731c30f0ea2b3333ae99fc.png
+samadams | 1984 | Samuel Adams beer | pic:https://www.kroger.com/product/images/xlarge/front/0008769200005
+cherrycoke | 1985 | Cherry Coke | pic:https://www.coca-cola.com/content/dam/onexp/us/en/offerings/coca-cola/year-of-cherry/ko-prod-flavors-cherry.jpg
+newcoke | 1985 | New Coke | New Coke
+jolt | 1985 | Jolt Cola | Jolt Cola
+redbull | 1987 | Red Bull | pic:https://www.kroger.com/product/images/xlarge/front/0061126981899
+powerade | 1988 | Powerade | pic:https://www.kroger.com/product/images/xlarge/front/0004900004575
 crystalpepsi | 1992 | Crystal Pepsi | food:01266805
-frappuccino | 1995 | Starbucks Frappuccino | food:01218002
-monster | 2002 | Monster Energy | food:4265178570816`,
+arizona | 1992 | AriZona iced tea | pic:https://www.kroger.com/product/images/xlarge/front/0061300871526
+aquafina | 1994 | Aquafina water | pic:https://www.kroger.com/product/images/xlarge/front/0001200000159
+fruitopia | 1994 | Fruitopia | Fruitopia
+frappuccino | 1995 | Starbucks Frappuccino | pic:https://www.kroger.com/product/images/xlarge/front/0001200000649
+fijiwater | 1996 | Fiji Water | pic:https://www.kroger.com/product/images/xlarge/front/0063256500001
+kcup | 1998 | Keurig K-Cups | pic:https://www.kroger.com/product/images/xlarge/front/0004300006503
+dasani | 1999 | Dasani water | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/dasani/dasani-plp-prod-og-allbreakpoints.png
+vitaminwater | 2000 | Vitaminwater | pic:https://www.kroger.com/product/images/xlarge/front/0078616200374
+rockstar | 2001 | Rockstar energy drink | pic:https://www.kroger.com/product/images/xlarge/front/0081809400858
+codered | 2001 | Mountain Dew Code Red | pic:https://www.kroger.com/product/images/xlarge/front/0001200010542
+monster | 2002 | Monster Energy | pic:https://www.kroger.com/product/images/xlarge/front/0007084781116
+vanillacoke | 2002 | Vanilla Coke | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/coca-cola-flavors/plp-product-images/ko-flavors-prod-vanilla.png
+fivehour | 2004 | 5-hour Energy | pic:https://cdn.shopify.com/s/files/1/0603/7304/1335/files/00719410744007_B1L1.png?v=1798042077
+bajablast | 2004 | Baja Blast | pic:https://www.kroger.com/product/images/xlarge/front/0001200013031
+celsius | 2004 | Celsius | pic:https://www.kroger.com/product/images/xlarge/front/0088939200041
+cokezero | 2005 | Coke Zero | pic:https://www.coca-cola.com/content/dam/onexp/us/en/brands/coca-cola-zero/kozs-prod-og.png
+whiteclaw | 2016 | White Claw | pic:https://www.whiteclaw.com/wp-content/uploads/2025/02/Black-Cherry_383-x-800_1.png?t=1797258395812
+bubly | 2018 | Bubly | pic:https://www.kroger.com/product/images/xlarge/front/0001200017127
+liquiddeath | 2019 | Liquid Death | pic:https://www.kroger.com/product/images/xlarge/front/0086000002390
+prime | 2022 | Prime Hydration | pic:https://cdn.shopify.com/s/files/1/0609/9356/9009/files/PRIME_hydration_1serve_16.9oz_US_CollectorSeries_00000.png?v=1748550723`,
   films: `
 snowwhite | 1937 | Snow White | Snow White and the Seven Dwarfs (1937 film)
 oz | 1939 | The Wizard of Oz | The Wizard of Oz
@@ -469,17 +741,147 @@ mandalorian | 2019 | The Mandalorian, season one | tv:#38963
 tedlasso | 2020 | Ted Lasso, season one | tv:#44458
 squidgame | 2021 | Squid Game, season one | tv:#43687`,
   albums: `
-petsounds | 1966 | Pet Sounds | album:Pet Sounds/The Beach Boys
-abbeyroad | 1969 | Abbey Road | album:Abbey Road/The Beatles
-darkside | 1973 | The Dark Side of the Moon | album:The Dark Side of the Moon/Pink Floyd
-hotelcal | 1976 | Hotel California | album:Hotel California/Eagles
-rumours | 1977 | Rumours | album:Rumours/Fleetwood Mac
-thriller | 1982 | Thriller | album:Thriller/Michael Jackson
-bornusa | 1984 | Born in the U.S.A. | album:Born in the U.S.A./Bruce Springsteen
-nevermind | 1991 | Nevermind | album:Nevermind/Nirvana
-jagged | 1995 | Jagged Little Pill | album:Jagged Little Pill/Alanis Morissette
-backtoblack | 2006 | Back to Black | album:Back to Black/Amy Winehouse
-adele21 | 2011 | 21 by Adele | album:21/Adele`,
+elvis56 | 1956 | Elvis Presley's first album | album:#2ebeec96-6ef7-3d4d-943c-0b4a2af1d7cc
+kindofblue | 1959 | Kind of Blue by Miles Davis | album:#8e8a594f-2175-38c7-a871-abb68ec363e7
+freewheelin | 1963 | The Freewheelin' Bob Dylan by Bob Dylan | album:#169b62aa-c3a5-3ed9-bed1-cc47c4bc51ad
+meetbeatles | 1964 | Meet the Beatles! by The Beatles | album:#c2c696fc-6beb-3dfb-bb15-7bb021ebeb5d
+harddays | 1964 | A Hard Day's Night by The Beatles | album:#06281c4d-112d-33b0-a25b-df63b420eae7
+highway61 | 1965 | Highway 61 Revisited by Bob Dylan | album:#fb48b1dc-412f-36aa-8820-1023c08c46c6
+rubbersoul | 1965 | Rubber Soul by The Beatles | album:#dca03435-8adb-30a5-ba82-5a162267ff38
+petsounds | 1966 | Pet Sounds by The Beach Boys | album:Pet Sounds/The Beach Boys
+revolver | 1966 | Revolver by The Beatles | album:#72d15666-99a7-321e-b1f3-a3f8c09dff9f
+sgtpepper | 1967 | Sgt. Pepper's Lonely Hearts Club Band by The Beatles | album:#9f7a4c28-8fa2-3113-929c-c47a9f7982c3
+thedoors | 1967 | The Doors' first album | album:#8ebffd15-06c3-3b88-a761-ec18c5513287
+experienced | 1967 | Are You Experienced by The Jimi Hendrix Experience | album:#da40e720-2097-3730-8a7f-0c2ddbff4a96
+folsom | 1968 | At Folsom Prison by Johnny Cash | album:#6b4ea595-3378-3019-be5f-058412670791
+whitealbum | 1968 | The Beatles' White Album | album:#055be730-dcad-31bf-b550-45ba9c202aa3
+cheapthrills | 1968 | Cheap Thrills by Big Brother and the Holding Company | album:#02de8887-e93b-3ea6-8b6d-de072a159bba
+abbeyroad | 1969 | Abbey Road by The Beatles | album:Abbey Road/The Beatles
+ledzep1 | 1969 | Led Zeppelin's first album | album:#0f18ec88-aa87-38a9-8a65-f03d81763560
+tommy | 1969 | Tommy by The Who | album:#0e587339-406a-3d21-8678-73e46e250379
+letitbleed | 1969 | Let It Bleed by The Rolling Stones | album:#784c0edd-0f37-33a2-9ca5-dff87b4f999c
+letitbe | 1970 | Let It Be by The Beatles | album:#bff544a7-56e0-3ed6-9e0f-3b676cca9111
+dejavu | 1970 | Déjà Vu by Crosby, Stills, Nash & Young | album:#3412fd44-c6e6-3a3b-b91a-964a055192ec
+paranoid | 1970 | Paranoid by Black Sabbath | album:#cc053745-c447-3566-8f27-bed5438c9133
+abraxas | 1970 | Abraxas by Santana | album:#43424c73-fc58-36b0-b9cf-f8b057ac0603
+tapestry | 1971 | Tapestry by Carole King | album:#6e4f39e6-3403-39d7-81c6-8e61a990d509
+whatsgoingon | 1971 | What's Going On by Marvin Gaye | album:#c1fa4d2c-ec62-37d5-b01d-6df7f8fd2c90
+stickyfingers | 1971 | Sticky Fingers by The Rolling Stones | album:#4a4213d0-f224-3d51-bcca-476f61162681
+ledzep4 | 1971 | Led Zeppelin IV by Led Zeppelin | album:#2e61da88-39e9-3473-81d2-c964cb394952
+bluejoni | 1971 | Blue by Joni Mitchell | album:#42d725fb-a8b7-388c-8866-3b02789af326
+harvest | 1972 | Harvest by Neil Young | album:#b25419cf-71bf-3a54-8cd4-2161c61056a0
+exile | 1972 | Exile on Main St. by The Rolling Stones | album:#4838a3c9-fd2b-30a5-83eb-e32545b5d7fc
+ziggy | 1972 | Ziggy Stardust by David Bowie | album:#6c9ae3dd-32ad-472c-96be-69d0a3536261
+darkside | 1973 | The Dark Side of the Moon by Pink Floyd | album:The Dark Side of the Moon/Pink Floyd
+yellowbrick | 1973 | Goodbye Yellow Brick Road by Elton John | album:#80df0f1b-4ce7-348a-aa1b-0d31ebff111a
+innervisions | 1973 | Innervisions by Stevie Wonder | album:#e626b377-74c5-3b97-8f16-8cef5e1c04ea
+bandonrun | 1973 | Band on the Run by Paul McCartney and Wings | album:#2b678170-1c4e-3e61-b18c-f889fc1537b3
+bloodtracks | 1975 | Blood on the Tracks by Bob Dylan | album:#9c1b8072-eb1d-33d2-af8c-984d46e40902
+wishyouwere | 1975 | Wish You Were Here by Pink Floyd | album:#1a272023-10d3-38ee-bab3-317b55fcc21d
+horses | 1975 | Horses by Patti Smith | album:#ff8f533c-3cb3-3877-9209-11f433edaad2
+kissalive | 1975 | Alive! by Kiss | album:#aa876c87-138c-339b-8176-abacb4e45259
+hotelcal | 1976 | Hotel California by Eagles | album:Hotel California/Eagles
+frampton | 1976 | Frampton Comes Alive! by Peter Frampton | album:#cbf9819e-4a0b-35f1-9b1c-ab34764cf10c
+songskeylife | 1976 | Songs in the Key of Life by Stevie Wonder | album:#ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f
+bostonlp | 1976 | Boston's first album | album:#f0371fc4-3e22-3d8d-8ce3-4af873ea6f1c
+ramones | 1976 | The Ramones' first album | album:#7de1e321-4a53-3feb-b83e-f1dab88bf952
+rumours | 1977 | Rumours by Fleetwood Mac | album:Rumours/Fleetwood Mac
+batouthell | 1977 | Bat Out of Hell by Meat Loaf | album:#47616c4c-5d4b-30f6-83bc-60e1c696b099
+feverlp | 1977 | Saturday Night Fever soundtrack | album:#6e9a06a8-c8bb-3ea9-877a-417e74bb1c2e
+bollocks | 1977 | Never Mind the Bollocks by Sex Pistols | album:#e959a4b3-6306-3c45-9df6-e7241dae9ea3
+stranger-albums | 1977 | The Stranger by Billy Joel | album:#735bcee6-6be6-3957-af15-d21ba2bd355b
+aja | 1977 | Aja by Steely Dan | album:#8588c5a5-b491-37a4-8d51-2227346a072e
+thecars | 1978 | The Cars' first album | album:#36172f3d-9b55-37f1-9fd4-0cbd2f3af0ce
+parallellines | 1978 | Parallel Lines by Blondie | album:#0c1a4d70-5926-3ae8-aa25-466fe65639fe
+vanhalen | 1978 | Van Halen's first album | album:#43a0e8b5-6059-397f-81e6-b8df5a648496
+greaselp | 1978 | Grease soundtrack | album:#61cb81de-fc03-3437-8ba0-216730ff9c03
+londoncalling | 1979 | London Calling by The Clash | album:#8d73e45e-7ca1-3cb4-ae28-6da76196c17c
+offthewall | 1979 | Off the Wall by Michael Jackson | album:#ee749c63-5699-38e0-b565-7e84414648d9
+thewall | 1979 | The Wall by Pink Floyd | album:#f2026101-945b-3d05-9ef4-aa718fc3feef
+breakfastus | 1979 | Breakfast in America by Supertramp | album:#d584f7e7-55b4-39a1-87e9-af3b86773132
+backinblack | 1980 | Back in Black by AC/DC | album:#d3bc1a64-7561-3787-b680-0003aa50f8f1
+doublefantasy | 1980 | Double Fantasy by John Lennon and Yoko Ono | album:#790ec782-7344-366c-af67-4a427bcaf991
+escapelp | 1981 | Escape by Journey | album:#89ed7ed6-4292-3892-b0de-c9c27005c08d
+tattooyou | 1981 | Tattoo You by The Rolling Stones | album:#fdbc4f51-817d-33ab-af9f-4bcc22286932
+thriller | 1982 | Thriller by Michael Jackson | album:Thriller/Michael Jackson
+rio | 1982 | Rio by Duran Duran | album:#3c638420-8208-3c01-b723-f061b10e3f3a
+synchronicity | 1983 | Synchronicity by The Police | album:#f6df6292-fd40-37c3-bd61-22c53abfe773
+sounusual | 1983 | She's So Unusual by Cyndi Lauper | album:#46d415e9-39b7-3978-9e3d-d9d8a32c6751
+bornusa | 1984 | Born in the U.S.A. by Bruce Springsteen | album:Born in the U.S.A./Bruce Springsteen
+purplerain | 1984 | Purple Rain by Prince | album:#b93a7c47-a6d4-33f2-9034-53fdd991f4ba
+brothersarms | 1985 | Brothers in Arms by Dire Straits | album:#b02f651e-32a1-30ae-bc23-070b59170278
+graceland | 1986 | Graceland by Paul Simon | album:#19847822-1430-3380-9cf1-bc45545b34ac
+slippery | 1986 | Slippery When Wet by Bon Jovi | album:#f07346e6-c889-33b8-83c8-ad987d7b14f6
+licensedill | 1986 | Licensed to Ill by Beastie Boys | album:#57f5e7c8-2a6e-34a0-b4cd-0e77695bc36f
+raisinghell | 1986 | Raising Hell by Run-DMC | album:#a209c0a5-e9b2-37ff-a76d-df5bc405a0e8
+joshuatree | 1987 | The Joshua Tree by U2 | album:#6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d
+appetite | 1987 | Appetite for Destruction by Guns N' Roses | album:#a0b94d0a-210b-4b15-bd1d-93be2196c14a
+badlp | 1987 | Bad by Michael Jackson | album:#a5711a77-42d1-3f4c-830c-e27a96f0800f
+hysteria | 1987 | Hysteria by Def Leppard | album:#12fa3845-7c62-36e5-a8da-8be137155a72
+compton | 1988 | Straight Outta Compton by N.W.A | album:#fed1608d-80b7-38d2-aeb8-c6357f0d4c23
+likeaprayer | 1989 | Like a Prayer by Madonna | album:#1f75a8df-176c-3d23-8f1f-b0c8935682ec
+fullmoon | 1989 | Full Moon Fever by Tom Petty | album:#ffbef03e-3651-39db-8a2f-e140dc5aa219
+nevermind | 1991 | Nevermind by Nirvana | album:Nevermind/Nirvana
+tenlp | 1991 | Ten by Pearl Jam | album:#cea5d18a-1924-3cda-bebc-38933834b25d
+blackalbum | 1991 | Metallica's Black Album | album:#e8f70201-8899-3f0c-9e07-5d6495bc8046
+achtung | 1991 | Achtung Baby by U2 | album:#744c7a1b-ac79-35c4-bd92-7e2c6a24c8d8
+bloodsugar | 1991 | Blood Sugar Sex Magik by Red Hot Chili Peppers | album:#68bee70d-b425-3813-aca7-dd7b912c3d11
+ropinwind | 1991 | Ropin' the Wind by Garth Brooks | album:#0532c91d-e099-3d5c-8fac-4711035f7297
+bodyguard | 1992 | The Bodyguard soundtrack | album:#9577b974-cce5-35b2-82d0-0969e5484a73
+siamese | 1993 | Siamese Dream by The Smashing Pumpkins | album:#a159e102-18bb-42ca-a59e-5f96a7eff241
+dookie | 1994 | Dookie by Green Day | album:#314cffd4-daa5-3337-85e5-e54165a96113
+illmatic | 1994 | Illmatic by Nas | album:#28298e2c-4d70-3eed-a0f5-a3280c662b3d
+readytodie | 1994 | Ready to Die by The Notorious B.I.G. | album:#5afcfeac-118a-35e6-af0d-35ec9003354d
+crazysexy | 1994 | CrazySexyCool by TLC | album:#3d886c06-a4c7-3431-be87-2b2940f07acd
+bluealbum | 1994 | Weezer's Blue Album | album:#c7b245c9-8099-32ea-af95-893acedde2cf
+jagged | 1995 | Jagged Little Pill by Alanis Morissette | album:Jagged Little Pill/Alanis Morissette
+morningglory | 1995 | (What's the Story) Morning Glory? by Oasis | album:#cc7e6348-cc55-31fa-aeb2-748a46a81cb3
+tragic | 1995 | Tragic Kingdom by No Doubt | album:#04b0b075-bed7-388b-b44b-cf34077ad96c
+thescore | 1996 | The Score by Fugees | album:#dd2203dd-a149-316b-ad7f-a303dc4fc459
+spicelp | 1996 | Spice by Spice Girls | album:#4180845c-8700-3fda-af8f-0b9f3a932009
+comeonover | 1997 | Come On Over by Shania Twain | album:#45bcf3e0-a274-3bdd-9130-299a5ef780ea
+okcomputer | 1997 | OK Computer by Radiohead | album:#b1392450-e666-3926-a536-22c65f834433
+laurynhill | 1998 | The Miseducation of Lauryn Hill by Lauryn Hill | album:#8691d12c-abd8-385c-b1eb-d841190124f7
+californication | 1999 | Californication by Red Hot Chili Peppers | album:#ca5dfcc3-83fb-3eee-9061-c27296b77b2c
+supernatural | 1999 | Supernatural by Santana | album:#70e23797-9da2-33bb-be6f-a85e7b581b69
+enemastate | 1999 | Enema of the State by Blink-182 | album:#cd367c59-eb86-384b-bbc7-62f6d2d677b9
+mmlp | 2000 | The Marshall Mathers LP by Eminem | album:#b0fa91c8-0996-38f1-ab84-797f58d7c4eb
+stankonia | 2000 | Stankonia by Outkast | album:#00d2cd53-21c9-3738-b683-56847b7b0040
+nostrings | 2000 | No Strings Attached by NSYNC | album:#a648d0c2-1438-33d0-87d2-5fbab3c0990a
+parachutes | 2000 | Parachutes by Coldplay | album:#1dc4c347-a1db-32aa-b14f-bc9cc507b843
+hybridtheory | 2000 | Hybrid Theory by Linkin Park | album:#b5b4bb4b-8ba5-3acf-88cb-4cae2699d8da
+songsaminor | 2001 | Songs in A Minor by Alicia Keys | album:#5701e04b-efc2-3429-b8af-c6596f1d08cf
+comeaway | 2002 | Come Away with Me by Norah Jones | album:#6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8
+getrich | 2003 | Get Rich or Die Tryin' by 50 Cent | album:#f624ead2-e4ba-4e52-bea5-4362b1c67b14
+elephantlp | 2003 | Elephant by The White Stripes | album:#d85b9684-4277-3565-b89b-115c8b4b7fd3
+collegedrop | 2004 | The College Dropout by Kanye West | album:#8a01217e-6947-3927-a39b-6691104694f1
+americanidiot | 2004 | American Idiot by Green Day | album:#de9bf827-a9b0-348b-a7c9-556c03c3fb07
+usherconf | 2004 | Confessions by Usher | album:#0ee013ee-5f59-35d5-b6b8-26a0cb3e4372
+hotfuss | 2004 | Hot Fuss by The Killers | album:#e8c09b4e-33ae-368b-8f70-24b4e14fb9ad
+backtoblack | 2006 | Back to Black by Amy Winehouse | album:Back to Black/Amy Winehouse
+blackparade | 2006 | The Black Parade by My Chemical Romance | album:#bcba43e7-2f72-3b60-b234-577e77fd2d9e
+goodgirl | 2007 | Good Girl Gone Bad by Rihanna | album:#7e48f018-b774-32e6-a68b-b42db04535c0
+fearless | 2008 | Fearless by Taylor Swift | album:#63eba062-847c-3b73-8b0f-6baf27bba6fa
+thefame | 2008 | The Fame by Lady Gaga | album:#e5495719-b3ad-3eea-a533-fb70af43c23d
+vivalavida | 2008 | Viva la Vida by Coldplay | album:#a1084754-8bb5-3ebc-bbd2-6a27d48e798a
+teenagedream | 2010 | Teenage Dream by Katy Perry | album:#e6f683c9-fc85-412c-a352-d6e411fc2603
+adele21 | 2011 | 21 by Adele | album:21/Adele
+borntodie | 2012 | Born to Die by Lana Del Rey | album:#4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc
+randomaccess | 2013 | Random Access Memories by Daft Punk | album:#aa997ea0-2936-40bd-884d-3af8a0e064dc
+ts1989 | 2014 | 1989 by Taylor Swift | album:#4d9ec1c2-58ec-48a4-aa0a-916718adead0
+adele25 | 2015 | 25 by Adele | album:#5537624c-3d2f-4f5c-8099-df916082c85c
+hamilton | 2015 | Hamilton cast recording | album:#4c615b1c-5af9-432b-9342-e39137ade143
+topimp | 2015 | To Pimp a Butterfly by Kendrick Lamar | album:#d9103c72-3807-4378-9ce7-b6f3e8fdd547
+lemonadelp | 2016 | Lemonade by Beyoncé | album:#c1f22e07-7bdf-4a4f-8b50-7747c1091ef6
+dividelp | 2017 | Divide by Ed Sheeran | album:#e05f9927-e24b-41c5-928d-d0e008a12444
+goldenhour | 2018 | Golden Hour by Kacey Musgraves | album:#56713bde-f9de-4097-bbe3-41d9d7af32c4
+fallasleep | 2019 | When We All Fall Asleep, Where Do We Go? by Billie Eilish | album:#72375978-a9a1-4254-b957-85565c716b7e
+folklore | 2020 | Folklore by Taylor Swift | album:#f1d08326-c23b-4b43-be3b-20b33ab10bf6
+sourlp | 2021 | Sour by Olivia Rodrigo | album:#2ae2e504-7116-4b4f-b632-9748bb18ccd2
+harryshouse | 2022 | Harry's House by Harry Styles | album:#d712ba0e-25fa-4c03-aecd-ec0c100deba5
+midnights | 2022 | Midnights by Taylor Swift | album:#0dcc84fb-c592-46e9-ba92-a52bb44dd553
+cowboycarter | 2024 | Cowboy Carter by Beyoncé | album:#fa566e7b-254a-4fab-8aa5-ebcb7592d7f2
+shortsweet | 2024 | Short n' Sweet by Sabrina Carpenter | album:#c8bea388-c195-4177-bf9b-7469f6e695a1`,
   songs: `
 whitechristmas | 1942 | White Christmas by Bing Crosby | Bing Crosby
 clock | 1954 | Rock Around the Clock by Bill Haley | Bill Haley
@@ -598,14 +1000,127 @@ espresso | 2024 | Espresso by Sabrina Carpenter | Sabrina Carpenter`,
   games: `
 pong | 1972 | Pong | Pong
 invaders | 1978 | Space Invaders | Space Invaders
+asteroids | 1979 | Asteroids | Asteroids (video game)
 pacman | 1980 | Pac-Man | Pac-Man
+galaga | 1981 | Galaga | Galaga
+donkeykong | 1981 | Donkey Kong | Donkey Kong (1981 video game)
+frogger | 1981 | Frogger | Frogger
+defender | 1981 | Defender | Defender (1981 video game)
+qbert | 1982 | Q*bert | Q*bert
+digdug | 1982 | Dig Dug | Dig Dug
+pitfall | 1982 | Pitfall! | Pitfall!
+joust | 1982 | Joust | Joust (video game)
+poleposition | 1982 | Pole Position | Pole Position (video game)
+dragonslair | 1983 | Dragon's Lair | Dragon's Lair (1983 video game)
+duckhunt | 1984 | Duck Hunt | Duck Hunt
+excitebike | 1984 | Excitebike | Excitebike
 mario | 1985 | Super Mario Bros. | Super Mario Bros.
+gauntlet | 1985 | Gauntlet | Gauntlet (1985 video game)
+carmen | 1985 | Where in the World Is Carmen Sandiego? | Where in the World Is Carmen Sandiego? (1985 video game)
+paperboy | 1985 | Paperboy | Paperboy (video game)
+zelda | 1986 | The Legend of Zelda | The Legend of Zelda (video game)
+metroid | 1986 | Metroid | Metroid (video game)
+castlevania | 1986 | Castlevania | Castlevania (1986 video game)
+bubblebobble | 1986 | Bubble Bobble | Bubble Bobble (video game)
+contra | 1987 | Contra | Contra (video game)
+megaman | 1987 | Mega Man | Mega Man (1987 video game)
+doubledragon | 1987 | Double Dragon | Double Dragon (video game)
+finalfantasy | 1987 | Final Fantasy | Final Fantasy (video game)
+mario3 | 1988 | Super Mario Bros. 3 | Super Mario Bros. 3
+princeofpersia | 1989 | Prince of Persia | Prince of Persia (1989 video game)
+simcity | 1989 | SimCity | SimCity (1989 video game)
+gbtetris | 1989 | Tetris on the Game Boy | Tetris (Game Boy video game)
+marioworld | 1990 | Super Mario World | Super Mario World
+solitaire | 1990 | Solitaire on Windows | Microsoft Solitaire
 sonic | 1991 | Sonic the Hedgehog | Sonic the Hedgehog (1991 video game)
+lemmings | 1991 | Lemmings | Lemmings (video game)
+streetfighter2 | 1991 | Street Fighter II | Street Fighter II
+civilization | 1991 | Civilization | Civilization (video game)
+mortalkombat | 1992 | Mortal Kombat | Mortal Kombat (1992 video game)
+mariokart | 1992 | Super Mario Kart | Super Mario Kart
+kirby | 1992 | Kirby's Dream Land | Kirby's Dream Land
 doom | 1993 | Doom | Doom (1993 video game)
+nbajam | 1993 | NBA Jam | NBA Jam (1993 video game)
+starfox | 1993 | Star Fox | Star Fox (1993 video game)
+myst | 1993 | Myst | Myst
+dkcountry | 1994 | Donkey Kong Country | Donkey Kong Country
+warcraft | 1994 | Warcraft | Warcraft: Orcs & Humans
+earthwormjim | 1994 | Earthworm Jim | Earthworm Jim (video game)
+chronotrigger | 1995 | Chrono Trigger | Chrono Trigger
+twistedmetal | 1995 | Twisted Metal | Twisted Metal (1995 video game)
+mario64 | 1996 | Super Mario 64 | Super Mario 64
+tombraider | 1996 | Tomb Raider | Tomb Raider (1996 video game)
+crash | 1996 | Crash Bandicoot | Crash Bandicoot (video game)
+quake | 1996 | Quake | Quake (video game)
+residentevil | 1996 | Resident Evil | Resident Evil (1996 video game)
+pokemonred | 1996 | The first Pokémon games | Pokémon Red, Blue, and Yellow
+mariokart64 | 1996 | Mario Kart 64 | Mario Kart 64
 goldeneye | 1997 | GoldenEye 007 | GoldenEye 007 (1997 video game)
+ff7 | 1997 | Final Fantasy VII | Final Fantasy VII
+granturismo | 1997 | Gran Turismo | Gran Turismo (1997 video game)
+ageofempires | 1997 | Age of Empires | Age of Empires (video game)
+gta1 | 1997 | The first Grand Theft Auto | Grand Theft Auto (video game)
+ocarina | 1998 | Zelda: Ocarina of Time | The Legend of Zelda: Ocarina of Time
+halflife | 1998 | Half-Life | Half-Life (video game)
+starcraft | 1998 | StarCraft | StarCraft (video game)
+metalgear | 1998 | Metal Gear Solid | Metal Gear Solid (1998 video game)
+banjo | 1998 | Banjo-Kazooie | Banjo-Kazooie (video game)
+spyro | 1998 | Spyro the Dragon | Spyro the Dragon
+ddr | 1998 | Dance Dance Revolution | Dance Dance Revolution (1998 video game)
+smashbros | 1999 | Super Smash Bros. | Super Smash Bros. (video game)
+tonyhawk | 1999 | Tony Hawk's Pro Skater | Tony Hawk's Pro Skater (video game)
+rct | 1999 | RollerCoaster Tycoon | RollerCoaster Tycoon (video game)
+silenthill | 1999 | Silent Hill | Silent Hill (video game)
 sims | 2000 | The Sims | The Sims (video game)
+diablo2 | 2000 | Diablo II | Diablo II
+halo | 2001 | Halo | Halo: Combat Evolved
+gta3 | 2001 | Grand Theft Auto III | Grand Theft Auto III
+luigi | 2001 | Luigi's Mansion | Luigi's Mansion
+kingdomhearts | 2002 | Kingdom Hearts | Kingdom Hearts (video game)
+vicecity | 2002 | Grand Theft Auto: Vice City | Grand Theft Auto: Vice City
+callofduty | 2003 | Call of Duty | Call of Duty (video game)
+wow | 2004 | World of Warcraft | World of Warcraft
+halo2 | 2004 | Halo 2 | Halo 2
+sanandreas | 2004 | Grand Theft Auto: San Andreas | Grand Theft Auto: San Andreas
+guitarhero | 2005 | Guitar Hero | Guitar Hero (video game)
+godofwar | 2005 | God of War | God of War (2005 video game)
+nintendogs | 2005 | Nintendogs | Nintendogs
+brainage | 2005 | Brain Age | Brain Age: Train Your Brain in Minutes a Day!
 wiisports | 2006 | Wii Sports | Wii Sports
-angrybirds | 2009 | Angry Birds | Angry Birds (video game)`,
+gearsofwar | 2006 | Gears of War | Gears of War (video game)
+roblox | 2006 | Roblox | file:ROBLOX 2010 Logo.svg
+halo3 | 2007 | Halo 3 | Halo 3
+portal | 2007 | Portal | Portal (video game)
+bioshock | 2007 | BioShock | BioShock
+assassins | 2007 | Assassin's Creed | Assassin's Creed (video game)
+rockband | 2007 | Rock Band | Rock Band (video game)
+mariogalaxy | 2007 | Super Mario Galaxy | Super Mario Galaxy
+wiifit | 2007 | Wii Fit | Wii Fit
+gta4 | 2008 | Grand Theft Auto IV | Grand Theft Auto IV
+mariokartwii | 2008 | Mario Kart Wii | Mario Kart Wii
+angrybirds | 2009 | Angry Birds | Angry Birds (video game)
+pvz | 2009 | Plants vs. Zombies | Plants vs. Zombies (video game)
+farmville | 2009 | FarmVille | FarmVille
+justdance | 2009 | Just Dance | Just Dance (video game)
+wordsfriends | 2009 | Words with Friends | Words with Friends
+reddead | 2010 | Red Dead Redemption | Red Dead Redemption
+fruitninja | 2010 | Fruit Ninja | Fruit Ninja
+minecraft | 2011 | Minecraft's full release | file:Minecraft Creeper (Crop).png
+skyrim | 2011 | Skyrim | The Elder Scrolls V: Skyrim
+templerun | 2011 | Temple Run | Temple Run
+candycrush | 2012 | Candy Crush Saga | Candy Crush Saga
+gta5 | 2013 | Grand Theft Auto V | Grand Theft Auto V
+lastofus | 2013 | The Last of Us | The Last of Us (video game)
+flappybird | 2013 | Flappy Bird | Flappy Bird
+splatoon | 2015 | Splatoon | Splatoon (video game)
+rocketleague | 2015 | Rocket League | Rocket League
+pokemongo | 2016 | Pokémon Go | Pokémon Go
+botw | 2017 | Zelda: Breath of the Wild | The Legend of Zelda: Breath of the Wild
+fortnite | 2017 | Fortnite | file:Battling in fortnite.jpg
+amongus | 2018 | Among Us | Among Us
+newhorizons-game | 2020 | Animal Crossing: New Horizons | Animal Crossing: New Horizons
+wordle | 2021 | Wordle | file:Wordle 196 example.svg
+eldenring | 2022 | Elden Ring | Elden Ring`,
   events: `
 wright | 1903 | The Wright brothers fly | Wright Flyer
 titanic | 1912 | The Titanic sinks | Sinking of the Titanic

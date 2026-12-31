@@ -36,6 +36,17 @@ test('deals mostly favorites plus one wildcard, and an ordered starting line', (
   assert.equal(g.state.line.length, START_CARDS); assert.ok(inOrder(g));
   for (const p of g.state.players) { assert.equal(p.hand.length, HAND); assert.equal(p.hand.filter(id => p.faves.includes(catOf(id))).length, HAND - 1); }
 });
+test('a big topic does not crowd out a small one, in hands or on the starting line', () => {
+  const uneven = ['films', 'events', 'cars', 'art'].flatMap((cat, c) => Array.from({ length: cat === 'films' ? 150 : 10 }, (_, i) => ({ id: `${cat}${i}`, year: 1850 + ((c * 31 + i * 7) % 170), title: cat, cat, w: 100, h: 100, colors: [] })));
+  const hand = {}, line = {}, add = (o, id) => { const c = id.replace(/\d+/, ''); o[c] = (o[c] || 0) + 1; }, share = (o, c) => o[c] / Object.values(o).reduce((a, b) => a + b);
+  for (let i = 0; i < 400; i++) {
+    const g = createGame(uneven, { cats: CATS, buckets: BUCKETS, rng });
+    g.do('join', { id: 'a', name: 'a' }); g.do('faves', { id: 'a', faves: ['films', 'events'] }); g.do('start', { id: 'a' });
+    g.state.players[0].hand.forEach(id => add(hand, id)); g.state.line.forEach(id => add(line, id));
+  }
+  assert.ok(share(hand, 'events') > .33, 'a small favorite comes up about as often as a big one');
+  for (const c of ['events', 'cars', 'art']) assert.ok(share(line, c) > .15, `${c} makes the starting line`);
+});
 test('a right card builds a pot, and banking it scores and passes the turn', () => {
   const g = fresh(), p = who(g), { worth, r } = lay(g, true);
   assert.ok(r.ok && !r.done); assert.equal(g.state.pot, worth); assert.equal(p.score, 0);

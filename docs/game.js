@@ -36,10 +36,15 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   const worth = gap => RULES.worth[span(gap) <= RULES.tight ? 2 : span(gap) <= RULES.narrow ? 1 : 0];
 
   const take = test => { const i = g.deck.findIndex(test); return i < 0 ? null : g.deck.splice(i, 1)[0]; };
+  // Topic first, then a card from it, so big topics don't crowd out the small ones.
+  function takeMixed(test) {
+    const topics = [...new Set(g.deck.filter(test).map(id => byId.get(id).cat))], cat = topics[Math.floor(rng() * topics.length)];
+    return take(id => byId.get(id).cat === cat && test(id));
+  }
   // Mostly your favorites, with the odd wildcard.
   function draw(p, wild) {
     const fav = id => p.faves.includes(byId.get(id).cat);
-    const id = take(wild ? id => !fav(id) : fav) ?? take(() => true);
+    const id = takeMixed(wild ? id => !fav(id) : fav) ?? takeMixed(() => true);
     if (id) p.hand.push(id);
   }
   const blank = p => Object.assign(p, { score: 0, hand: [], owed: [], fresh: [], used: [], stats: { doubts: 0, bank: 0, cats: {} } });
@@ -154,7 +159,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
       clear();
       Object.assign(g, { deck: shuffle(allCards.map(c => c.id)), line: [], winners: null, awards: null, squeeze: null, last: false, round: 0, picks: 0, recent: [] });
       const years = new Set();
-      while (g.line.length < START_CARDS) { const c = take(id => !years.has(year(id))); years.add(year(c)); g.line.push(c); }
+      while (g.line.length < START_CARDS) { const c = takeMixed(id => !years.has(year(id))); years.add(year(c)); g.line.push(c); }
       g.line.sort((a, b) => year(a) - year(b));
       for (const p of g.players) { blank(p); p.away = !p.online; }
       for (const p of g.players) deal(p);

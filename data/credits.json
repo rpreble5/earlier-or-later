@@ -1,43 +1,241 @@
 {
+ "erector": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "chutes": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Cnl03.jpg"
+ },
+ "candyland": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Candy land mb cover 1949.jpg"
+ },
+ "clue": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Cluesuspectstokens.jpg"
+ },
+ "cootie": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Original Cootie box cover and components.jpg"
+ },
+ "sillyputty": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "potato-head": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "risk": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "hulahoop": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "trolls": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Wizard troll doll-low res.jpg"
+ },
+ "mousetrap": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Mouse Trap Board and Box.jpg"
+ },
+ "gijoe": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "GIJoe OriginalLineup.jpg"
+ },
+ "operation": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Operation (game) logo.png"
+ },
+ "twister": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "shrinkydinks": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "dnd": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Strong National Museum of Play",
+  "page": "https://www.museumofplay.org/"
+ },
+ "hippos": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "glowworm": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Original-glowworm-photo.jpg"
+ },
+ "cabbagepatch": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Cabbage patch kids logo.gif"
+ },
+ "carebears": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Care Bears.png"
+ },
+ "teddyruxpin": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Teddy ruxpinBackpack.png"
+ },
+ "americangirl": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "American Girl Molly McIntire.jpg"
+ },
+ "beanie": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Ty",
+  "page": "https://www.ty.com/"
+ },
+ "catan": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Catan-2015-boxart.jpg"
+ },
+ "tickleelmo": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hasbro",
+  "page": "https://www.hasbro.com/"
+ },
+ "furby": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hasbro",
+  "page": "https://www.hasbro.com/"
+ },
+ "cranium": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hasbro",
+  "page": "https://www.hasbro.com/"
+ },
+ "apples": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Apples to Apples cover.jpg"
+ },
+ "beyblade": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hasbro",
+  "page": "https://www.hasbro.com/"
+ },
+ "bratz": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Bratz dolls.jpg"
+ },
+ "zhuzhu": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Pipsqueak Go Go Hamster.png"
+ },
+ "explodingkittens": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Exploding Kittens.png"
+ },
+ "hatchimals": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Hatchimals logo.png"
+ },
+ "squishmallows": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Flip-A-Mallows Animated.gif"
+ },
  "goodplenty": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "juicyfruit": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "hershey": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "tootsie": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Tootsie Roll Industries",
+  "page": "https://tootsie.com/"
  },
  "hersheykiss": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "toblerone": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "lifesavers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "doublemint": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "mounds": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "ohhenry": {
   "kind": "free photo",
@@ -45,194 +243,232 @@
   "by": "Open Food Facts contributors"
  },
  "gummybear": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "butterfinger": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Ferrero",
+  "page": "https://www.butterfinger.com/"
  },
  "dumdums": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "mrgoodbar": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "charleston": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Tootsie Roll Industries",
+  "page": "https://tootsie.com/"
  },
  "raisinets": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "pez": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "reeses": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "milkduds": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "dubblebubble": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Tootsie Roll Industries",
+  "page": "https://tootsie.com/"
  },
  "heath": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "twizzlers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "snickers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "snickers.com",
+  "page": "https://www.snickers.com/"
  },
  "tootsiepop": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Tootsie Roll Industries",
+  "page": "https://tootsie.com/"
  },
  "musketeers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "payday": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "mentos": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "kitkat": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "fifthavenue": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "rolo": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "crunch": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "yorkpattie": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "mikeike": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Just Born",
+  "page": "https://www.justborn.com/"
  },
  "mms": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "dots": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "almondjoy": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "bazooka": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "juniormints": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "whoppers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "smarties": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "jollyrancher": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "hottamales": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Just Born",
+  "page": "https://www.justborn.com/"
  },
  "peeps": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "nowlater": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "lemonhead": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "sweetarts": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "twix": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "tictac": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "kindersurprise": {
   "kind": "free photo",
@@ -240,9 +476,10 @@
   "by": "Open Food Facts contributors"
  },
  "jellybelly": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "bubblicious": {
   "kind": "free photo",
@@ -250,409 +487,844 @@
   "by": "Open Food Facts contributors"
  },
  "reesespieces": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "whatchamacallit": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "skittles": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "hubbabubba": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "bigleaguechew": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Big League Chew",
+  "page": "https://bigleaguechew.com/"
  },
  "skor": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "sourpatch": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "airheads": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "bubbletape": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "warheads": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "take5": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hershey",
+  "page": "https://www.hersheyland.com/"
  },
  "fignewtons": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "crackerjack": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "jello": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Kraft Heinz",
+  "page": "https://www.kraftheinz.com/"
  },
  "grapenuts": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "animalcrackers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "triscuit": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cornflakes": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "planters": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "oreo": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cupcakes": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hostess",
+  "page": "https://www.hostesscakes.com/"
  },
  "cheezit": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "klondike": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "wheaties": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "drumstick": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "ricekrispies": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "slimjim": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "twinkie": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hostess",
+  "page": "https://www.hostesscakes.com/"
  },
  "fritos": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "skippy": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "ritz": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "spam": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "kix": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cheerios": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "wheatthins": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cheetos": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "eggo": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "trix": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cocoapuffs": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "life": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "goldfish": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "chipsahoy": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "froot": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "capncrunch": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "poptarts": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "nutella": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "doritos": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "luckycharms": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "bugles": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "dingdongs": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Hostess",
+  "page": "https://www.hostesscakes.com/"
+ },
+ "pringles": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "funyuns": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "nutterbutter": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "topramen": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "cupnoodles": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "countchocula": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "benjerry": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "honeynut": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "hotpockets": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "toastcrunch": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "toasterstrudel": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "smartfood": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "piratesbooty": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "lunchables": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "teddygrahams": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "dippindots": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "dunkaroos": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "gushers": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "General Mills",
+  "page": "https://www.gushers.com/"
  },
  "clifbar": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "digiorno": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "takis": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "kindbar": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "kindsnacks.com",
+  "page": "https://www.kindsnacks.com/"
  },
  "chobani": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "chobani.com",
+  "page": "https://chobani.com/"
+ },
+ "hires": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "HiresRootBeerLogo.jpg"
+ },
+ "budweiser": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "drpepper": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "millerhigh": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "canadadry": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "ovaltine": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "rccola": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "crush": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "cheerwine": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "awroot": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "ibc": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "nehi": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "corona": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "coronausa.com",
+  "page": "https://www.coronausa.com/"
  },
  "koolaid": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "yoohoo": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "v8": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "hawaiianpunch": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "bigred": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "squirt": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "nescafe": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "fanta": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "nesquik": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "tang": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "sprite": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "swissmiss": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "sunnyd": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "dietpepsi": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "gatorade": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "fresca": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "slurpee": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "NewSlurpeeLogo.jpg"
  },
  "caprisun": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "snapple": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "millerlite": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "millerlite.com",
+  "page": "https://www.millerlite.com/"
+ },
+ "countrytime": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Kraft Heinz",
+  "page": "https://www.kraftheinz.com/"
+ },
+ "juicyjuice": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "juicyjuice.com",
+  "page": "https://juicyjuice.com/"
+ },
+ "coorslight": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "coorslight.com",
+  "page": "https://www.coorslight.com/"
+ },
+ "melloyello": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "sunkist": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Keurig Dr Pepper",
+  "page": "https://www.kdpproductfacts.com/"
+ },
+ "lacroix": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "La Croix can.png"
+ },
+ "dietcoke": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "budlight": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "crystallight": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Kraft Heinz",
+  "page": "https://www.kraftheinz.com/"
+ },
+ "samadams": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "cherrycoke": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "jolt": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Joltcola1.png"
+ },
+ "redbull": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "powerade": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "crystalpepsi": {
   "kind": "free photo",
   "lic": "CC BY-SA 3.0",
   "by": "Open Food Facts contributors"
  },
+ "arizona": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "aquafina": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "fruitopia": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Fruitopia.jpg"
+ },
  "frappuccino": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "fijiwater": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "kcup": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "dasani": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "vitaminwater": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "rockstar": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "codered": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
  },
  "monster": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "by": "Open Food Facts contributors"
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "vanillacoke": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "fivehour": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "5-hour Energy",
+  "page": "https://5hourenergy.com/"
+ },
+ "bajablast": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "celsius": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "cokezero": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "The Coca-Cola Company",
+  "page": "https://www.coca-cola.com/"
+ },
+ "whiteclaw": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "whiteclaw.com",
+  "page": "https://www.whiteclaw.com/"
+ },
+ "bubly": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "liquiddeath": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "the Kroger store listing",
+  "page": "https://www.kroger.com/"
+ },
+ "prime": {
+  "kind": "not free",
+  "why": "product photo",
+  "by": "Prime",
+  "page": "https://drinkprime.com/"
  },
  "bambi": {
   "kind": "not free",
@@ -1704,7 +2376,63 @@
   "kind": "not free",
   "why": "TV poster"
  },
+ "elvis56": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "kindofblue": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "freewheelin": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "meetbeatles": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "harddays": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "highway61": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "rubbersoul": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "petsounds": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "revolver": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "sgtpepper": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "thedoors": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "experienced": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "folsom": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "whitealbum": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "cheapthrills": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1712,7 +2440,95 @@
   "kind": "not free",
   "why": "album cover"
  },
+ "ledzep1": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "tommy": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "letitbleed": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "letitbe": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "dejavu": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "paranoid": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "abraxas": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "tapestry": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "whatsgoingon": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "stickyfingers": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "ledzep4": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bluejoni": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "harvest": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "exile": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "ziggy": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "darkside": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "yellowbrick": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "innervisions": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bandonrun": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bloodtracks": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "wishyouwere": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "horses": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "kissalive": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1720,7 +2536,91 @@
   "kind": "not free",
   "why": "album cover"
  },
+ "frampton": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "songskeylife": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bostonlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "ramones": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "rumours": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "batouthell": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "feverlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bollocks": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "stranger-albums": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "aja": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "thecars": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "parallellines": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "vanhalen": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "greaselp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "londoncalling": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "offthewall": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "thewall": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "breakfastus": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "backinblack": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "doublefantasy": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "escapelp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "tattooyou": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1728,7 +2628,71 @@
   "kind": "not free",
   "why": "album cover"
  },
+ "rio": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "synchronicity": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "sounusual": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "bornusa": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "purplerain": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "brothersarms": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "graceland": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "slippery": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "licensedill": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "raisinghell": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "joshuatree": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "appetite": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "badlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "hysteria": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "compton": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "likeaprayer": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "fullmoon": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1736,7 +2700,147 @@
   "kind": "not free",
   "why": "album cover"
  },
+ "tenlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "blackalbum": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "achtung": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bloodsugar": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "ropinwind": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bodyguard": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "siamese": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "dookie": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "illmatic": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "readytodie": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "crazysexy": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "bluealbum": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "jagged": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "morningglory": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "tragic": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "thescore": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "spicelp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "comeonover": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "okcomputer": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "laurynhill": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "californication": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "supernatural": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "enemastate": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "mmlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "stankonia": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "nostrings": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "parachutes": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "hybridtheory": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "songsaminor": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "comeaway": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "getrich": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "elephantlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "collegedrop": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "americanidiot": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "usherconf": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "hotfuss": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1744,7 +2848,95 @@
   "kind": "not free",
   "why": "album cover"
  },
+ "blackparade": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "goodgirl": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "fearless": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "thefame": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "vivalavida": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "teenagedream": {
+  "kind": "not free",
+  "why": "album cover"
+ },
  "adele21": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "borntodie": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "randomaccess": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "ts1989": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "adele25": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "hamilton": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "topimp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "lemonadelp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "dividelp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "goldenhour": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "fallasleep": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "folklore": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "sourlp": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "harryshouse": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "midnights": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "cowboycarter": {
+  "kind": "not free",
+  "why": "album cover"
+ },
+ "shortsweet": {
   "kind": "not free",
   "why": "album cover"
  },
@@ -1753,45 +2945,585 @@
   "why": "Wikipedia fair use",
   "file": "Space Invaders flyer, 1978.jpg"
  },
+ "asteroids": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Asteroids-arcadegame.jpg"
+ },
  "pacman": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Pac flyer.png"
+ },
+ "galaga": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Galaga flyer.jpg"
+ },
+ "donkeykong": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Donkey Kong flier.jpg"
+ },
+ "defender": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Defender red label.flyer.png"
+ },
+ "qbert": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Q*bert Arcade Flyer.png"
+ },
+ "digdug": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Dig Dug Flyer.png"
+ },
+ "pitfall": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Pitfall-cover.jpg"
+ },
+ "joust": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Joust Flyer.png"
+ },
+ "poleposition": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Pole Position cover.jpg"
+ },
+ "dragonslair": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Dragons lair.jpg"
+ },
+ "duckhunt": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "DuckHuntBox.jpg"
+ },
+ "excitebike": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Excitebike cover.jpg"
  },
  "mario": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Super Mario Bros. box.png"
  },
+ "gauntlet": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Gauntlet game flyer.png"
+ },
+ "carmen": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Where in the World Is Carmen Sandiego 1985 Cover.jpg"
+ },
+ "paperboy": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Paperboy arcadeflyer.png"
+ },
+ "zelda": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Legend of zelda cover (with cartridge) gold.png"
+ },
+ "metroid": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Metroid boxart.jpg"
+ },
+ "castlevania": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Castlevania 1 cover.png"
+ },
+ "bubblebobble": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Bubble bobble.jpg"
+ },
+ "contra": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Contra cover.jpg"
+ },
+ "megaman": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Rockman 1987.jpg"
+ },
+ "doubledragon": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Ddragon chirashi.jpg"
+ },
+ "finalfantasy": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "FF1 USA boxart.jpg"
+ },
+ "mario3": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Super Mario Bros. 3 coverart.png"
+ },
+ "princeofpersia": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Prince of Persia 1989 cover.jpg"
+ },
+ "simcity": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "SimCity Classic cover art.jpg"
+ },
+ "gbtetris": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Tetris Boxshot.jpg"
+ },
+ "marioworld": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Super Mario World Coverart.png"
+ },
+ "solitaire": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Solitaire 7.png"
+ },
  "sonic": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Sonic the Hedgehog 1 Genesis box art.jpg"
+ },
+ "lemmings": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Lemmings-BoxScan.jpg"
+ },
+ "streetfighter2": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "SF2 JPN flyer.jpg"
+ },
+ "civilization": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Civilizationboxart.jpg"
+ },
+ "mortalkombat": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Mortal Kombat cover.JPG"
+ },
+ "mariokart": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Supermariokart box.JPG"
+ },
+ "kirby": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Kirbys-dream-land-gameboy-boxart.png"
  },
  "doom": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Doom cover art.jpg"
  },
+ "nbajam": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Nbajam.jpg"
+ },
+ "starfox": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Star Fox SNES.jpg"
+ },
+ "myst": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "MystCover.png"
+ },
+ "dkcountry": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Donkey Kong Country SNES cover.png"
+ },
+ "warcraft": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Warcraft - Orcs & Humans Coverart.png"
+ },
+ "earthwormjim": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Earthworm Jim Neutral Cover.jpg"
+ },
+ "chronotrigger": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Chrono Trigger.jpg"
+ },
+ "twistedmetal": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Twisted Metal cover.jpg"
+ },
+ "mario64": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Super Mario 64.png"
+ },
+ "tombraider": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Tomb Raider (1996).png"
+ },
+ "crash": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Crash Bandicoot Cover.png"
+ },
+ "quake": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Quake1cover.jpg"
+ },
+ "residentevil": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Resident Evil 1 cover.png"
+ },
+ "pokemonred": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Pokémon Red and Blue cover art.webp"
+ },
+ "mariokart64": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Mario Kart 64.jpg"
+ },
  "goldeneye": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "GoldenEye 007 N64 cover.jpg"
+ },
+ "ff7": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Final Fantasy VII Box Art.jpg"
+ },
+ "granturismo": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Gran Turismo - Cover - JP.jpg"
+ },
+ "ageofempires": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Age of Empires Coverart.jpg"
+ },
+ "gta1": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "GTA - Box Front.jpg"
+ },
+ "ocarina": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "The Legend of Zelda Ocarina of Time.jpg"
+ },
+ "halflife": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Half-Life Cover Art.jpg"
+ },
+ "starcraft": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "StarCraft box art.jpg"
+ },
+ "metalgear": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Metal Gear Solid cover art.png"
+ },
+ "banjo": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Banjo Kazooie Cover.png"
+ },
+ "spyro": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Spyro the Dragon.jpg"
+ },
+ "ddr": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "DDR 1stMIX flyer.jpg"
+ },
+ "smashbros": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Supersmashbox.jpg"
+ },
+ "tonyhawk": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "TonyHawksProSkaterPlayStation1.jpg"
+ },
+ "rct": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Rct-box.jpg"
+ },
+ "silenthill": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Silent Hill video game cover.png"
  },
  "sims": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "The Sims Coverart.png"
  },
+ "diablo2": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Diablo II Coverart.png"
+ },
+ "halo": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Halo - Combat Evolved (XBox version - box art).jpg"
+ },
+ "gta3": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "GTA3boxcover.jpg"
+ },
+ "luigi": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Lmbox.jpg"
+ },
+ "kingdomhearts": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Kingdom Hearts.jpg"
+ },
+ "vicecity": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Vice-city-cover.jpg"
+ },
+ "callofduty": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Call Of Duty (2003),Cover,Updated.jpg"
+ },
+ "wow": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "World of Warcraft.png"
+ },
+ "halo2": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Halo2-cover.png"
+ },
+ "sanandreas": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "GTASABOX.jpg"
+ },
+ "guitarhero": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Guitarhero-cover.jpg"
+ },
+ "godofwar": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "God of War (2005) cover.jpg"
+ },
+ "nintendogs": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Dalmatianfriends.jpg"
+ },
+ "brainage": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "NDS BrainTrainingForAdults.jpg"
+ },
  "wiisports": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Wii Sports Sleeve Cover Art.jpg"
  },
+ "gearsofwar": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Gears of war cover art.jpg"
+ },
+ "halo3": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Halo 3 final boxshot.JPG"
+ },
+ "portal": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Portal standalonebox.jpg"
+ },
+ "bioshock": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "BioShock cover.jpg"
+ },
+ "assassins": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Assassin's Creed.jpg"
+ },
+ "rockband": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Rock band cover.jpg"
+ },
+ "mariogalaxy": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "SuperMarioGalaxy.jpg"
+ },
+ "wiifit": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Wii Fit PAL boxart.JPG"
+ },
+ "gta4": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Grand Theft Auto IV cover.jpg"
+ },
+ "mariokartwii": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Mario Kart Wii.png"
+ },
  "angrybirds": {
   "kind": "not free",
   "why": "Wikipedia fair use",
   "file": "Angry Birds promo art.png"
+ },
+ "pvz": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "PlantsvsZombiesCoverArt.jpg"
+ },
+ "farmville": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "FarmVille logo.png"
+ },
+ "justdance": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Just Dance (Wii) boxart.jpg"
+ },
+ "wordsfriends": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Words With Friends Logo.jpg"
+ },
+ "reddead": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Red Dead Redemption.jpg"
+ },
+ "fruitninja": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "FruitNinja logo.png"
+ },
+ "skyrim": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "The Elder Scrolls V Skyrim cover.png"
+ },
+ "templerun": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "TempleRun.jpg"
+ },
+ "candycrush": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Candy Crush logo.png"
+ },
+ "gta5": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Grand Theft Auto V.png"
+ },
+ "lastofus": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Video Game Cover - The Last of Us.jpg"
+ },
+ "flappybird": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Flappy Bird icon.png"
+ },
+ "splatoon": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Splatoon.jpg"
+ },
+ "pokemongo": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Pokemon Go.svg"
+ },
+ "botw": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "The Legend of Zelda Breath of the Wild.jpg"
+ },
+ "fortnite": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Battling in fortnite.jpg"
+ },
+ "amongus": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Among Us cover art.jpg"
+ },
+ "newhorizons-game": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Animal Crossing New Horizons.jpg"
+ },
+ "eldenring": {
+  "kind": "not free",
+  "why": "Wikipedia fair use",
+  "file": "Elden Ring Box art.jpg"
  },
  "guernica": {
   "kind": "not free",
@@ -1805,6 +3537,29 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
  },
+ "modela": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1928_Ford_Phaeton,_front_right,_06-08-2024.jpg"
+ },
+ "airflow": {
+  "kind": "free photo",
+  "lic": "Attribution",
+  "by": "The original uploader was DougW at English Wikipedia.",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1936-chrysler-archives.jpg"
+ },
+ "suburban": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Mustang Joe",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1936_Chevrolet_Suburban_(15019443381).jpg"
+ },
  "beetle": {
   "kind": "free photo",
   "lic": "CC BY-SA 3.0",
@@ -1812,6 +3567,68 @@
   "by": "Vwexport1300",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+ },
+ "willys": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "US Army",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1942Jeep.jpg"
+ },
+ "twocv": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Alexander Migl",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+ },
+ "porsche356": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0 de",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "by": "",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2007-07-08_Porsche_356_C_(01_kl_ret).jpg"
+ },
+ "landrover": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "DeFacto",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_I_1948_(HUE_166).jpg"
+ },
+ "fseries": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mr.choppers",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1951_Ford_F1_or_F2_in_Greenwich.jpg"
+ },
+ "belair": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mr.choppers",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1951_Chevrolet_Deluxe_Bel_Air_Hardtop_Coup%C3%A9.jpg"
+ },
+ "vwbus": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "Raizy",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg"
+ },
+ "landcruiser": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Toyota Motor Corporation",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Toyota_jeep-bj_1951_pictures_1_b.jpg"
  },
  "corvette": {
   "kind": "free photo",
@@ -1821,6 +3638,77 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C1_front-right_2016_Shanghai_Auto_Museum.jpg"
  },
+ "eldorado": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "JOHN LLOYD from Concrete, Washington, United States",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1953_Eldorado_(14245524610).jpg"
+ },
+ "gullwing": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Bahnfrend",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fox_Classic_Car_Collection,_2008_(02).JPG"
+ },
+ "thunderbird": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Greg Gjerdingen from Willmar, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1957_Ford_Thunderbird_(28911503716)_(cropped).jpg"
+ },
+ "citroends": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Klugschnacker",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bornholm_Rundt_2012_(2012-07-08),_by_Klugschnacker_modified.jpg"
+ },
+ "karmannghia": {
+  "kind": "free photo",
+  "lic": "CC BY 2.5",
+  "url": "https://creativecommons.org/licenses/by/2.5",
+  "by": "Sicnag",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1958_Volkswagen_Type_14_Karmann.jpg"
+ },
+ "fiat500": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+ },
+ "trabant": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Trabant601.jpg"
+ },
+ "edsel": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Greg Gjerdingen from Willmar, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:58_Edsel_Corsair_(9130191315).jpg"
+ },
+ "impala": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1958_Chevrolet_Bel_Air_Impala_Sport_Coupe,_front_left,_06-15-2024.jpg"
+ },
  "mini": {
   "kind": "free photo",
   "lic": "CC BY-SA 2.5",
@@ -1828,6 +3716,69 @@
   "by": "DeFacto",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+ },
+ "elcamino": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Chevrolet pre-1978",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:59_El_Camino.jpg"
+ },
+ "corvair": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Greg Gjerdingen from Willmar, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVS1mn_-_64_Chevrolet_Corvair_Monza_(3)_(cropped).jpg"
+ },
+ "etype": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "DeFacto",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+ },
+ "ferrarigto": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MrWalkr",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1962_Ferrari_250_GTO_SP25.jpg"
+ },
+ "cobra": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "User:Jaydec",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Shelby_AC_Cobra,_CSX2000.JPG"
+ },
+ "stingray": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Corvette_Sting_Ray_Sport_Coupe,_front_left,_08-25-2024.jpg"
+ },
+ "db5": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "DeFacto",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg"
+ },
+ "riviera": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "TKOIII",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Buick_Riviera_silver_(cropped).jpg"
  },
  "mustang": {
   "kind": "free photo",
@@ -1837,6 +3788,260 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_2D_Hardtop_Front.jpg"
  },
+ "gto": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Greg Gjerdingen from Willmar, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1966_Pontiac_GTO_(14229809133)_(cropped).jpg"
+ },
+ "barracuda": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1964_Plymouth_Barracuda,_front_left_(Cruisin%27_the_River_Lowellville_Car_Cruise,_July_17,_2023).jpg"
+ },
+ "porsche911": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Charles01",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg"
+ },
+ "fordgt40": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "edvvc from London, UK",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:GT40_at_Goodwood.jpg"
+ },
+ "chevelle": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_Chevelle_300_4-door_sedan,_front_left_(Wings-n-Wheels_2023).jpg"
+ },
+ "bronco": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Andrew Duthie from Nashville, TN, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Bronco.jpg"
+ },
+ "corolla": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mytho88",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1966_Toyota_Corolla_03.jpg"
+ },
+ "miura": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Chelsea Jay",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1971_Lamborghini_Miura_P400_SV.jpg"
+ },
+ "charger": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Michel Rathwell from Cornwall, Canada",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Nationals_Antique_Cars_(34552361283).jpg"
+ },
+ "camaro": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "GTHO",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Camaro_Sport_Coupe.JPG"
+ },
+ "cougar": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1967_Mercury_Cougar,_front_right,_06-15-2024.jpg"
+ },
+ "firebird": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Riley from Christchurch, New Zealand",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_400_(30250531103)_(cropped).jpg"
+ },
+ "toyota2000": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:TOYOTA_2000GT.jpg"
+ },
+ "roadrunner": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Ermell",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Plymouth_Road_Runner_1969_5312706.jpg"
+ },
+ "z240": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Mic from Reading - Berkshire, United Kingdom",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mondial_de_l%27Automobile_2010,_Paris_-_France_(5058929956).jpg"
+ },
+ "blazer": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Angilas89",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1972_K5_Blazer.jpg"
+ },
+ "challenger-car": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Sicnag",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Challenger_RT_440_Magnum_(13440447413)_(cropped).jpg"
+ },
+ "gremlin": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Gerry Dincher from Hope Mills, NC",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gremlin_side_(5903000893).jpg"
+ },
+ "pinto": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "User Morven on en.wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Pinto.jpg"
+ },
+ "rangerover": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1973_Land_Rover_Range_Rover_3.5.jpg"
+ },
+ "civic": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Riley from Christchurch, New Zealand",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1976_Honda_Civic_Hondamatic_(38099844461).jpg"
+ },
+ "vwgolf": {
+  "kind": "free photo",
+  "lic": "Attribution",
+  "by": "Rudolf Stricker",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:VW_Golf_I_Facelift_front_20081209.jpg"
+ },
+ "countach": {
+  "kind": "free photo",
+  "lic": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "by": "Countachinfo.de",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Countach_Autostadt.jpg"
+ },
+ "pacer": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreci",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1975_AMC_Pacer_base_model_frontleftside.jpg"
+ },
+ "bmw3": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1981_BMW_320_2.0_Front.jpg"
+ },
+ "accord": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Kieran White from Manchester, England",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Honda_Accord_Mk1_(18794188379)_(cropped).jpg"
+ },
+ "fiesta": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "Rudolf Stricker",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK1_front_20071023.jpg"
+ },
+ "mazdarx7": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Riley from Christchurch, New Zealand",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1980_Mazda_RX-7_SE_Limited_(17888386539)_(cropped).jpg"
+ },
+ "bmwm1": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mr.choppers",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg"
+ },
+ "gwagen": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Bretbmorgan",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1986_280GE.jpg"
+ },
+ "quattro": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Calreyn88",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg"
+ },
+ "yugo": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mr.choppers",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1987_Yugo_GV_in_Burgundy,_front_right.jpg"
+ },
  "delorean": {
   "kind": "free photo",
   "lic": "CC BY-SA 3.0",
@@ -1844,6 +4049,65 @@
   "by": "Kevin Abato, www.grenexmedia.com",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+ },
+ "camry": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1st_Toyota_Camry.jpg"
+ },
+ "caravan": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:87-90_Dodge_Grand_Caravan.jpg"
+ },
+ "fiero": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Jonrev at English Wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fiero88.JPG"
+ },
+ "cherokee": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg"
+ },
+ "testarossa": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Alexander Migl",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg"
+ },
+ "taurus": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1st_Ford_Taurus_GL_sedan.jpg"
+ },
+ "wrangler": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Greg Gjerdingen from Willmar, USA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:94_JEEP_Wrangler_(8235592322).jpg"
+ },
+ "f40": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Will ainsworth",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
  },
  "miata": {
   "kind": "free photo",
@@ -1853,6 +4117,129 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Eunos.jpg"
  },
+ "lexusls": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Enigma3542002 at English Wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lexus_LS_400_UCF10_I.jpg"
+ },
+ "explorer": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "LukaCali",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1991-1994_Ford_Explorer,_Front_right.png"
+ },
+ "nsx": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "ed g2s • talk",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg"
+ },
+ "lamdiablo": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MrWalkr",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg"
+ },
+ "viper": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "TaurusEmerald",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1992_Dodge_Viper_Petersen_Automotive_Museum.jpg"
+ },
+ "hummer": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:94-00_AM_General_Hummer_soft_top.jpg"
+ },
+ "mclarenf1": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Chelsea Jay",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg"
+ },
+ "grandcherokee": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1993-1995_Jeep_Grand_Cherokee_--_03-30-2012.JPG"
+ },
+ "outback": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "OSX",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Outback_(BG9_MY98)_Special_Edition_station_wagon_(2010-09-23)_01.jpg"
+ },
+ "rav4": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Cutlass",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_Toyota_RAV4_in_Purple_Storm_Metallic,_front_right,_07-06-2026.jpg"
+ },
+ "odyssey-car": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "OSX",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_Honda_Odyssey_van_(2015-08-07)_01.jpg"
+ },
+ "crv": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Guyon from Richmond, VA, United States of America",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_Honda_CR-V_(RD1),_front_right.jpg"
+ },
+ "z3": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "MercurySable99",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1999_BMW_Z3_2.3_roadster,_front_right,_08-24-2024.jpg"
+ },
+ "tacoma": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:01-04_Toyota_Tacoma.jpg"
+ },
+ "boxster": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1999_Porsche_Boxster_2.5_Front.jpg"
+ },
+ "gmev1": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "EV1A014_(1).jpg: RightBrainPhotography (Rick Rowen) derivative work: Mariordo (talk)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:EV1A014_(1)_cropped.jpg"
+ },
  "prius": {
   "kind": "free photo",
   "lic": "CC BY-SA 4.0",
@@ -1860,6 +4247,174 @@
   "by": "Damian B Oh",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:1998_Toyota_Prius_NHW10_Silver_Strara_Metallic_(front).jpg"
+ },
+ "navigator": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2001%E2%80%9302_Lincoln_Navigator_in_College_Park,_Maryland_(December_15,_2007).jpg"
+ },
+ "prowler": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Elise240SX",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2000_Plymouth_Prowler_in_Prowler_Black_Clearcoat,_Front_Right,_06-10-2023.jpg"
+ },
+ "newbeetle": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "OSX",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg"
+ },
+ "smartcar": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "M 93",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_front.jpg"
+ },
+ "auditt": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2000_Audi_TT_Quattro_1.8_Front.jpg"
+ },
+ "focus": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1999_Ford_Focus_Zetec_1.8_Front.jpg"
+ },
+ "escalade": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1st-Cadillac-Escalade.jpg"
+ },
+ "insight": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "dave_7",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HondaInsight.jpg"
+ },
+ "ptcruiser": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2006-2009_Chrysler_PT_Cruiser.jpg"
+ },
+ "aztek": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "IFCAR",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2002-05_Pontiac_Aztek.jpg"
+ },
+ "hummerh2": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Alexandre Prevot from Nancy, France",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hummer_H2_(52891415542)_(cropped).jpg"
+ },
+ "cayenne": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "Rudolf Stricker",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Turbo_front_20080527.jpg"
+ },
+ "enzo": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Axion23",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg"
+ },
+ "gallardo": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "JoachimKohler-HB",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Superleggera-20180708.jpg"
+ },
+ "fordgt": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Winning Automotive Photography",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_GT_Carmel.jpg"
+ },
+ "veyron": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0 de",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "by": "M 93",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg"
+ },
+ "audir8": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Alexandre Prévot from Nancy, France",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Audi_R8_-_Flickr_-_Alexandre_Pr%C3%A9vot_(160)_(cropped).jpg"
+ },
+ "nissangtr": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "OSX",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+ },
+ "kiasoul": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Damian B Oh",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kia_Soul_AM_Cocktail_Orange_(3)_(cropped).jpg"
+ },
+ "roadster": {
+  "kind": "free photo",
+  "lic": "Copyrighted free use",
+  "by": "Tesla Motors Inc.",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg"
+ },
+ "leaf": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "EurovisionNim",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Nissan_LEAF_(ZE0_MY17)_hatchback_(2018-11-02)_01.jpg"
+ },
+ "volt": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "U.S. National Highway Traffic Safety Administration",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2011_Chevrolet_Volt_--_NHTSA_1.jpg"
  },
  "model-s": {
   "kind": "free photo",
@@ -1869,6 +4424,86 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg"
  },
+ "modelx": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Tesla_Model_X_100D_Front.jpg"
+ },
+ "bolt-car": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "4300streetcar",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gray_2020_Chevrolet_Bolt_EV_01.jpg"
+ },
+ "model3": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_AWD_Front.jpg"
+ },
+ "modely": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Calreyn88",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Tesla_Model_Y_Performance_AWD.jpg"
+ },
+ "mache": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Vauxford",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E_Standard_Range_Front.jpg"
+ },
+ "rivian": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Kevauto",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Rivian_R1T_(in_Glacier_White),_front_6.21.22.jpg"
+ },
+ "cybertruck": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Mr.choppers",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg"
+ },
+ "teddybear": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "Smithsonian Museum of Natural History",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+ },
+ "tinkertoy": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "by": "susiq5555",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tinkertoy_120137669430.JPG"
+ },
+ "lincolnlogs": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Halsam",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:American_Logs,_bouwdoos_voor_blokhut_van_houten_balkjes,_in_kartonnen_doos,_44_delen,_objectnr_32182.JPG"
+ },
  "monopoly": {
   "kind": "free photo",
   "lic": "GFDL 1.2",
@@ -1876,6 +4511,14 @@
   "by": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Monopoly_board_on_white_bg.jpg"
+ },
+ "viewmaster": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "L'Ospite Inatteso",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:View_Master_-_Model_G_Red.jpg"
  },
  "slinky": {
   "kind": "free photo",
@@ -1885,13 +4528,51 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg"
  },
- "potato-head": {
+ "scrabble": {
   "kind": "free photo",
   "lic": "CC BY 2.0",
   "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "c'est la Viva",
+  "by": "thebarrowboy",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Parade_(4107912568).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg"
+ },
+ "magic8": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "ChristianHeldt",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Magic8ball.jpg"
+ },
+ "matchbox": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Matchboxler",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Esso_Wreck_Truck_Matchbox.jpg"
+ },
+ "playdoh": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "OliviaRigby",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_Play-Doh_(2025).jpg"
+ },
+ "yahtzee": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Nema Evin",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Original_Yahtzee_game_set_-_1980s_UK_release.jpg"
+ },
+ "frisbee": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Petey21",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Frisbee_090719.jpg"
  },
  "lego": {
   "kind": "free photo",
@@ -1916,6 +4597,135 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_drawing_on_an_Etch-A-Sketch.jpg"
  },
+ "gameoflife": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "松岡明芳",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Game_of_Life_%E4%BA%BA%E7%94%9F%E3%82%B2%E3%83%BC%E3%83%A0_DSCF2280.jpg"
+ },
+ "seamonkeys": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "ML5 at English Wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SeaMonkiesInAquarium.JPG"
+ },
+ "easybake": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Bradross63",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_first_three_versions_of_the_famous_Easy-Bake_oven.jpg"
+ },
+ "spirograph": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "by": "James Petts from London, England",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Spirograph_plus_(8417026572).jpg"
+ },
+ "litebrite": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "thomas ambridge",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hello_on_a_Lite-Brite.jpg"
+ },
+ "hotwheels": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "BenedictLiang",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HOT_WHEELS_MAINLINE_2013_-_CHEVY_CAMARO.jpg"
+ },
+ "bigwheel": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Joe Shlabotnik",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Boy-on-big-wheel-2008.jpg"
+ },
+ "nerf": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "NERF",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Nerflogo-original.png"
+ },
+ "uno": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Baraja_de_UNO.JPG"
+ },
+ "weebles": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown authorUnknown author",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Weebles_brand_logo.png"
+ },
+ "connectfour": {
+  "kind": "free photo",
+  "lic": "CC BY 2.0",
+  "url": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Jonathan Kellenberg from Seattle, WA",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Connect-four.jpg"
+ },
+ "magnadoodle": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Regregex",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Magna_Doodle.jpg"
+ },
+ "petrock": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Hempdiddy (talk)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:PetRock_Box.jpg"
+ },
+ "stretcharm": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Alex Beattie on Flickr",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Stretch_Armstrong_toy.jpg"
+ },
+ "simon": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Shritwod",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Simon_Electronic_Game.jpg"
+ },
+ "speakspell": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "FozzTexx",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Speak_%26_Spell_(original_style).jpg"
+ },
+ "guesswho": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Guess_who_game_logo.png"
+ },
  "rubik": {
   "kind": "free photo",
   "lic": "CC BY-SA 3.0",
@@ -1923,6 +4733,43 @@
   "by": "Mike Gonzalez (TheCoffee)",
   "restr": "design",
   "page": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg"
+ },
+ "trivial": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Unknown",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Trivial_pursuit_classic_edition_cover.jpg"
+ },
+ "jenga": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Guma89",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jenga_distorted.jpg"
+ },
+ "transformers": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Hasbro",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Transformers_2014_logo.png"
+ },
+ "pictionary": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "User François Haffner on fr.wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pictionary_Party.jpg"
+ },
+ "supersoaker": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cps2000front.jpg"
  },
  "tamagotchi": {
   "kind": "free photo",
@@ -1932,13 +4779,44 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg"
  },
- "furby": {
+ "bopit": {
+  "kind": "free photo",
+  "lic": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0",
+  "by": "Nv8200p at English Wikipedia",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bop_it.jpg"
+ },
+ "razor": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "丁",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Razor_old_a.jpg"
+ },
+ "webkinz": {
   "kind": "free photo",
   "lic": "CC0",
   "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "Hydra1979",
+  "by": "Webkinz",
   "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:1998_Furby_yayyyy.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Webkinzlogo2025.png"
+ },
+ "cah": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "D. Stempel AG",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cards_Against_Humanity_logo_2009.svg"
+ },
+ "fidget": {
+  "kind": "free photo",
+  "lic": "CC0",
+  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "by": "Árni Dagur",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fidget_spinner_red,_cropped.jpg"
  },
  "brownie": {
   "kind": "free photo",
@@ -2008,30 +4886,6 @@
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:IPad-WiFi-1stGen.jpg"
  },
- "hershey": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "by": "Famartin",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:2020-07-22_10_32_43_A_wrapped_Hershey%27s_Milk_Chocolate_bar_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
- },
- "pringles": {
-  "kind": "free photo",
-  "lic": "CC0",
-  "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "by": "C809",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Pizza_Pringles.jpg"
- },
- "drpepper": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "by": "DYVER",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Dr_Pepper_Dose_2024.jpg"
- },
  "coke": {
   "kind": "free photo",
   "lic": "CC BY-SA 4.0",
@@ -2047,14 +4901,6 @@
   "restr": "trademarked",
   "page": "https://commons.wikimedia.org/wiki/File:Pepsi_355_ml,_591_ml,_and_710_ml,_Canada_(obverse),_2026-03-05.jpg"
  },
- "awroot": {
-  "kind": "free photo",
-  "lic": "CC BY 2.0",
-  "url": "https://creativecommons.org/licenses/by/2.0",
-  "by": "Jorge Franganillo",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:A%26W_Root_Beer_(14152516125).jpg"
- },
  "tab": {
   "kind": "free photo",
   "lic": "Public domain",
@@ -2062,28 +4908,12 @@
   "restr": "trademarked",
   "page": "https://commons.wikimedia.org/wiki/File:Tab_can.png"
  },
- "gatorade": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "by": "Smalls5985",
-  "restr": "trademarked",
-  "page": "https://commons.wikimedia.org/wiki/File:GSeries.jpg"
- },
- "dietcoke": {
+ "newcoke": {
   "kind": "free photo",
   "lic": "Public domain",
-  "by": "My100cans",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Diet_Coke_Products.JPG"
- },
- "redbull": {
-  "kind": "free photo",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "by": "Oto Zapletal",
-  "restr": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Red_Bull_energy_drinks.jpg"
+  "by": "Can: The Coca-Cola Company Photo: w:user:Jetijonez",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Coke_can.jpg"
  },
  "snowwhite": {
   "kind": "free photo",
@@ -3104,6 +5934,43 @@
   "by": "Chris Rand",
   "restr": "",
   "page": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg"
+ },
+ "frogger": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Sega/Gremlin",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg"
+ },
+ "roblox": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Roblox Corporation",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:ROBLOX_2010_Logo.svg"
+ },
+ "minecraft": {
+  "kind": "free photo",
+  "lic": "CC BY 3.0",
+  "url": "https://creativecommons.org/licenses/by/3.0",
+  "by": "Xbox México",
+  "restr": "design",
+  "page": "https://commons.wikimedia.org/wiki/File:Minecraft_Creeper_(Crop).png"
+ },
+ "rocketleague": {
+  "kind": "free photo",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "jjdhd Beirnrj Psyonix Studios",
+  "restr": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg"
+ },
+ "wordle": {
+  "kind": "free photo",
+  "lic": "Public domain",
+  "by": "Josh Wardle (website/game), Berrely (vectorizing)",
+  "restr": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wordle_196_example.svg"
  },
  "wright": {
   "kind": "free photo",
