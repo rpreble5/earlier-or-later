@@ -203,7 +203,7 @@ test('music: anyone can change it, nonsense is ignored, it lasts into the next g
   g.do('music', { id: 'b', level: 'off' }); assert.equal(g.phoneView('a').music, 'off'); for (const level of ['deafening', null, {}, 'constructor']) g.do('music', { id: 'a', level }); assert.equal(g.state.music, 'off');
   g.state.phase = 'over'; g.do('start', { id: 'a' }); assert.equal(g.state.music, 'off');
   const old = JSON.parse(g.save()); delete old.music; assert.equal(createGame(deck, { cats: CATS, buckets: BUCKETS, rng, saved: old }).tvView().music, 'soft', 'games saved before there was music');
-  assert.equal(TRACKS.length, 2); for (const t of TRACKS) { const b = fs.readFileSync(new URL(`../docs/${t}`, import.meta.url)); assert.ok(b.length > 1e6 && !/suno|id3/i.test(b.toString('latin1', 0, 4000)), 'no tags left in the file'); }
+  assert.equal(TRACKS.length, 5); const credits = fs.readFileSync(new URL('../docs/credits.html', import.meta.url), 'utf8'); for (const t of ['Backbay Lounge', 'Airport Lounge', 'Bossa Antigua', 'Kevin MacLeod', 'licenses/by/4.0']) assert.ok(credits.includes(t), t); for (const t of TRACKS) { const b = fs.readFileSync(new URL(`../docs/${t}`, import.meta.url)); assert.ok(b.length > 1e6 && !/suno|id3/i.test(b.toString('latin1', 0, 4000)), 'no tags left in the file'); }
 });
 test('a saved game plays on after cards have been taken out of the deck', () => {
   const phases = new Set();

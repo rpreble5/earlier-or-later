@@ -52,8 +52,8 @@ After changing anything in `docs`, run `npm run stamp` so browsers pick up the n
 `npm run package`, then double-click **Play on Mac** or **Play on Windows**. That version needs
 [Node.js](https://nodejs.org) and runs entirely over your own Wi-Fi.
 
-## Picture credits
+## Credits
 
-See the game's credits page, `docs/credits.html`. Photos are shared under the licenses listed there.
+See the game's credits page, `docs/credits.html`, which also covers the music. Photos are shared under the licenses listed there.
 Covers, posters and packaging belong to their owners and appear only so players can recognize a card.
 To have one removed, open an issue.

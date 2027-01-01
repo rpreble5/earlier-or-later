@@ -49,7 +49,7 @@ async function phoneScreen(code) {
   let id = store.get('player'); if (!id) { id = [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join(''); store.set('player', id); }
   let phone, link;
   const ask = note => {
-    root.className = 'phone'; root.innerHTML = `<h1>Enter the code on the TV</h1><p></p><form class="hand"><input id="game-code" maxlength="5" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Game code"><button class="go">Join</button></form><div class="end"><a class="quiet" href="#tv">This is the TV screen</a><a class="quiet" href="credits.html">Picture credits</a></div>`;
+    root.className = 'phone'; root.innerHTML = `<h1>Enter the code on the TV</h1><p></p><form class="hand"><input id="game-code" maxlength="5" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Game code"><button class="go">Join</button></form><div class="end"><a class="quiet" href="#tv">This is the TV screen</a><a class="quiet" href="credits.html">Credits</a></div>`;
     root.querySelector('p').textContent = note || 'It’s five letters, on the start screen.';
     root.querySelector('form').onsubmit = e => { e.preventDefault(); const c = root.querySelector('input').value.trim().toUpperCase(); if (CODE.test(c)) { location.hash = c; go(c); } else root.querySelector('p').textContent = 'That doesn’t look right. The code is five letters.'; };
   };
