@@ -161,6 +161,18 @@ test('sleeping phones: turns can be skipped, votes are not waited for, and wakin
   for (let i = 0; i < 4; i++) { assert.notEqual(who(g), p, 'skipped until they return'); lay(g, true); g.do('next', { id: who(g).id }); }
   g.setOnline(p.id, true); assert.ok(!p.away); void y;
 });
+test('on your turn you can look along the timeline before picking, and your card starts where you were looking', () => {
+  const g = fresh(['a', 'b']), p = who(g), o = others(g)[0], before = JSON.stringify([g.state.line, g.state.players]), mid = g.state.gap;
+  assert.equal(g.state.phase, 'choose'); assert.equal(mid, Math.ceil(g.state.line.length / 2));
+  g.do('move', { id: o.id, by: 1 }); assert.equal(g.state.gap, mid, 'only the player whose turn it is');
+  g.do('move', { id: p.id, by: -1 }); assert.equal(g.state.gap, mid - 1); assert.equal(g.tvView().gap, mid - 1); assert.equal(g.phoneView(p.id).gap, mid - 1);
+  g.do('move', { id: p.id, by: -99 }); assert.equal(g.state.gap, 0); g.do('move', { id: p.id, by: 99 }); assert.equal(g.state.gap, g.state.line.length); g.do('move', { id: p.id, by: 'x' });
+  assert.equal(g.state.phase, 'choose'); assert.equal(JSON.stringify([g.state.line, g.state.players]), before, 'looking changes nothing');
+  g.do('place', { id: p.id }); assert.equal(g.state.phase, 'choose', 'there is no card to place yet');
+  g.do('jump', { id: p.id, gap: 1 }); g.do('pick', { id: p.id, card: p.hand[0] }); assert.equal(g.state.gap, 1);
+  g.do('move', { id: p.id, by: 1 }); g.do('back', { id: p.id }); g.do('pick', { id: p.id, card: p.hand[1] }); assert.equal(g.state.gap, 2, 'a different card stays put too');
+  g.do('place', { id: p.id }); g.do('move', { id: p.id, by: 1 }); assert.equal(g.state.gap, 2, 'no moving once it is placed');
+});
 test('a saved game plays on after cards have been taken out of the deck', () => {
   const phases = new Set();
   for (let i = 0; i < 240; i++) {

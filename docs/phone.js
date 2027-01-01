@@ -24,7 +24,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   const act = (kind, sign, words, small, attrs) => `<button class="act ${kind}${small ? '' : ' solo'}" ${attrs}><em>${icon(sign)}</em><b>${words}</b>${small ? `<small>${small}</small>` : ''}</button>`;
   const pts = n => n === 1 ? '1 point' : `${n} points`;
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
-  const hand = () => `<div class="hand">${s.me.hand.map(c => `<button data-do="pick" data-card="${esc(c.id)}" class="item" style="${tint(c.cat)}"><span>${pic(c, 82)}</span><span><b>${esc(c.title)}</b><small>${esc(s.cats[c.cat])}${s.me.fresh.includes(c.id) ? ' <mark>New</mark>' : ''}</small></span></button>`).join('')}</div>`;
+  const hand = () => `<div class="hand">${s.me.hand.map(c => `<button data-do="pick" data-card="${esc(c.id)}" class="item" style="${tint(c.cat)}"><span>${pic(c, 70)}</span><span><b>${esc(c.title)}</b><small>${esc(s.cats[c.cat])}${s.me.fresh.includes(c.id) ? ' <mark>New</mark>' : ''}</small></span></button>`).join('')}</div>`;
   // Your hand at a glance: small, not tappable, with a gap for every card still to be drawn.
   const minis = (gaps = s.me.owed.length) => `<div class="minis">${s.me.hand.map(c => `<span style="${tint(c.cat)}">${pic(c, 44)}</span>`).join('')}${'<span class="gap">?</span>'.repeat(gaps)}</div>`;
   // The same hand while you wait, with names, so you can plan your next move.
@@ -34,7 +34,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   const you = step => top('mine', 'Your turn') + `<ol class="steps3">${['Pick a card', 'Place it', 'Bank or push'].map((w, i) => `<li class="${i + 1 === step ? 'on' : i + 1 < step ? 'done' : ''}">${w}</li>`).join('')}</ol>`;
   const theirs = () => top('wait', `${esc(name(s.turn))}’s turn`);
   const TIPS = {
-    pick: 'Start with one you’re sure about. The rest stay in your hand.',
+    pick: 'Move the timeline to look around first, if you like. Then tap a card to play it.',
     place: 'Watch the TV while you tap. Your card slides along the timeline.',
     judge: 'This vote is about their card, not yours. It stays secret until the year is revealed.',
     draft: 'This is a new card for your hand. You’ll play it on a later turn.',
@@ -43,6 +43,8 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   const tip = scr => tipping && TIPS[scr] ? `<p class="tip">${TIPS[scr]}</p>` : '';
   const now = c => `<div class="now">${pic(c, 84)}<b>${esc(c.title)}</b></div>`;
   const where = () => { const a = s.line[s.gap - 1], b = s.line[s.gap]; return a && b ? (a.year === b.year ? `Between two from <strong>${a.year}</strong>` : `Between <strong>${a.year}</strong> and <strong>${b.year}</strong>`) : a ? `After <strong>${a.year}</strong>, the latest one` : `Before <strong>${b.year}</strong>, the earliest one`; };
+  // The same, short enough to sit between two buttons.
+  const spot = () => { const a = s.line[s.gap - 1], b = s.line[s.gap]; return a && b ? (a.year === b.year ? `${a.year}` : `${a.year} to ${b.year}`) : a ? `After ${a.year}` : `Before ${b.year}`; };
   const between = () => { const a = s.line[s.gap - 1], b = s.line[s.gap]; return a && b ? (a.year === b.year ? `right around <strong>${a.year}</strong>` : `between <strong>${a.year}</strong> and <strong>${b.year}</strong>`) : a ? `after <strong>${a.year}</strong>` : `before <strong>${b.year}</strong>`; };
   const waiting = () => s.players.filter(p => p.online && p.id !== s.turn && !p.called).map(p => esc(p.name));
 
@@ -64,6 +66,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
       return `<div class="tour">${art}<h1>${head}</h1><p>${text}</p></div><div class="end"><div class="dots" aria-label="Step ${tour + 1} of 4">${[0, 1, 2, 3].map(i => `<i class="${i === tour ? 'on' : ''}"></i>`).join('')}</div><button class="go" data-do="tour">${tour < 3 ? 'Next' : 'Got it, let’s play'}</button><button class="quiet" data-do="${tour < 3 ? 'skip-tour' : 'help'}">${tour < 3 ? 'Skip' : 'Show me all the rules'}</button></div>`;
     },
     help: () => `<h1>All the rules</h1><dl>
+      <div><dt>Look around</dt><dd>On your turn, move the timeline on the TV as much as you like before you pick a card.</dd></div>
       <div><dt>Place a card</dt><dd>A wide gap is worth ${RULES.worth[0]}. A gap of ${RULES.narrow} years or less is worth ${RULES.worth[1]}, and ${RULES.tight} or less is worth ${RULES.worth[2]}.</dd></div>
       <div><dt>Bank it, or push on</dt><dd>A second card in the same turn has a bonus of ${RULES.extra[1]}, a third has ${RULES.extra[2]}. Get one wrong and you lose what you haven’t banked.</dd></div>
       <div><dt>Vote</dt><dd>Believing a right card earns ${RULES.believe}. Doubting a wrong one earns ${RULES.doubt}.</dd></div>
@@ -71,7 +74,8 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
       <div><dt>Catching up</dt><dd>Last place picks any category free. Way out in front, you get no choice. Far behind, you get extra points and a clue every turn.</dd></div>
       <div><dt>Keeping it roomy</dt><dd>The timeline holds ${RULES.board} cards. When it fills up, one leaves from the busiest spot.</dd></div></dl>
       <div class="end"><button class="go" data-do="close-help">Got it</button></div>`,
-    pick: () => `${you(1)}<h1>${s.run ? 'Pick another card' : 'Pick a card to play'}</h1>${s.pot ? `<p>${pts(s.pot)} at risk. ${s.bonus ? `This one has a bonus of ${s.bonus}.` : ''}</p>` : s.help ? `<p>You’re on a comeback: ${RULES.comeback} extra points a card, and one clue.</p>` : ''}${tip('pick')}${hand()}`,
+    pick: () => `${you(1)}<h1>${s.run ? 'Pick another card' : 'Pick a card to play'}</h1>${s.pot ? `<p>${pts(s.pot)} at risk. ${s.bonus ? `This one has a bonus of ${s.bonus}.` : ''}</p>` : s.help ? `<p>You’re on a comeback: ${RULES.comeback} extra points a card, and one clue.</p>` : ''}${tip('pick')}${hand()}
+      <div class="dock look"><button class="step" data-step="-1">${arrow(-1)}Earlier</button><p><small>Move the timeline</small><span class="where" aria-live="polite"></span></p><button class="step" data-step="1">${arrow(1)}Later</button></div>`,
     draft: () => {
       const o = s.me.picks[0], mine = o.to === s.me.id, own = s.me.picks.filter(x => x.to === s.me.id).length, got = s.me.hand.find(c => c.id === s.me.fresh.at(-1)), big = (c, i) => tile(c, `data-do="draft" data-n="${o.n}"`, i, 'wide');
       if (!mine) { const to = esc(name(o.to)); return `${top('mine', `For ${to}`)}<h1>Pick ${to}’s next card</h1><p>${to} missed and you’re in last place, so you choose what ${to} draws. Be nice. Or don’t.</p>${o.offer.map(big).join('')}`; }
@@ -133,7 +137,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
   function draw() {
     const scr = which();
     if (scr !== 'place' && scr !== 'peek') peek = false;
-    if (scr !== 'place') clearInterval(hold);
+    if (scr !== 'place' && scr !== 'pick') clearInterval(hold);
     if (scr === 'pick') news = [];                          // it's your turn: they're marked New in your hand
     const on = scr + (scr === 'draft' ? s.me.picks[0].n : scr === 'tour' ? tour : ''), anew = on !== seen;
     if (anew) {                                             // a tip shows the first two times you meet a screen
@@ -150,9 +154,9 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
     const lit = s.card || (s.result && s.line[s.result.at]) || (news.length && s.me?.hand.find(c => c.id === news[0])) || s.me?.hand[0];
     const [g1, g2] = lit ? [vivid(lit), lit.colors[lit.colors[0] === vivid(lit) ? 1 : 0]] : ['#a0708c', '#5b6aa0'];
     root.style.setProperty('--g1', dim(g1, .5, .4)); root.style.setProperty('--g2', dim(g2, .34, .4)); root.style.setProperty('--g3', footlight(g1));
-    if (scr === 'place') {
-      root.querySelector('.where').innerHTML = where();
-      root.querySelector('.go').textContent = `Place it here for ${s.worth}`;
+    if (scr === 'place' || scr === 'pick') {
+      root.querySelector('.where').innerHTML = scr === 'place' ? where() : spot();
+      if (scr === 'place') root.querySelector('.go').textContent = `Place it here for ${s.worth}`;
       const [e, l] = root.querySelectorAll('.step'); e.disabled = s.gap === 0; l.disabled = s.gap === s.line.length;
       if (e.disabled || l.disabled) clearInterval(hold);
     }

@@ -146,7 +146,7 @@ export function mountTV(root, { base = '' } = {}) {
       return tick();
     }
     if (s.result) shown = s.result.n;
-    if (before?.phase === 'place' && s.phase === 'place' && s.gap !== before.gap) noise.step();
+    if (['choose', 'place'].includes(s.phase) && before?.phase === s.phase && s.turn === before.turn && s.gap !== before.gap) noise.step();
     state = s; draw();
     if (s.phase === 'over' && before && before.phase !== 'over') finale(s);
   }

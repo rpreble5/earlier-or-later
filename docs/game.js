@@ -183,12 +183,13 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     },
     pick({ id, card }) {
       if (g.phase !== 'choose' || active()?.id !== id || !active().hand.includes(card)) return;
-      g.card = card; g.phase = 'place'; g.gap = Math.round(g.line.length / 2);
+      g.card = card; g.phase = 'place';                                                 // it starts wherever they were looking
     },
     back({ id }) { if (g.phase === 'place' && active().id === id) { g.card = null; g.phase = 'choose'; } },
     move({ id, by }) { if (Number.isInteger(by)) act.jump({ id, gap: g.gap + by }); },
     jump({ id, gap }) {
-      if (g.phase === 'place' && active().id === id && Number.isInteger(gap)) g.gap = Math.max(0, Math.min(g.line.length, gap));
+      // Before picking a card, this is just a look around.
+      if (['choose', 'place'].includes(g.phase) && active().id === id && Number.isInteger(gap)) g.gap = Math.max(0, Math.min(g.line.length, gap));
     },
     place({ id }) {
       if (g.phase !== 'place' || active().id !== id) return;
