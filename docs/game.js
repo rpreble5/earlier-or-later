@@ -3,6 +3,7 @@ export const HAND = 5;            // cards in each hand, topped up after every t
 export const START_CARDS = 3;     // cards already on the timeline
 export const MAX_FAVES = 3;
 export const NAME_MAX = 12;
+export const MUSIC = ['off', 'soft', 'louder'];   // on the TV
 // The numbers that decide how it feels. tools/simulate.mjs plays thousands of games to test changes.
 export const RULES = {
   worth: [3, 5, 8],                       // wide gap, narrow gap, tight squeeze
@@ -20,7 +21,7 @@ export const MAX_RUN = RULES.extra.length;   // most cards you can place in one 
 
 export function createGame(allCards, { cats, buckets, rng = Math.random, saved = null } = {}) {
   const byId = new Map(allCards.map(c => [c.id, c])), year = id => byId.get(id).year;
-  const g = { phase: 'lobby', players: [], length: 'medium', line: [], deck: [], turn: 0, first: 0, round: 0, count: 0 };
+  const g = { phase: 'lobby', players: [], length: 'medium', music: 'soft', line: [], deck: [], turn: 0, first: 0, round: 0, count: 0 };
   const clear = () => Object.assign(g, { card: null, gap: 0, result: null, pot: 0, run: 0, help: false, clue: null, calls: {}, note: null, retired: [] });
   clear();
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -165,6 +166,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
       if (p && g.phase === 'lobby' && Array.isArray(faves)) p.faves = [...new Set(faves)].filter(c => typeof c === 'string' && Object.hasOwn(cats, c)).slice(0, MAX_FAVES);
     },
     length({ id, length }) { if (player(id) && g.phase === 'lobby' && typeof length === 'string' && Object.hasOwn(RULES.lengths, length)) g.length = length; },
+    music({ level }) { if (MUSIC.includes(level)) g.music = level; },
     lobby({ id }) { if (player(id) && g.phase === 'over') { g.phase = 'lobby'; g.line = []; clear(); } },
     start({ id }) {
       if (!player(id) || !['lobby', 'over'].includes(g.phase)) return;
@@ -261,7 +263,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     return {
       phase: g.phase, gap: g.gap, line: g.line.map(known), card: g.card && secret(g.card), worth: g.card ? worth(g.gap) : 0,
       result: g.result, turn: g.players[g.turn]?.id ?? null, pot: g.pot, run: g.run, help: g.help, clued: !!g.clue, note: g.note, retired: g.retired.map(id => byId.get(id).title),
-      length: g.length, target: RULES.lengths[g.length], bonus: RULES.extra[g.run] ?? 0, last: !!g.last, winners: g.winners, awards: g.awards,
+      music: g.music, length: g.length, target: RULES.lengths[g.length], bonus: RULES.extra[g.run] ?? 0, last: !!g.last, winners: g.winners, awards: g.awards,
       players: g.players.map(p => ({ id: p.id, name: p.name, score: p.score, faves: p.faves, online: p.online, called: !!g.calls[p.id] })),
       cats, buckets, ...(g.phase === 'lobby' && { samples: samples.map(secret) }),
     };

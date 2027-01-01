@@ -4,6 +4,7 @@ import { createGame, HAND, RULES, START_CARDS } from '../docs/game.js';
 import { box } from '../docs/shape.js';
 import { CATS, BUCKETS, DECK } from './card-list.mjs';
 import { LOOKS } from '../docs/looks.js';
+import { TRACKS } from '../docs/sound.js';
 import { contrast, footlight, vivid } from '../docs/glow.js';
 import { stamped } from './stamp.mjs';
 import fs from 'node:fs';
@@ -196,6 +197,13 @@ test('on your turn you can look along the timeline before picking, and your card
   g.do('jump', { id: p.id, gap: 1 }); g.do('pick', { id: p.id, card: p.hand[0] }); assert.equal(g.state.gap, 1);
   g.do('move', { id: p.id, by: 1 }); g.do('back', { id: p.id }); g.do('pick', { id: p.id, card: p.hand[1] }); assert.equal(g.state.gap, 2, 'a different card stays put too');
   g.do('place', { id: p.id }); g.do('move', { id: p.id, by: 1 }); assert.equal(g.state.gap, 2, 'no moving once it is placed');
+});
+test('music: anyone can change it, nonsense is ignored, it lasts into the next game, and the tracks are there', () => {
+  const g = fresh(['a', 'b']); assert.equal(g.tvView().music, 'soft');
+  g.do('music', { id: 'b', level: 'off' }); assert.equal(g.phoneView('a').music, 'off'); for (const level of ['deafening', null, {}, 'constructor']) g.do('music', { id: 'a', level }); assert.equal(g.state.music, 'off');
+  g.state.phase = 'over'; g.do('start', { id: 'a' }); assert.equal(g.state.music, 'off');
+  const old = JSON.parse(g.save()); delete old.music; assert.equal(createGame(deck, { cats: CATS, buckets: BUCKETS, rng, saved: old }).tvView().music, 'soft', 'games saved before there was music');
+  assert.equal(TRACKS.length, 2); for (const t of TRACKS) { const b = fs.readFileSync(new URL(`../docs/${t}`, import.meta.url)); assert.ok(b.length > 1e6 && !/suno|id3/i.test(b.toString('latin1', 0, 4000)), 'no tags left in the file'); }
 });
 test('a saved game plays on after cards have been taken out of the deck', () => {
   const phases = new Set();

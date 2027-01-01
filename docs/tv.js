@@ -16,7 +16,7 @@ export function mountTV(root, { base = '' } = {}) {
     <div class="final"><ol></ol><ul></ul></div></div><div class="bits" aria-hidden="true"></div>`;
   const $ = s => root.querySelector(s), stage = $('.stage'), layer = $('.cards'), glows = root.querySelectorAll('.glow');
   const els = new Map();
-  const calm = matchMedia('(prefers-reduced-motion: reduce)'), noise = sound();
+  const calm = matchMedia('(prefers-reduced-motion: reduce)'), noise = sound(base);
   let state, mode = 'shelf', W = 1920, glowKey = '', lit = 0, shown = null, hush2 = null, rolling = null;
 
   function element(card) {
@@ -57,6 +57,8 @@ export function mountTV(root, { base = '' } = {}) {
     if (s.card) seq.splice(s.gap, 0, { card: s.card, mine: true, year: rolling, worth: s.phase === 'place' && s.worth });
     if (s.phase === 'choose') seq.splice(s.gap, 0, { slot: true });
     if (s.result && !over) { focus = s.result.at; seq[focus].verdict = s.result.ok ? 'yes' : 'no'; }
+
+    noise.music(s.music, low ? 1 : .7);         // a little quieter once there's thinking to do
 
     // Lay out from the middle: each card takes the width its own shape needs.
     const room = (it, d) => { const i = Math.min(d, 4); return Math.max(COL[i], it.slot ? 300 : box(it.card, SIZE[i], mode).w); };

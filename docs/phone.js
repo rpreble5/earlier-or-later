@@ -1,7 +1,7 @@
 import { box, ROLL } from './shape.js';
 import { LOOKS } from './looks.js';
 import { footlight, hush as dim, vivid } from './glow.js';
-import { MAX_FAVES, MAX_RUN, NAME_MAX, RULES } from './game.js';
+import { MAX_FAVES, MAX_RUN, MUSIC, NAME_MAX, RULES } from './game.js';
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const arrow = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d < 0 ? 'M19 12H5m6-7-7 7 7 7' : 'M5 12h14m-6-7 7 7-7 7'}"/></svg>`;
 
@@ -53,6 +53,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
     lobby: () => `<h1>What do you know best, ${esc(s.me.name)}?</h1><p>Pick up to three. You’ll start with cards from these.</p>
       ${s.buckets.map(b => `<h2>${esc(b.name)}</h2><div class="opts">${b.cats.map((c, i) => tile(c, `data-do="fave" aria-pressed="${s.me.faves.includes(c)}"`, i, '', s.me.faves.includes(c))).join('')}</div>`).join('')}
       <h2>How long a game?</h2><div class="three">${Object.entries(RULES.lengths).map(([k, n]) => `<button data-do="length" data-length="${k}" aria-pressed="${s.length === k}"><b>${k[0].toUpperCase() + k.slice(1)}</b>to ${n}</button>`).join('')}</div>
+      <h2>Music on the TV?</h2><div class="three">${MUSIC.map(l => `<button data-do="music" data-level="${l}" aria-pressed="${s.music === l}"><b>${l[0].toUpperCase() + l.slice(1)}</b></button>`).join('')}</div>
       <button class="quiet" data-do="start-tour">How to play</button>
       <div class="dock"><p>${s.me.faves.length ? `Here so far: ${s.players.filter(p => p.online).map(p => esc(p.name)).join(', ')}` : 'Pick at least one to get going'}</p><button class="go" data-do="start" ${s.me.faves.length ? '' : 'disabled'}>Everyone’s in, start</button></div>`,
     tour: () => {
@@ -182,6 +183,7 @@ export function mountPhone(root, send, { base = '', memory = new Map() } = {}) {
     else if (['draft', 'call', 'keep'].includes(d) && Date.now() - changed < 350) return;
     else if (d === 'keep') send({ type: 'keep', n: +b.dataset.n, card: b.dataset.card });
     else if (d === 'draft') send({ type: 'draft', n: +b.dataset.n, cat: b.dataset.cat });
+    else if (d === 'music') send({ type: 'music', level: b.dataset.level });
     else if (d === 'length') send({ type: 'length', length: b.dataset.length });
     else if (d === 'call') send({ type: 'call', says: b.dataset.says });
     else if (d === 'pick') send({ type: 'pick', card: b.dataset.card });

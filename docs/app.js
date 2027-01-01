@@ -11,10 +11,11 @@ document.addEventListener('visibilitychange', stayAwake); addEventListener('clic
 
 async function tvScreen() {
   document.body.className = 'is-tv'; stayAwake();
-  const [{ createGame }, { mountTV }, { default: QR }, data] = await Promise.all([import('./game.js'), import('./tv.js'), import('./vendor/qrcode.js'), fetch('cards.json?v=' + (document.documentElement.dataset.v || '')).then(r => r.json())]);
+  const [{ createGame, MUSIC }, { mountTV }, { default: QR }, data] = await Promise.all([import('./game.js'), import('./tv.js'), import('./vendor/qrcode.js'), fetch('cards.json?v=' + (document.documentElement.dataset.v || '')).then(r => r.json())]);
   const tv = mountTV($('tv')), old = JSON.parse(store.get('game') || 'null'), fresh = old && Date.now() - old.at < 6 * 3600e3 && old.state.players.length;
   let code, game, net, extra;
-  const show = () => { tv.render({ ...game.tvView(), ...extra }); for (const l of net?.links || []) if (l.pid) l.send(game.phoneView(l.pid)); };
+  const label = () => { $('music').textContent = tv.noise.on ? `Music: ${game.state.music}` : 'Sound is off'; $('music').hidden = !!$('hint'); };
+  const show = () => { tv.render({ ...game.tvView(), ...extra }); label(); for (const l of net?.links || []) if (l.pid) l.send(game.phoneView(l.pid)); };
   const save = () => store.set('game', JSON.stringify({ at: Date.now(), code, state: JSON.parse(game.save()) }));
   async function begin(saved) {
     net?.stop(); code = saved?.code || newCode();
@@ -33,8 +34,11 @@ async function tvScreen() {
     $('again').hidden = !saved; show();
   }
   $('again').querySelector('button').onclick = () => { store.set('game', null); begin(null); };
-  $('hint').onclick = () => { tv.noise.enable(); $('hint').remove(); document.documentElement.requestFullscreen?.().catch(() => {}); };
-  addEventListener('keydown', e => { if (e.key === 'f') document.documentElement.requestFullscreen?.(); if (e.key === 'm') { tv.noise.enable(!tv.noise.on); $('hint')?.remove(); } });
+  // Once the sound is on, this button changes the music. It hides during a game until the mouse moves.
+  let nap; addEventListener('mousemove', () => { document.body.classList.add('awake'); clearTimeout(nap); nap = setTimeout(() => document.body.classList.remove('awake'), 2500); });
+  $('music').onclick = () => { if (!tv.noise.on) tv.noise.enable(); else game.do('music', { level: MUSIC[(MUSIC.indexOf(game.state.music) + 1) % MUSIC.length] }); save(); show(); };
+  $('hint').onclick = () => { tv.noise.enable(); $('hint').remove(); label(); document.documentElement.requestFullscreen?.().catch(() => {}); };
+  addEventListener('keydown', e => { if (e.key === 'f') document.documentElement.requestFullscreen?.(); if (e.key === 'm') { tv.noise.enable(!tv.noise.on); $('hint')?.remove(); label(); } });
   await begin(fresh ? old : null);
   setTimeout(() => { $('again').hidden = true; }, 20000);
 }
