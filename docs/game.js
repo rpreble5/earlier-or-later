@@ -12,7 +12,8 @@ export const RULES = {
   believe: 1, doubt: 2,                   // for judging someone else's placement correctly
   offer: 3, price: 2,                     // new cards: choose from this many categories, or pay for any
   ahead: 10, dear: 4,                     // this far ahead of second place: no choice, and choosing costs more
-  behind: 10, behindBig: 15, comeback: 2, // this far behind the leader (or with four or more playing): extra points per right card, and a clue
+  behind: 10, behindBig: 15,              // this far behind the leader (or with four or more playing): a clue, and a better choice of new cards
+  three: 3,                               // ...any category, and then your pick of this many cards from it
   lengths: { short: 25, medium: 50, long: 75 },
 };
 export const MAX_RUN = RULES.extra.length;   // most cards you can place in one turn
@@ -54,16 +55,17 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   const best = () => Math.max(...g.players.map(p => p.score));
   const low = () => Math.min(...g.players.map(p => p.score));
   const isLast = p => p.score === low() && low() < best();
+  const farBehind = p => best() - p.score >= (g.players.length > 3 ? RULES.behindBig : RULES.behind);
   const lead = p => g.players.length < 2 ? 0 : p.score - Math.max(...g.players.filter(q => q !== p).map(q => q.score));
   const offer = n => shuffle([...new Set(g.deck.map(id => byId.get(id).cat))]).slice(0, n);
   // What someone may choose from is settled when their turn ends, so it can't shift while they think.
   function owe(p, missed) {
     p.fresh = []; p.used = [...g.recent];
     for (let k = HAND - p.hand.length - p.owed.length; k > 0; k--) {
-      const last = isLast(p), judge = missed && !last && g.players.find(q => q !== p && q.online && isLast(q));
+      const far = farBehind(p), last = isLast(p), judge = missed && !last && !far && g.players.find(q => q !== p && q.online && isLast(q));
       missed = false;                                          // only the card you missed is chosen for you
       const ahead = lead(p) >= RULES.ahead;
-      p.owed.push({ n: ++g.picks, to: p.id, by: judge ? judge.id : p.id, any: !judge && last, offer: offer(judge || !ahead ? RULES.offer : 1), ahead: !judge && ahead, price: ahead ? RULES.dear : RULES.price });
+      p.owed.push({ n: ++g.picks, to: p.id, by: judge ? judge.id : p.id, any: !judge && (last || far), far: !judge && far, offer: offer(judge || !ahead ? RULES.offer : 1), ahead: !judge && ahead, price: ahead ? RULES.dear : RULES.price });
     }
   }
   function give(p, o, cat) {
@@ -71,8 +73,18 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     p.owed.splice(p.owed.indexOf(o), 1);
     if (id) { p.hand.push(id); p.fresh.push(id); }
   }
+  // Far behind: three cards to choose from, from the category they asked for (or any, if that has run dry).
+  function dealThree(o, cat) {
+    const three = [];
+    for (const test of [id => byId.get(id).cat === cat, () => true]) for (let id; three.length < RULES.three && (id = take(test));) three.push(id);
+    if (three.length) Object.assign(o, { three, cat });
+  }
+  function keep(p, o, card) {
+    p.owed.splice(p.owed.indexOf(o), 1); g.deck.push(...o.three.filter(id => id !== card));     // the others go to the bottom of the deck
+    p.hand.push(card); p.fresh.push(card);
+  }
   // Nobody waits for a slow chooser: once it's your turn, anything still undecided is dealt.
-  const settle = (p, all) => { for (const o of [...p.owed]) if (all || o.by !== p.id || !p.online) give(p, o, o.offer[Math.floor(rng() * o.offer.length)]); };
+  const settle = (p, all) => { for (const o of [...p.owed]) if (all || o.by !== p.id || !p.online) o.three ? keep(p, o, o.three[Math.floor(rng() * o.three.length)]) : give(p, o, o.offer[Math.floor(rng() * o.offer.length)]); };
   // Too many cards? Retire one from the busiest spot, never an end and never one that has only just been played.
   function tidy() {
     g.retired = [];
@@ -85,7 +97,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
   }
   function begin() {
     const p = active(); settle(p); tidy();
-    g.help = best() - p.score >= (g.players.length > 3 ? RULES.behindBig : RULES.behind);
+    g.help = farBehind(p);
     g.gap = Math.ceil(g.line.length / 2); g.phase = 'choose';
   }
 
@@ -101,11 +113,11 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     });
     g.line.splice(at, 0, id); g.recent.push(id);
     p.hand.splice(p.hand.indexOf(id), 1);
-    const r = g.result = { n: ++g.count, ok, card: id, by: p.id, at, off: ok ? 0 : at - gap, worth: pts, calls, lost: 0, bonus: 0, comeback: 0, banked: 0, done: true };
+    const r = g.result = { n: ++g.count, ok, card: id, by: p.id, at, off: ok ? 0 : at - gap, worth: pts, calls, lost: 0, bonus: 0, banked: 0, done: true };
     if (ok) {
       const cat = byId.get(id).cat; p.stats.cats[cat] = (p.stats.cats[cat] || 0) + 1;
       if (years < (g.squeeze?.years ?? 99)) g.squeeze = { id: p.id, card: id, years };
-      r.bonus = RULES.extra[g.run]; r.comeback = g.help ? RULES.comeback : 0; g.pot += pts + r.bonus + r.comeback; g.run++;
+      r.bonus = RULES.extra[g.run]; g.pot += pts + r.bonus; g.run++;
       if (g.run === MAX_RUN) r.banked = bank(p);
       else r.done = !p.hand.length;
     } else { r.lost = g.pot; g.pot = 0; }
@@ -171,11 +183,17 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     draft({ id, n, cat }) {
       const p = g.players.find(p => p.owed.some(o => o.n === n && o.by === id)), o = p?.owed.find(o => o.n === n);
       if (!o || ['lobby', 'over'].includes(g.phase) || typeof cat !== 'string' || !Object.hasOwn(cats, cat)) return;
+      if (o.far) { if (!o.three) dealThree(o, cat); return; }
       const free = o.any || o.offer.includes(cat);
       if (!free && (o.by !== p.id || p.score < o.price || !g.deck.some(id => byId.get(id).cat === cat))) return;
       if (!free) p.score -= o.price;
       give(p, o, cat);
       if (o.by !== p.id) g.note = { by: id, to: p.id, cat };
+    },
+    // Far behind: keep one of the three.
+    keep({ id, n, card }) {
+      const p = player(id), o = p?.owed.find(o => o.n === n && o.by === id);
+      if (o?.three?.includes(card) && !['lobby', 'over'].includes(g.phase)) keep(p, o, card);
     },
     // Far behind? One clue a turn, for your eyes only.
     clue({ id }) {
@@ -222,6 +240,7 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     const real = id => byId.has(id), shown = g.phase === 'reveal' ? g.result?.card : null;
     for (const k of ['deck', 'line', 'recent', 'retired']) g[k] = (g[k] || []).filter(real);
     if (g.squeeze && !real(g.squeeze.card)) g.squeeze = null;
+    for (const o of g.players.flatMap(p => p.owed || [])) if (o.three) { o.three = o.three.filter(real); if (!o.three.length) delete o.three; }
     if ((g.card && !real(g.card)) || (shown && !real(shown))) Object.assign(g, { card: null, result: null, clue: null, calls: {}, phase: 'choose' });
     for (const p of g.players) {
       const n = (p.hand || []).length; p.hand = (p.hand || []).filter(real); p.fresh = (p.fresh || []).filter(real); p.used = p.used.filter(real);
@@ -253,7 +272,8 @@ export function createGame(allCards, { cats, buckets, rng = Math.random, saved =
     tvView: shared,
     phoneView(id) { const p = player(id); return { ...shared(), me: p ? { id, name: p.name, faves: p.faves, score: p.score, call: g.calls[id] || null, hand: p.hand.map(secret), fresh: [...p.fresh], used: p.used.map(id => byId.get(id).title), owed: p.owed.map(o => o.by),
       clue: g.clue && active() === p && g.clue.card === g.card ? g.clue.text : null,
-      picks: g.players.flatMap(q => q.owed.filter(o => o.by === id)).sort((a, b) => (b.to === id) - (a.to === id) || a.n - b.n) } : null }; },
+      picks: g.players.flatMap(q => q.owed.filter(o => o.by === id)).sort((a, b) => (b.to === id) - (a.to === id) || a.n - b.n)
+        .map(o => ({ ...o, ...(o.three && { three: o.three.map(secret) }) })) } : null }; },
     fits, rightGap, worth, state: g, save: () => JSON.stringify(g),
   };
 }

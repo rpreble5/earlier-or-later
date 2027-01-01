@@ -13,13 +13,18 @@ function play(people, length = 'medium') {
   const g = createGame(cards, { cats: CATS, buckets: BUCKETS }), s = g.state, t = { turns: 0, placed: 0, right: 0, changes: 0, help: 0 };
   who.forEach((w, i) => { g.do('join', { id: 'p' + i, name: 'P' + i }); g.do('faves', { id: 'p' + i, faves: w.best }); });
   g.do('length', { id: 'p0', length }); g.do('start', { id: 'p0' }); let leader, half;
+  const look = (p, id, k = 1) => { const y = yr.get(id) + gauss() * off(p, ct.get(id)) * k; let i = 0; while (i < s.line.length && yr.get(s.line[i]) <= y) i++; const a = i ? y - yr.get(s.line[i - 1]) : 40, b = i < s.line.length ? yr.get(s.line[i]) - y : 40; return { id, i, safe: Math.min(a, b) / off(p, ct.get(id)) }; };
   while (s.phase !== 'over') {
     for (const q of s.players) for (const o of g.phoneView(q.id).me.picks) {      // your own: what you know best. Someone else's: what they know least.
       const to = s.players.find(p => p.id === o.to), by = (a, b) => off(to, a) - off(to, b) || Math.random() - .5, mine = o.to === q.id;
       const pick = (o.any ? some(ALL, 99) : some(o.offer, 9)).sort(by).at(mine ? 0 : -1), pay = mine && !o.any && !who[ix(q)].best.includes(pick) && q.score > 12 && Math.random() < .5;
+      if (o.far) {                                    // far behind: a topic they know, then whichever of the three cards looks easiest to place
+        g.do('draft', { id: q.id, n: o.n, cat: pick });
+        const three = g.phoneView(q.id).me.picks.find(x => x.n === o.n).three; g.do('keep', { id: q.id, n: o.n, card: three.map(c => look(to, c.id)).sort((a, b) => b.safe - a.safe)[0].id }); continue;
+      }
       g.do('draft', { id: q.id, n: o.n, cat: pay ? some(who[ix(q)].best, 1)[0] : pick });
     }
-    const p = s.players[s.turn], see = (id, k = 1) => { const y = yr.get(id) + gauss() * off(p, ct.get(id)) * k; let i = 0; while (i < s.line.length && yr.get(s.line[i]) <= y) i++; const a = i ? y - yr.get(s.line[i - 1]) : 40, b = i < s.line.length ? yr.get(s.line[i]) - y : 40; return { id, i, safe: Math.min(a, b) / off(p, ct.get(id)) }; };
+    const p = s.players[s.turn], see = (id, k) => look(p, id, k);
     if (s.help && !s.run) t.help++;
     let c = p.hand.map(id => see(id)).sort((a, b) => b.safe - a.safe)[0]; if (s.help && !s.run) c = see(c.id, .4);   // the clue
     g.do('pick', { id: p.id, card: c.id }); g.do('jump', { id: p.id, gap: c.i }); g.do('place', { id: p.id });

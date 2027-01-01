@@ -95,7 +95,7 @@ export function mountTV(root, { base = '' } = {}) {
     const gone = s.retired.length === 1 ? `${s.retired[0]} leaves the timeline` : s.retired.length ? `${s.retired.length} cards leave the timeline` : '';
     const told = !n ? '' : n.cat ? `${name(n.by)} gave ${name(n.to)} a card from ${s.cats[n.cat]}` : `${name(n.by)} banked ${pts(n.banked)}`, news = [told, gone].filter(Boolean).join(' · ');
     const words = {
-      choose: () => s.run ? [`${now} is pushing on!`, risk] : [s.help ? `${now} is on a comeback!` : `${now}, pick a card`, news || (s.help ? 'Extra points on every card' : s.last ? 'Last round' : 'Look at your phone')],
+      choose: () => s.run ? [`${now} is pushing on!`, risk] : [`${now}, pick a card`, news || (s.help ? `${now} gets a clue this turn` : s.last ? 'Last round' : 'Look at your phone')],
       place: () => [`Where does it go, ${now}?`, [s.cats[s.card.cat], risk, s.clued && `${now} took a clue`].filter(Boolean).join(' · ')],
       call: () => rolling ? ['And the year is…', ''] : [`Is ${now} right?`, slow.length ? `Vote on your phone. Waiting for ${list(slow)}` : ''],
       reveal: () => s.result.ok ? [s.run === 3 ? `Three in a row, ${now}!` : `${now} got it!`, s.result.banked ? `${pts(s.result.banked)} in the bank` : `${pts(s.pot)} so far. Bank it, or push on?`]

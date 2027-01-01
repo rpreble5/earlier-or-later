@@ -104,8 +104,8 @@ test('far ahead: one dealt category, and choosing costs more', () => {
   const h = fresh(), q = endWith(h, true, [29, 20, 5]); assert.equal(h.phoneView(q.id).me.picks[0].offer.length, RULES.offer, 'nine ahead is not far ahead');
 });
 test('last place chooses anything for free, and chooses for whoever misses', () => {
-  const g = fresh(), p = endWith(g, true, [3, 9, 14]), [o] = g.phoneView(p.id).me.picks; assert.ok(o.any);
-  const not = Object.keys(CATS).find(c => !o.offer.includes(c)); g.do('draft', { id: p.id, n: o.n, cat: not }); assert.equal(p.score, 3); assert.equal(catOf(p.hand.at(-1)), not);
+  const g = fresh(), p = endWith(g, true, [5, 9, 14]), [o] = g.phoneView(p.id).me.picks; assert.ok(o.any);
+  const not = Object.keys(CATS).find(c => !o.offer.includes(c)); g.do('draft', { id: p.id, n: o.n, cat: not }); assert.equal(p.score, 5); assert.equal(catOf(p.hand.at(-1)), not);
   const h = fresh(), q = who(h), tail = others(h)[0]; endWith(h, false, [20, 4, 9]);
   assert.equal(h.phoneView(q.id).me.picks.length, 0); const [gift] = h.phoneView(tail.id).me.picks; assert.equal(gift.to, q.id);
   h.do('draft', { id: tail.id, n: gift.n, cat: Object.keys(CATS).find(c => !gift.offer.includes(c)) }); assert.equal(q.hand.length, HAND - 1, 'a gift must be one of the three');
@@ -113,14 +113,38 @@ test('last place chooses anything for free, and chooses for whoever misses', () 
   const k = fresh(), z = endWith(k, false, [2, 8, 9]); assert.equal(k.phoneView(z.id).me.picks[0].by, z.id, 'last place chooses their own even after a miss');
   const t = fresh(), y = endWith(t, false, [5, 5, 5]); assert.equal(t.phoneView(y.id).me.picks[0].by, y.id, 'nobody is last in a tie');
 });
-test('a comeback: extra points and one private clue a turn when far behind', () => {
+test('far behind: one private clue a turn, and no extra points', () => {
   const g = fresh(); endWith(g, true, [25, 5, 5]); const p = who(g); assert.ok(g.state.help);
   const c = p.hand[0]; g.do('clue', { id: p.id }); assert.ok(!g.state.clue, 'only while placing');
   g.do('pick', { id: p.id, card: c }); g.do('clue', { id: others(g)[0].id }); assert.ok(!g.state.clue); g.do('clue', { id: p.id });
   assert.equal(g.phoneView(p.id).me.clue, `${Math.floor(year(c) / 10) * 10}s`); for (const o of others(g)) assert.ok(!g.phoneView(o.id).me.clue && !JSON.stringify(g.phoneView(o.id)).includes('"text"')); assert.equal(g.tvView().clued, true);
   g.do('back', { id: p.id }); g.do('pick', { id: p.id, card: p.hand[1] }); g.do('clue', { id: p.id }); assert.equal(g.phoneView(p.id).me.clue, null, 'no second clue'); g.do('back', { id: p.id });
-  const { worth, r } = lay(g, true); assert.equal(r.comeback, RULES.comeback); assert.equal(g.state.pot, worth + RULES.comeback);
+  const { worth } = lay(g, true); assert.equal(g.state.pot, worth, 'a card is worth the same for everyone');
   const h = fresh(); endWith(h, true, [14, 5, 5]); assert.ok(!h.state.help); h.do('pick', { id: who(h).id, card: who(h).hand[0] }); h.do('clue', { id: who(h).id }); assert.ok(!h.state.clue);
+});
+test('far behind: choose a category, then one of three cards from it', () => {
+  const g = fresh(), p = endWith(g, false, [4, 9, 14]), v = () => g.phoneView(p.id).me, [o] = v().picks, o2 = others(g).find(q => q !== p), size = g.state.deck.length;
+  assert.ok(o.far && o.any && !o.three); assert.equal(o.by, p.id, 'they choose for themselves, even after a miss');
+  g.do('draft', { id: p.id, n: o.n, cat: 'nope' }); g.do('draft', { id: p.id, n: o.n, cat: 'toString' }); g.do('draft', { id: o2.id, n: o.n, cat: 'art' });
+  assert.ok(!v().picks[0].three); g.do('keep', { id: p.id, n: o.n, card: g.state.deck[0] }); assert.equal(p.hand.length, HAND - 1, 'nothing to keep yet');
+  g.do('draft', { id: p.id, n: o.n, cat: 'art' }); const three = v().picks[0].three;
+  assert.equal(three.length, RULES.three); assert.ok(three.every(c => c.cat === 'art')); assert.ok(three.every(c => !('year' in c)), 'no peeking at the year');
+  assert.ok(!JSON.stringify(g.tvView()).includes(`"${three[0].id}"`) && !JSON.stringify(g.phoneView(o2.id)).includes(`"${three[0].id}"`), 'only they can see them'); assert.ok(three.every(c => !g.state.deck.includes(c.id)));
+  g.do('draft', { id: p.id, n: o.n, cat: 'films' }); assert.deepEqual(v().picks[0].three, three, 'no second helping');
+  g.do('keep', { id: p.id, n: o.n, card: 'films0' }); g.do('keep', { id: o2.id, n: o.n, card: three[1].id }); assert.equal(p.hand.length, HAND - 1);
+  g.do('keep', { id: p.id, n: o.n, card: three[1].id }); assert.equal(p.hand.length, HAND); assert.equal(p.hand.at(-1), three[1].id); assert.equal(v().picks.length, 0); assert.equal(p.score, 4, 'and it is free');
+  assert.equal(g.state.deck.length, size - 1, 'the other two went back'); assert.ok([three[0], three[2]].every(c => g.state.deck.includes(c.id)));
+  const h = fresh(), q = endWith(h, true, [5, 9, 14]); assert.ok(h.phoneView(q.id).me.picks[0].any && !h.phoneView(q.id).me.picks[0].far, 'last, but close: any category, and luck decides the card');
+  const f = fresh(), z = endWith(f, true, [4, 9, 14]), [x] = f.phoneView(z.id).me.picks; f.state.deck = f.state.deck.filter(id => catOf(id) !== 'art' || id === 'art1');
+  f.do('draft', { id: z.id, n: x.n, cat: 'art' }); const few = f.phoneView(z.id).me.picks[0].three; assert.equal(few.length, RULES.three); assert.equal(few[0].id, 'art1', 'nearly run out: filled up with others');
+});
+test('someone far behind who never finishes choosing still gets a card', () => {
+  for (const part of [false, true]) {
+    const g = fresh(['a', 'b']), p = endWith(g, true, [4, 20]), [o] = g.phoneView(p.id).me.picks; if (part) g.do('draft', { id: p.id, n: o.n, cat: 'tv' });
+    const three = p.owed[0].three; g.setOnline(p.id, false); const r = who(g); lay(g, true); g.do('next', { id: r.id });
+    assert.equal(p.hand.length, HAND); assert.equal(p.owed.length, 0); if (part) assert.ok(three.includes(p.hand.at(-1)));
+    const all = [...g.state.deck, ...g.state.line, ...g.state.players.flatMap(x => [...x.hand, ...x.owed.flatMap(y => y.three || [])])]; assert.equal(all.length, deck.length); assert.equal(new Set(all).size, all.length, 'no card lost or doubled');
+  }
 });
 test('bigger groups need a bigger gap before the extra help starts', () => {
   for (const [lead, help] of [[14, false], [15, true]]) { const g = fresh(['a', 'b', 'c', 'd']); endWith(g, true, [lead + 5, 5, 5, 5]); assert.equal(g.state.help, help); }
@@ -200,6 +224,7 @@ test('a saved game plays on after cards have been taken out of the deck', () => 
   assert.ok(phases.has('choose') && phases.has('place') && phases.has('reveal'), [...phases].join());
 });
 test('300 whole games finish: everyone gets equal turns, the top score wins, awards make sense', () => {
+  let fars = 0;
   for (let n = 0; n < 300; n++) {
     const g = fresh(['a', 'b', 'c', 'd'].slice(0, 1 + n % 4), ['short', 'medium', 'long'][n % 3]), turns = {}; let steps = 0;
     while (g.state.phase !== 'over' && steps++ < 900) {
@@ -207,7 +232,7 @@ test('300 whole games finish: everyone gets equal turns, the top score wins, awa
       g.do('pick', { id: p.id, card: c }); g.do('jump', { id: p.id, gap: rng() < 0.6 ? g.rightGap(c) : Math.floor(rng() * (g.state.line.length + 1)) }); g.do('place', { id: p.id });
       for (const o of others(g)) g.do('call', { id: o.id, says: rng() < .6 ? 'right' : 'wrong' });
       assert.equal(g.state.phase, 'reveal'); assert.ok(inOrder(g));
-      if (rng() < .8) for (const q of g.state.players) for (const o of g.phoneView(q.id).me.picks) { g.do('draft', { id: q.id, n: o.n, cat: o.offer[0] }); assert.ok(q.score >= 0 && q.hand.length <= HAND); }
+      if (rng() < .8) for (const q of g.state.players) for (const o of g.phoneView(q.id).me.picks) { g.do('draft', { id: q.id, n: o.n, cat: o.offer[0] }); const t = o.far && g.phoneView(q.id).me.picks.find(x => x.n === o.n).three; if (t) { fars++; g.do('keep', { id: q.id, n: o.n, card: t[0].id }); } assert.ok(q.score >= 0 && q.hand.length <= HAND); }
       g.do(rng() < .5 ? 'again' : 'next', { id: p.id }); if (g.state.phase === 'reveal') g.do('next', { id: p.id });
     }
     const s = g.state; assert.equal(s.phase, 'over'); assert.equal(new Set(Object.values(turns)).size, 1);
@@ -215,6 +240,7 @@ test('300 whole games finish: everyone gets equal turns, the top score wins, awa
     for (const a of s.awards) assert.ok(a.name && a.what && s.players.some(p => p.id === a.id));
     g.do('lobby', { id: 'a' }); assert.equal(s.phase, 'lobby'); g.do('start', { id: 'a' }); assert.ok(s.phase === 'choose' && s.players.every(p => p.score === 0 && p.hand.length === HAND));
   }
+  assert.ok(fars > 50, 'the pick of three came up');
 });
 test('shelf sizing gives every shape the same area and keeps its proportions', () => {
   for (const [w, h] of [[600, 900], [900, 900], [900, 600], [900, 400]]) {
